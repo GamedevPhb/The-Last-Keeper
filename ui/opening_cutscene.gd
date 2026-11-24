@@ -1,6 +1,6 @@
 class_name OpeningCutscene
 extends "res://ui/story_scene.gd"
-## The opening (docs/CUTSCENE_ABERTURA.md), ~52 s: arrival at the pier, the essentials of the
+## The opening (docs/CUTSCENE_ABERTURA.md), ~56 s: arrival at the pier, the essentials of the
 ## talk (the sealed lighthouse, the ninth keeper who vanished, "Volto às seis") and the boat
 ## leaving for the ship at the horizon. Everything else the old version explained comes later as
 ## story scenes (`story_scene.gd`, `GameState.SCENE_TRIGGERS`). Emits `finished` on the first
@@ -8,9 +8,6 @@ extends "res://ui/story_scene.gd"
 
 const PIER_SPAWN := Vector3(0.4, 0.05, 49.8)
 const KEEPER_AT := Vector3(0.4, 0.0, 47.0)
-## The shot that follows the boat out to the ship at the horizon.
-const SAIL_FROM := Vector3(3.3, SEA, 47.5)
-const SAIL_TO := Vector3(-30.0, SEA, 101.5)
 const PIER_TWO := {"from": Vector3(7.0, 1.4, 44.5), "to": Vector3(6.0, 1.6, 45.5),
 	"look_from": Vector3(1.8, 1.0, 47.2), "look_to": Vector3(1.8, 1.0, 47.2)}
 
@@ -29,9 +26,9 @@ const OPENING := {"shots": [
 		"lines": [[0.6, "Dez vigias, contando o senhor."], [0.4, "Oito estão enterrados atrás do farol."],
 			[0.6, "— E o nono?"], [0.5, "Sumiu na noite do Santa Aurora."],
 			[0.5, "Volto às seis. Se a luz estiver acesa."]], "cue": "pier_creak"},
-	{"t": 37.0, "len": 12.0, "from": Vector3(0.0, 1.7, 50.5), "to": Vector3(0.0, 1.7, 50.5),
+	{"t": 37.0, "len": 16.0, "from": Vector3(0.0, 1.7, 50.5), "to": Vector3(0.0, 1.7, 50.5),
 		"look_from": Vector3(-1, 1, 70), "look_to": Vector3(-1, 1, 70), "sail": true, "track": true, "cue": "boat_bell"},
-	{"t": 49.0, "len": 3.0, "black": true, "title": "THE LAST KEEPER"},
+	{"t": 53.0, "len": 3.0, "black": true, "title": "THE LAST KEEPER"},
 ]}
 
 var _keeper: Node3D
@@ -66,8 +63,9 @@ func _speaking(text: String, on: bool) -> void:
 
 func _shot_extra(shot: Dictionary, k: float) -> void:
 	if shot.get("sail", false) and _boatman:
-		_boatman.sail_to(SAIL_FROM.lerp(SAIL_TO, smoothstep(0.0, 1.0, k)))
-		if k >= 0.97:
+		var span: Array = shot.get("sail_span", [0.0, 1.0]) # part of the route the shot covers
+		_boatman.sail(lerpf(span[0], span[1], smoothstep(0.0, 1.0, k)))
+		if k >= 0.97 and span[1] >= 1.0:
 			_boatman.board() # behind the hull
 
 
