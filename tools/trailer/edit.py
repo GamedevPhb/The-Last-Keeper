@@ -45,8 +45,8 @@ CAPTIONS = [
 	(32.2, 34.9, "Some ships lie|about their cargo.", "low", 1.0, BONE),
 	(35.1, 37.4, "Until midnight,|the sea is just the sea.", "low", 1.0, BONE),
 	(37.8, 41.1, "Then it starts|to answer.", "mid", 1.3, BLOOD),
-	(41.8, 45.0, "BACK US ON KICKSTARTER", "end", 1.15, SAGE),
-	(42.4, 45.0, "Help us reach $15,000", "end2", 0.9, BONE),
+	(41.8, 45.0, "BACK US ON CATARSE", "end", 1.15, SAGE),
+	(42.4, 45.0, "Help us reach R$ 20,000", "end2", 0.9, BONE),
 ]
 HITS = [0.0, CARD, 37.4, 39.4, 41.2] # low booms on the cards and the cuts to black
 LOGO_IN = 41.3
