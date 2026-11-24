@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Edits the teaser: game footage from record.sh + English captions + logo + hits, via ffmpeg.
+"""Edits the teaser: studio cards + game footage from record.sh + English captions + logo + hits.
 
     python3 tools/trailer/edit.py h|v FOOTAGE_DIR OUT.mp4
 
-FOOTAGE_DIR holds Movie Maker's f%08d.png and f.wav. Times below are on the cut's timeline
-(trailer_cut.gd `TRAILER`), which starts 0.1 s (3 frames) into the recording.
+FOOTAGE_DIR holds Movie Maker's f%08d.png and f.wav. All times below are on the output clock: the
+two studio cards (as in ui/intro.gd) fill the first INTRO seconds, standing in for the cut's
+opening black, so the cut's timeline (trailer_cut.gd `TRAILER`) runs SHIFT seconds behind.
 """
 import os
 import subprocess
@@ -14,8 +15,14 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FONT = os.path.join(ROOT, "ui/fonts/DejaVuSerifCondensed-Bold.ttf")
 LOGO = os.path.join(ROOT, "itch/logo_transparent.png")
+VKS = os.path.join(ROOT, "ui/intro/vks.png")
+PORTO = os.path.join(ROOT, "ui/intro/porto_indie.svg")
 LENGTH = 45.0
-LEAD = 0.1
+LEAD = 0.1 # the cut starts 3 frames into the recording
+INTRO = 4.0
+SKIP = 3.0 # the cut's opening black, replaced by the cards
+SHIFT = INTRO - SKIP
+CARD = 2.0
 
 BONE = "0xE6DFC8"
 SAGE = "0x9DC08F"
@@ -24,24 +31,25 @@ BLOOD = "0xB0201A"
 # (start, end, text, place, size, color); place: "low" dialogue line, "mid" title card.
 # The vertical cut wraps the long lines (second text, after "|").
 CAPTIONS = [
-	(0.3, 2.9, "LIGHTHOUSE SEVEN", "mid_up", 1.5, SAGE),
-	(0.7, 2.9, "Sealed for thirty years.", "mid_down", 1.0, BONE),
-	(3.4, 5.8, "“Nobody asks for Seven.”", "low", 1.0, BONE),
-	(6.0, 8.3, "“You did.”", "low", 1.0, BONE),
-	(9.0, 12.8, "“The light hasn't turned|since that night.”", "low", 1.0, BONE),
-	(13.4, 16.3, "“Ten keepers,|counting you.”", "low", 1.0, BONE),
-	(16.5, 19.9, "“The ninth vanished the night|the Santa Aurora went down.”", "low", 1.0, BONE),
-	(20.4, 24.4, "“I'll be back at six.|If the light is still burning.”", "low", 1.0, BONE),
-	(27.3, 30.8, "KEEP THE LIGHT|BURNING.", "low", 1.25, SAGE),
-	(31.2, 33.9, "Some ships lie|about their cargo.", "low", 1.0, BONE),
-	(34.1, 36.4, "Until midnight,|the sea is just the sea.", "low", 1.0, BONE),
-	(36.8, 40.1, "Then it starts|to answer.", "mid", 1.3, BLOOD),
-	(41.2, 45.0, "BACK US ON KICKSTARTER", "end", 1.15, SAGE),
-	(41.8, 45.0, "Help us reach $15,000", "end2", 0.9, BONE),
-	(42.4, 45.0, "VKS GAMES  ·  PORTO INDIE", "credit", 0.7, "0xB8B29C"),
+	(0.1, 1.9, "A PRODUCTION BY", "card", 0.7, "0xB3B8B3"),
+	(2.1, 3.9, "PRESENTED BY", "card", 0.7, "0xB3B8B3"),
+	(4.3, 7.6, "LIGHTHOUSE SEVEN", "top", 1.2, SAGE),
+	(4.6, 7.6, "Sealed for thirty years.", "top2", 0.8, BONE),
+	(4.4, 6.8, "“Nobody asks for Seven.”", "low", 1.0, BONE),
+	(7.0, 9.3, "“You did.”", "low", 1.0, BONE),
+	(10.0, 13.8, "“The light hasn't turned|since that night.”", "low", 1.0, BONE),
+	(14.4, 17.3, "“Ten keepers,|counting you.”", "low", 1.0, BONE),
+	(17.5, 20.9, "“The ninth vanished the night|the Santa Aurora went down.”", "low", 1.0, BONE),
+	(21.4, 25.4, "“I'll be back at six.|If the light is still burning.”", "low", 1.0, BONE),
+	(28.3, 31.8, "KEEP THE LIGHT|BURNING.", "low", 1.25, SAGE),
+	(32.2, 34.9, "Some ships lie|about their cargo.", "low", 1.0, BONE),
+	(35.1, 37.4, "Until midnight,|the sea is just the sea.", "low", 1.0, BONE),
+	(37.8, 41.1, "Then it starts|to answer.", "mid", 1.3, BLOOD),
+	(41.8, 45.0, "BACK US ON KICKSTARTER", "end", 1.15, SAGE),
+	(42.4, 45.0, "Help us reach $15,000", "end2", 0.9, BONE),
 ]
-HITS = [0.0, 36.4, 38.4, 40.2] # low booms on the cuts to black
-LOGO_IN = 40.5
+HITS = [0.0, CARD, 37.4, 39.4, 41.2] # low booms on the cards and the cuts to black
+LOGO_IN = 41.3
 
 
 def caption_filter(tmp, n, cap, vertical, w, h):
@@ -59,7 +67,9 @@ def caption_filter(tmp, n, cap, vertical, w, h):
 		"mid_down": h * 0.5 + size * 0.5,
 		"end": h * (0.70 if not vertical else 0.62),
 		"end2": h * (0.78 if not vertical else 0.665),
-		"credit": h * (0.90 if not vertical else 0.73),
+		"card": h * (0.36 if not vertical else 0.41),
+		"top": h * (0.07 if not vertical else 0.16),
+		"top2": h * (0.135 if not vertical else 0.20),
 	}[place]
 	fade = 0.35
 	alpha = ("if(lt(t,{s}+{f}),(t-{s})/{f},if(gt(t,{e}-{f}),({e}-t)/{f},1))"
@@ -90,22 +100,34 @@ def main():
 	hits = "".join(
 		"aevalsrc='{b}':s=48000:d=3,adelay={ms}|{ms},volume=0.8[h{n}];".format(b=boom, ms=int(t * 1000), n=n)
 		for n, t in enumerate(HITS))
+	card_y = "H*0.42" if not vertical else "H*0.445"
+	cards = "".join(
+		"[{i}:v]format=rgba,scale={cw}:-1,fade=in:st={a}:d=0.35:alpha=1,"
+		"fade=out:st={b}:d=0.35:alpha=1[k{i}];".format(i=i, cw=int(w * share), a=at + 0.1, b=at + CARD - 0.45)
+		for i, share, at in ((3, 0.22 if not vertical else 0.55, 0.0), (4, 0.26 if not vertical else 0.62, CARD)))
 	graph = (
-		"[0:v]trim=start={lead},setpts=PTS-STARTPTS,scale={w}:{h}:flags=neighbor,"
-		"eq=contrast=1.06:saturation=0.9,fade=in:st=0:d=0.3[base];"
+		"[0:v]trim=start={skip},setpts=PTS-STARTPTS,scale={w}:{h}:flags=neighbor,"
+		"eq=contrast=1.06:saturation=0.9,fade=in:st=0:d=0.3[game_v];"
+		"color=black:s={w}x{h}:r=30:d={intro}[black];[black][game_v]concat=n=2:v=1:a=0[base];"
+		"{cards}"
 		"[2:v]format=rgba,scale={lw}:-1:flags=neighbor,fade=in:st={li}:d=1.2:alpha=1[logo];"
-		"[base][logo]overlay=(W-w)/2:{ly}:enable='gte(t,{li})',{texts},"
+		"[base][k3]overlay=(W-w)/2:{cy}:enable='lt(t,{card})'[b1];"
+		"[b1][k4]overlay=(W-w)/2:{cy}:enable='between(t,{card},{intro})'[b2];"
+		"[b2][logo]overlay=(W-w)/2:{ly}:enable='gte(t,{li})',{texts},"
 		"fade=out:st={fo}:d=0.6[v];"
-		"[1:a]atrim=start={lead},asetpts=PTS-STARTPTS,volume=1.4[game];"
+		"[1:a]atrim=start={skip},asetpts=PTS-STARTPTS,volume=1.4,adelay={ms}|{ms}[game];"
 		"{hits}[game]{hl}amix=inputs={na}:normalize=0:duration=first,"
 		"afade=out:st={fo}:d=0.6,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]"
-	).format(lead=LEAD, w=w, h=h, lw=logo_w, li=LOGO_IN, ly=logo_y, texts=texts,
+	).format(skip=LEAD + SKIP, w=w, h=h, intro=INTRO, cards=cards, card=CARD, cy=card_y,
+		lw=logo_w, li=LOGO_IN, ly=logo_y, texts=texts, ms=int(INTRO * 1000),
 		fo=LENGTH - 0.6, hits=hits, hl="".join("[h%d]" % n for n in range(len(HITS))),
 		na=len(HITS) + 1)
 	cmd = ["ffmpeg", "-v", "error", "-y",
 		"-framerate", "30", "-i", os.path.join(footage, "f%08d.png"),
 		"-i", os.path.join(footage, "f.wav"),
 		"-loop", "1", "-framerate", "30", "-i", LOGO,
+		"-loop", "1", "-framerate", "30", "-i", VKS,
+		"-loop", "1", "-framerate", "30", "-i", PORTO,
 		"-filter_complex", graph, "-map", "[v]", "-map", "[a]", "-t", str(LENGTH),
 		"-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p",
 		"-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]

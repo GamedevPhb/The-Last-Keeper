@@ -10,7 +10,7 @@ added in the edit.
 | `trailer_cut.gd` | The shots (`TRAILER`), on the opening cutscene's cast. Extra keys: `minutes`, `lamp`, `talk`. |
 | `trailer.tscn` / `trailer.gd` | Loads `main.tscn` and plays the cut; `-- shot=N` previews one shot. |
 | `record.sh` | Temporary `override.cfg` with the frame (480×270 or 270×480) and Movie Maker at 30 fps. |
-| `edit.py` | ffmpeg edit: 4× nearest upscale, captions (`CAPTIONS`), logo, booms, loudness. |
+| `edit.py` | ffmpeg edit: studio cards (VKS Games, Porto Indie, as in `ui/intro.gd`), 4× nearest upscale, captions (`CAPTIONS`), logo, booms, loudness. |
 
 ```bash
 tools/trailer/record.sh h ../trailer_out/h
