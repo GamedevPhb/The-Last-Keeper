@@ -83,7 +83,7 @@
 
 **Riscos novos desde 12/11**
 - **Escopo cresceu fora do plano**: combate, invasão, noites 2+, expansão da ilha, 8 idiomas e trailer do Catarse entraram, enquanto Musts da S2 (2.1, 2.3) e toda a S3 ficaram parados. Daqui até 13/12 (conteúdo travado), nada novo entra além das tarefas do Kanban abaixo.
-- **Idiomas não revisados**: es, fr, ru, zh_CN, ar e ja não têm revisor nativo, e o árabe exige direita-para-esquerda. Recomendação: a demo mostra só PT e EN no seletor; os outros voltam quando houver revisão.
+- **Idiomas não revisados**: es, fr, ru, zh_CN, ar e ja não têm revisor nativo; o árabe espelha o layout (RTL automático do Godot, tratado no menu principal), mas não foi conferido em tela. Recomendação: a demo mostra só PT e EN no seletor; os outros voltam quando houver revisão.
 - **Arte P0 com 12 dias até o travamento**: aplicar já o *fallback* do plano (textura + silhueta em primitivas) nos props que não ficarem prontos até 06/12.
 - **Noites 2+ na demo**: o "Continuar" após o amanhecer leva a conteúdo sem balanceamento nem revisão. Recomendação: a demo termina na noite 1 com uma tela de fim de demo (créditos + link do Catarse).
 
@@ -162,7 +162,7 @@ O cronograma detalhado (calendário, marcos, tarefas por sprint, checagem semana
 
 - ~~Expansão da ilha~~ ✅ (2026-11-12): terreno orgânico, fábricas de óleo/combustível, coleta, pesca, oficina, horta, torre de vigia, cerca e cenas de tutorial. Falta validar em jogo (FPS, navegação em declives, câmeras das cenas `tut_*`).
 - Noites 2–7 (já jogáveis pelo "Continuar", sem balanceamento nem revisão).
-- Idiomas es, fr, ru, zh_CN, ar e ja com revisão nativa (o árabe precisa de layout da direita para a esquerda).
+- Idiomas es, fr, ru, zh_CN, ar e ja com revisão nativa (no árabe, conferir em tela o espelhamento RTL de todas as telas).
 - Binóculo do jogador (zoom ×4), trailer de 60 s, propostas #74–#77.
 
 ## Como rodar os testes
