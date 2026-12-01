@@ -32,6 +32,6 @@ func _on_pickup(_by: Node) -> void:
 	var carried: int = GameState.oil_cans
 	if cans <= 0:
 		_pickup.enabled = false
-		GameState.say("Lata de óleo (%d na mochila). Era a última do tambor." % carried)
+		GameState.say(tr("Lata de óleo (%d na mochila). Era a última do tambor.") % carried)
 	else:
-		GameState.say("Lata de óleo (%d na mochila). Restam %d no tambor." % [carried, cans])
+		GameState.say(tr("Lata de óleo (%d na mochila). Restam %d no tambor.") % [carried, cans])

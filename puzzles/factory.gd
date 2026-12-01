@@ -116,10 +116,15 @@ func _on_interacted(by: Node) -> void:
 	_console.open(by as Player)
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_sync()
+
+
 func _sync() -> void:
 	if _switch == null:
 		return
-	_switch.prompt = "%s (%d pronta%s)" % [title, ready_units, "" if ready_units == 1 else "s"]
+	_switch.prompt = tr("%s (%d pronta)" if ready_units == 1 else "%s (%d prontas)") % [tr(title), ready_units]
 	if _lamp:
 		_lamp.albedo_color = Color(1.0, 0.6, 0.1) if running() else (Color(0.3, 1.0, 0.35) if ready_units > 0 else Color(0.2, 0.05, 0.04))
 

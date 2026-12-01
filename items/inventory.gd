@@ -80,8 +80,9 @@ static func stack_of(id: String) -> int:
 	return ITEMS[id].stack if ITEMS.has(id) else 1
 
 
+## Shown name, translated (the Portuguese name in ITEMS is the key).
 static func item_name(id: String) -> String:
-	return ITEMS[id].name if ITEMS.has(id) else id
+	return TranslationServer.translate(ITEMS[id].name) if ITEMS.has(id) else id
 
 
 func count(id: String) -> int:

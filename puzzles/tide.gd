@@ -33,13 +33,13 @@ func seconds_to_change() -> float:
 
 ## Tide board on the beach (`puzzles/hint_plate.gd`, source = this node).
 func hint_title() -> String:
-	return "MARÉ BAIXA\nPASSE" if _low else "MARÉ ALTA\nESPERE"
+	return tr("MARÉ BAIXA\nPASSE") if _low else tr("MARÉ ALTA\nESPERE")
 
 
 func hint_text() -> String:
 	var left := roundi(seconds_to_change())
-	var now := ("Maré baixa: as pedras seguram por mais uns %d s." % left) if _low else ("Maré alta: as pedras voltam em uns %d s." % left)
-	return "Régua de maré, marcada pelo vigia 4: \"Pedra seca, passe. Ouviu a água, volte. Ninguém espera no meio.\" %s" % now
+	var now := (tr("Maré baixa: as pedras seguram por mais uns %d s.") % left) if _low else (tr("Maré alta: as pedras voltam em uns %d s.") % left)
+	return tr("Régua de maré, marcada pelo vigia 4: \"Pedra seca, passe. Ouviu a água, volte. Ninguém espera no meio.\"") + " " + now
 
 
 func _process(delta: float) -> void:

@@ -65,9 +65,14 @@ func _on_interacted(by: Node) -> void:
 	_console.open(by as Player)
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_refresh()
+
+
 func _refresh() -> void:
 	# The HUD prefixes the key ("[E] ..."), so the prompt only says what it does.
-	_lock.prompt = "Cadeado de 3 dígitos (%d-%d-%d): girar os discos" % [_digits[0], _digits[1], _digits[2]]
+	_lock.prompt = tr("Cadeado de 3 dígitos (%d-%d-%d): girar os discos") % [_digits[0], _digits[1], _digits[2]]
 
 
 ## A small brass padlock on the hatch ring, so the thing to use is visible from a distance.

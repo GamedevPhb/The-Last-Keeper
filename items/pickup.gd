@@ -66,15 +66,21 @@ func collect(_by: Node = null) -> void:
 	var taken := count - left
 	count = left
 	# Always confirm what went into the pack and how many are carried now (tester feedback).
-	var text := "%s%s (%d na mochila)" % [INVENTORY.item_name(item), "" if taken == 1 else " x%d" % taken, GameState.inventory.count(item)]
+	var text := tr("%s (%d na mochila)") % [INVENTORY.item_name(item), GameState.inventory.count(item)] if taken == 1 \
+		else tr("%s x%d (%d na mochila)") % [INVENTORY.item_name(item), taken, GameState.inventory.count(item)]
 	if count <= 0:
 		GameState.say(text)
 		queue_free()
 	else:
-		GameState.say("%s. Inventário cheio: ficou %d no chão." % [text, count])
+		GameState.say(tr("%s. Inventário cheio: ficou %d no chão.") % [text, count])
 		_refresh()
 
 
 func _refresh() -> void:
 	var label := INVENTORY.item_name(item)
-	_switch.prompt = "Pegar %s" % label if count == 1 else "Pegar %s (x%d)" % [label, count]
+	_switch.prompt = tr("Pegar %s") % label if count == 1 else tr("Pegar %s (x%d)") % [label, count]
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and _switch:
+		_refresh()

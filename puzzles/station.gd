@@ -66,8 +66,14 @@ func _apply() -> void:
 	_switch.prompt = _prompt()
 
 
+## The interact prompt; `title` is a translation key (translated here or by the HUD).
 func _prompt() -> String:
-	return title
+	return tr(title)
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and _switch:
+		_switch.prompt = _prompt()
 
 
 func _on_interacted(by: Node) -> void:
