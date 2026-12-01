@@ -46,7 +46,7 @@ const SCENES := {
 		{"t": 0.0, "len": 9.0, "from": Vector3(-16.5, 1.8, 18.5), "to": Vector3(-18.0, 1.6, 17.5),
 			"look_from": Vector3(-20.4, 0.9, 14.7), "look_to": Vector3(-20.4, 0.9, 14.7), "cue": "gust",
 			"lines": [[0.8, "— O gerador. Combustível no tanque, depois as válvulas, A até D."],
-				[0.4, "— Na ordem do livro de registros. Aperte J. O rádio também sabe."]]},
+				[0.4, "— A ordem está no giz da parede. Quem veio antes deixou escrito."]]},
 		{"t": 9.0, "len": 10.0, "from": Vector3(-18.0, 1.6, 17.5), "to": Vector3(-19.0, 1.5, 17.0),
 			"look_from": Vector3(-20.4, 1.0, 14.7), "look_to": Vector3(-20.4, 1.2, 14.7),
 			"lines": [[0.6, "— Ligado, vá ao quadro de força. Rádio, luz, motor da lanterna."],
@@ -265,7 +265,8 @@ var _skip_hint := 4.0
 var _skipping := -1.0
 var _cues_played := {}
 var _lines: Array = []
-var _line := ""
+var _line := "" ## the line being typed, translated
+var _line_key := "" ## the same line in Portuguese (its key; who speaks is read from the dash)
 var _line_shown := 0.0
 var _line_hold := 0.0
 var _next_line_at := 0.0
@@ -355,7 +356,7 @@ func advance(delta: float) -> void:
 			_shot = -1
 			_lines.clear()
 			if not _line.is_empty():
-				_speaking(_line, false)
+				_speaking(_line_key, false)
 			_line = ""
 	if _t >= float(_shots[-1].t) + float(_shots[-1].len):
 		_finish()
@@ -490,10 +491,11 @@ func _update_dialog(delta: float, local: float) -> void:
 	if _line.is_empty():
 		if not _lines.is_empty() and local >= _next_line_at:
 			var entry: Array = _lines.pop_front()
-			_line = entry[1]
+			_line_key = entry[1]
+			_line = tr(_line_key)
 			_line_shown = 0.0
 			_line_hold = LINE_HOLD
-			_speaking(_line, true)
+			_speaking(_line_key, true)
 		else:
 			_dialog_frame.visible = false
 			return
@@ -503,7 +505,7 @@ func _update_dialog(delta: float, local: float) -> void:
 	else:
 		_line_hold -= delta
 		if _line_hold <= 0.0:
-			_speaking(_line, false)
+			_speaking(_line_key, false)
 			_line = ""
 			if not _lines.is_empty():
 				_next_line_at = local + float(_lines[0][0])

@@ -15,7 +15,13 @@ const DEFAULTS := {
 	"resolution": "960x720", ## windowed size, "WxH" (ignored in full screen)
 	"touch": 0, ## touch HUD: 0 auto (phones / touchscreens), 1 always, 2 never (TouchControls)
 	"touch_look": 0.012, ## radians per viewport pixel dragged on the right half
+	"locale": "", ## a LOCALES code; "" = the system language if supported, else pt_BR
 }
+
+## Languages offered in Options: [code, name in that language]. pt_BR is the source text (the keys
+## of locale/translations.csv); an empty cell there falls back to the Portuguese.
+const LOCALES := [["pt_BR", "Português"], ["en", "English"], ["es", "Español"], ["fr", "Français"],
+	["ru", "Русский"], ["zh_CN", "中文"], ["ar", "العربية"], ["ja", "日本語"]]
 
 ## Aspect choices: [label, ratio]; ratio 0 = whatever the window is (extra view beyond 4:3, no bars).
 const ASPECTS := [["4:3 (PS1)", 4.0 / 3.0], ["16:9", 16.0 / 9.0], ["16:10", 16.0 / 10.0], ["21:9", 21.0 / 9.0], ["Tela nativa", 0.0]]
@@ -25,6 +31,7 @@ const BASE := Vector2i(320, 240)
 
 var values := DEFAULTS.duplicate()
 var _video_key := ""
+var _fonts_locale := ""
 ## Headless tests run uncapped so the cap never slows them down.
 var _headless := DisplayServer.get_name() == "headless"
 
@@ -34,7 +41,40 @@ func _ready() -> void:
 	if file.load(PATH) == OK:
 		for key: String in DEFAULTS:
 			values[key] = file.get_value("options", key, DEFAULTS[key])
+	if locale_index(str(values["locale"])) < 0:
+		values["locale"] = system_locale()
+	load_translations()
 	apply()
+
+
+## The importer writes res://locale/translations.<code>.translation only for columns of
+## locale/translations.csv that have text; project.godot lists the ones imported so far. A column
+## filled in later is picked up here after reimport, without editing project.godot.
+static func load_translations() -> void:
+	var loaded := TranslationServer.get_loaded_locales()
+	for entry: Array in LOCALES:
+		var path := "res://locale/translations.%s.translation" % entry[0]
+		if not loaded.has(entry[0]) and ResourceLoader.exists(path):
+			TranslationServer.add_translation(load(path))
+
+
+## The system language when it is one of LOCALES (exact code, then by language), else pt_BR.
+static func system_locale() -> String:
+	var exact := locale_index(OS.get_locale())
+	if exact >= 0:
+		return LOCALES[exact][0]
+	var language := OS.get_locale_language()
+	for entry: Array in LOCALES:
+		if str(entry[0]).get_slice("_", 0) == language:
+			return entry[0]
+	return "pt_BR"
+
+
+static func locale_index(code: String) -> int:
+	for i in LOCALES.size():
+		if LOCALES[i][0] == code:
+			return i
+	return -1
 
 
 func set_value(key: String, value: Variant) -> void:
@@ -103,10 +143,16 @@ func apply() -> void:
 			var level: float = values["master"] if bus == "Master" else values["music" if bus == "Music" else "sfx"]
 			AudioServer.set_bus_volume_db(index, linear_to_db(maxf(level, 0.0001)))
 	RenderingServer.global_shader_parameter_set("psx_brightness", values["brightness"])
-	RenderingServer.global_shader_parameter_set("psx_vertex_snap", ProjectSettings.get_setting("shader_globals/psx_vertex_snap", {"value": 2.0})["value"] if values["jitter"] else 0.0)
+	RenderingServer.global_shader_parameter_set("psx_vertex_snap", ProjectSettings.get_setting("shader_globals/psx_vertex_snap", {"value": 2.5})["value"] if values["jitter"] else 0.0)
 	RenderingServer.global_shader_parameter_set("psx_crt", values["crt"])
 	RenderingServer.global_shader_parameter_set("psx_grain", values["grain"])
 	Engine.max_fps = 0 if _headless else int(values["fps"])
+	var locale := str(values["locale"])
+	if locale_index(locale) >= 0 and locale != _fonts_locale:
+		_fonts_locale = locale
+		UiKit.use_locale(locale) # the theme font keeps only the fallback (Arabic / CJK) this language needs
+	if locale_index(locale) >= 0 and TranslationServer.get_locale() != locale:
+		TranslationServer.set_locale(locale) # Controls re-translate; code-built texts listen for NOTIFICATION_TRANSLATION_CHANGED
 	_apply_video()
 	if is_inside_tree():
 		get_tree().call_group("player", "apply_settings", values["mouse"], values["stick"], values["fov"])

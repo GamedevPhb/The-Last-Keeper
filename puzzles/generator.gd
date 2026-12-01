@@ -2,8 +2,10 @@ extends Marker3D
 ## Generator in the shed. The four valves must be opened in the order the logbook gives,
 ## then the tank keeps it alive until the fuel runs out.
 
+const BEACON := preload("res://world/beacon.gd")
 const LABELS := ["A", "B", "C", "D"]
 const FUEL_BURN := 1.0 / 480.0 ## per second, times the night factor (night 1: about 14.5 real minutes per can)
+const TANK_FULL := 0.9 ## the tank refuses a can above this
 const BARRELS := [Vector3(-23.3, 0.9, 13.4), Vector3(-23.3, 0.9, 14.6), Vector3(-23.3, 0.9, 15.8)]
 
 var order: Array = [0, 1, 2, 3]
@@ -31,12 +33,12 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	_tank.prompt = "Abastecer o gerador (%d%%)" % roundi(fuel * 100.0)
+	_tank.prompt = tr("Abastecer o gerador (%d%%)") % roundi(fuel * 100.0)
 	if running:
 		fuel -= FUEL_BURN * GameState.night_factor() * (1.0 + 0.5 * GameState.progress()) * delta
 		if fuel <= 0.0:
 			fuel = 0.0
-			_stop("acabou o combustível")
+			_stop("O gerador parou: acabou o combustível.")
 
 
 func save_state() -> Dictionary:
@@ -56,10 +58,20 @@ func load_state(data: Dictionary) -> void:
 	for mat in _lights:
 		mat.albedo_color = Color(0.2, 0.6, 0.2) if running else Color(0.6, 0.15, 0.1)
 	_progress = 0
+	_sync_valves()
 
 
 func valve_order_text() -> String:
 	return ", ".join(order.map(func(i: int) -> String: return LABELS[i]))
+
+
+## Chalk on the shed wall above the valves (`puzzles/hint_plate.gd`, source = this station).
+func hint_title() -> String:
+	return tr("PARTIDA\n1. TANQUE CHEIO\n2. VÁLVULAS %s") % " · ".join(order.map(func(i: int) -> String: return LABELS[i]))
+
+
+func hint_text() -> String:
+	return tr("Giz na parede, letra do vigia 9: \"Partida: combustível no tanque primeiro (barris atrás do galpão). Depois as válvulas, nesta ordem: %s. Errou uma, a pressão cai e recomeça da primeira.\"") % valve_order_text()
 
 
 func _add(node_name: String, pos: Vector3, prompt_text: String, hold: float, radius: float) -> Interactable:
@@ -71,7 +83,7 @@ func _add(node_name: String, pos: Vector3, prompt_text: String, hold: float, rad
 
 
 func _add_valve(index: int) -> Interactable:
-	var valve := _add("Valve%s" % LABELS[index], Vector3(-0.85, 0.7, -0.9 + 0.6 * index), "Válvula %s" % LABELS[index], 0.0, 0.22)
+	var valve := _add("Valve%s" % LABELS[index], Vector3(-0.85, 0.7, -0.9 + 0.6 * index), tr("Válvula %s") % LABELS[index], 0.0, 0.22)
 	var wheel := MeshInstance3D.new()
 	var cylinder := CylinderMesh.new()
 	cylinder.top_radius = 0.09
@@ -88,6 +100,7 @@ func _add_valve(index: int) -> Interactable:
 	_lights.append(mat)
 	var label := Label3D.new()
 	label.text = LABELS[index]
+	label.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED # valve letters, not words
 	label.pixel_size = 0.004
 	label.font_size = 48
 	label.position = Vector3(0.12, 0.2, 0.0)
@@ -105,11 +118,12 @@ func _on_valve(_by: Node, index: int) -> void:
 		_lights[index].albedo_color = Color(0.2, 0.6, 0.2)
 		GameState.play("switch", global_position)
 		_progress += 1
+		_sync_valves()
 		if _progress == order.size():
 			_start()
 	else:
 		GameState.play("jam", global_position)
-		GameState.say("A pressão cai. Recomece as válvulas.")
+		GameState.say("A pressão cai. Recomece as válvulas (a ordem está no giz da parede).")
 		_reset()
 
 
@@ -123,12 +137,13 @@ func _start() -> void:
 	GameState.generator_on = true
 	GameState.play("gen_start", global_position)
 	GameState.say("O gerador ronca e pega.")
+	_sync_valves()
 
 
-func _stop(reason: String) -> void:
+func _stop(message: String) -> void:
 	running = false
 	GameState.generator_on = false
-	GameState.say("O gerador parou: %s." % reason)
+	GameState.say(message)
 	_reset()
 
 
@@ -136,15 +151,33 @@ func _reset() -> void:
 	_progress = 0
 	for mat in _lights:
 		mat.albedo_color = Color(0.6, 0.15, 0.1)
+	_sync_valves()
+
+
+## A valve already opened in the sequence (or all of them while the generator runs) is no
+## longer offered; a wrong valve, an empty tank or the generator stopping re-enables them all.
+func _sync_valves() -> void:
+	var opened: Array = order.slice(0, _progress)
+	for i in _valves.size():
+		_valves[i].enabled = not running and not opened.has(i)
 
 
 func _on_refuel(_by: Node) -> void:
+	if fuel >= TANK_FULL:
+		GameState.say(tr("O tanque do gerador está cheio (%d%%). Guarde a lata.") % roundi(fuel * 100.0))
+		return
 	if GameState.fuel_cans < 1:
-		GameState.say("Sem lata de combustível. Os barris ficam atrás do galpão.")
+		if GameState.oil_cans > 0:
+			GameState.say("Sem combustível. Óleo é da lâmpada; o gerador usa combustível (barris atrás do galpão).")
+		else:
+			GameState.say("Sem lata de combustível. Os barris ficam atrás do galpão.")
 		return
 	GameState.fuel_cans -= 1
+	var before := fuel
 	fuel = 1.0
 	GameState.play("clunk", global_position)
+	var left: int = GameState.fuel_cans
+	GameState.say(tr("Combustível +%d%% (tanque 100%%) · %s.") % [roundi((fuel - before) * 100.0), BEACON.cans_left_text(left)])
 
 
 func _on_barrel(_by: Node, barrel: Interactable) -> void:
@@ -153,4 +186,4 @@ func _on_barrel(_by: Node, barrel: Interactable) -> void:
 		return
 	barrel.enabled = false
 	GameState.play("clunk", barrel.global_position)
-	GameState.say("Você enche uma lata de combustível.")
+	GameState.say(tr("Lata de combustível (%d na mochila). Vai no tanque do gerador.") % GameState.fuel_cans)

@@ -15,19 +15,23 @@ func _init() -> void:
 
 
 func _prompt() -> String:
-	return "%s (%d)" % [title, uses_left()]
+	return "%s (%d)" % [tr(title), uses_left()]
 
 
 func _use(_by: Node) -> void:
 	spend_use()
 	var fish := randi_range(FISH_MIN, FISH_MAX)
 	GameState.give("fish", fish, global_position + Vector3(0.0, 0.5, 0.0))
-	var line := "A armadilha traz %d peixe%s" % [fish, "" if fish == 1 else "s"]
-	if randf() < WATER_CHANCE:
+	var water := randf() < WATER_CHANCE
+	if water:
 		GameState.give("water", 1, global_position + Vector3(0.0, 0.5, 0.0))
-		line += " e uma garrafa d'água"
+	var line: String
+	if fish == 1:
+		line = "A armadilha traz %d peixe e uma garrafa d'água." if water else "A armadilha traz %d peixe."
+	else:
+		line = "A armadilha traz %d peixes e uma garrafa d'água." if water else "A armadilha traz %d peixes."
 	GameState.play("clunk", global_position)
-	GameState.say(line + ".")
+	GameState.say(tr(line) % fish)
 
 
 func _build_body(root: Node3D) -> void:

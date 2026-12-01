@@ -21,14 +21,14 @@ func _can_use() -> bool:
 
 func _prompt() -> String:
 	if GameState.fence_level >= MAX_LEVEL:
-		return "Cerca e porta reforçadas"
-	return "%s (madeira x%d)" % ["Reforçar a cerca" if GameState.fence_level == 0 else "Reforçar a porta", COSTS[GameState.fence_level]]
+		return tr("Cerca e porta reforçadas")
+	return tr("Reforçar a cerca (madeira x%d)" if GameState.fence_level == 0 else "Reforçar a porta (madeira x%d)") % COSTS[GameState.fence_level]
 
 
 func _use(_by: Node) -> void:
 	var cost: int = COSTS[GameState.fence_level]
 	if GameState.inventory.count("wood") < cost or not GameState.inventory.remove("wood", cost):
-		GameState.say("Faltam tábuas: são %d de madeira." % cost)
+		GameState.say(tr("Faltam tábuas: são %d de madeira.") % cost)
 		return
 	GameState.fence_level += 1
 	GameState.play("clunk", global_position)

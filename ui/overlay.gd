@@ -15,7 +15,14 @@ const FLASH_ENERGY := 7.0
 const FLASH_RANGE := 20.0
 const LENS_ENERGY := 1.5 ## lens cleaner: stronger beam
 const LENS_RANGE := 1.6 ## and longer reach
+const FLASH_ANGLE := 30.0
+## The beam on PSX surfaces is drawn per pixel by the shaders (global `psx_flashlight`, see
+## shaders/psx_common.gdshaderinc): with forced vertex shading the SpotLight3D vanishes between the
+## big terrain vertices. The SpotLight3D stays only as a weak fill for StandardMaterial props.
+const FLASH_PIXEL_ENERGY := 2.2
+const FLASH_FILL := 0.35
 const MENU := "res://ui/main_menu.tscn"
+const CONTROLS_HEIGHT := 78.0 ## tallest the key list window gets in the pause menu
 const CONTROLS := "Teclado: WASD andar, Shift correr, Espaço pular, E interagir, F lanterna, R rádio, Tab inventário, J livro, Esc pausa.\nControle PS4: analógico esquerdo anda, direito olha, L3 corre, X pula, Quadrado interage, R1 lanterna, direcional para cima rádio, Triângulo inventário, L1 livro, Options pausa."
 
 var _pause: Control
@@ -170,15 +177,21 @@ func _toggle_flashlight() -> void:
 		var camera: Camera3D = get_tree().get_first_node_in_group("player").get_node("Head/Camera3D")
 		_flashlight = SpotLight3D.new()
 		_flashlight.spot_range = FLASH_RANGE
-		_flashlight.spot_angle = 30.0
-		_flashlight.light_energy = FLASH_ENERGY
+		_flashlight.spot_angle = FLASH_ANGLE
+		_flashlight.light_energy = FLASH_ENERGY * FLASH_FILL
 		_flashlight.light_color = Color(1, 0.95, 0.8)
 		camera.add_child(_flashlight)
 		_flashlight.visible = false
 	if not _flashlight.visible and GameState.flashlight_battery <= 0.0:
 		GameState.say("A lanterna está sem pilha. Procure pilhas na casa, no galpão e no porão.")
 		return
+	# The beam needs the flashlight in hand: switching it on brings it to the hotbar and selects it.
+	if not _flashlight.visible and not GameState.flashlight_ready():
+		if not GameState.hold("flashlight"):
+			return # it is on the inventory cursor
 	_flashlight.visible = not _flashlight.visible
+	if not _flashlight.visible:
+		_push_beam(0.0, FLASH_RANGE)
 	GameState.flashlight_on = _flashlight.visible
 	GameState.flashlight_toggled.emit(_flashlight.visible)
 	GameState.play("switch")
@@ -188,8 +201,17 @@ func _toggle_flashlight() -> void:
 func _process(_delta: float) -> void:
 	if _flashlight == null or not _flashlight.visible:
 		return
+	if GameState.has_flashlight and not GameState.flashlight_ready():
+		# another hotbar slot went into the hand: the flashlight goes off with it
+		_flashlight.visible = false
+		_push_beam(0.0, FLASH_RANGE)
+		GameState.flashlight_on = false
+		GameState.flashlight_toggled.emit(false)
+		GameState.play("switch")
+		return
 	if GameState.flashlight_battery <= 0.0 or not GameState.has_flashlight:
 		_flashlight.visible = false
+		_push_beam(0.0, FLASH_RANGE)
 		GameState.flashlight_on = false
 		GameState.flashlight_toggled.emit(false)
 		GameState.play("switch")
@@ -200,8 +222,23 @@ func _process(_delta: float) -> void:
 	var power := lerpf(0.3, 1.0, clampf(charge / GameState.FLASH_LOW, 0.0, 1.0))
 	if charge < GameState.FLASH_LOW and randf() < 0.08:
 		power *= 0.15
-	_flashlight.light_energy = FLASH_ENERGY * power * (LENS_ENERGY if boost else 1.0)
-	_flashlight.spot_range = FLASH_RANGE * (LENS_RANGE if boost else 1.0)
+	var strength := power * (LENS_ENERGY if boost else 1.0)
+	var reach := FLASH_RANGE * (LENS_RANGE if boost else 1.0)
+	_flashlight.light_energy = FLASH_ENERGY * FLASH_FILL * strength
+	_flashlight.spot_range = reach
+	_push_beam(FLASH_PIXEL_ENERGY * strength, reach)
+
+
+## Feeds the per-pixel beam of the PSX shaders (energy 0 turns it off).
+func _push_beam(energy: float, reach: float) -> void:
+	var outer := cos(deg_to_rad(FLASH_ANGLE))
+	var inner := cos(deg_to_rad(FLASH_ANGLE * 0.6))
+	RenderingServer.global_shader_parameter_set(&"psx_flashlight", Vector4(energy, reach, outer, inner))
+
+
+## Shader globals outlive the scene: never leave the beam on in the menu.
+func _exit_tree() -> void:
+	_push_beam(0.0, FLASH_RANGE)
 
 
 func _go_to_menu() -> void:
@@ -230,13 +267,14 @@ func _build_pause() -> Control:
 	_pause_box.add_child(HSeparator.new())
 	_pause_box.add_child(UiKit.button("Continuar", resume))
 	_pause_box.add_child(UiKit.button("Opções", _open_settings))
-	# The key list is taller than the 240 px screen: it scrolls inside a fixed-height window.
+	# The key list is taller than the 240 px screen: it scrolls inside a window sized by _fit_controls().
 	_controls = ScrollContainer.new()
-	_controls.custom_minimum_size = Vector2(236, 78)
+	_controls.custom_minimum_size = Vector2(236, CONTROLS_HEIGHT)
 	_controls.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	_controls.follow_focus = true
 	_controls.add_child(UiKit.label(CONTROLS, 224))
 	_controls.visible = false
+	_controls.visibility_changed.connect(_fit_controls)
 	_pause_box.add_child(UiKit.button("Controles", func() -> void: _controls.visible = not _controls.visible))
 	_pause_box.add_child(_controls)
 	_pause_box.add_child(UiKit.button("Menu principal", _go_to_menu))
@@ -246,6 +284,23 @@ func _build_pause() -> Control:
 	_settings.closed.connect(_close_settings)
 	root.add_child(_settings)
 	return root
+
+
+## The key list window takes the height the rest of the pause panel leaves on screen, up to
+## CONTROLS_HEIGHT: in Chinese and Japanese the heading and buttons are taller and a fixed window
+## pushed the panel past 240 px.
+func _fit_controls() -> void:
+	if not _controls.visible:
+		return
+	var panel := _pause_box.get_parent() as Control
+	var separation := _pause_box.get_theme_constant("separation")
+	var used := panel.get_theme_stylebox("panel").get_minimum_size().y
+	for child in _pause_box.get_children():
+		var control := child as Control
+		if control and control.visible and control != _controls:
+			used += control.get_combined_minimum_size().y + separation
+	var free := _pause_box.get_viewport_rect().size.y - used
+	_controls.custom_minimum_size.y = clampf(free, 24.0, CONTROLS_HEIGHT)
 
 
 func _open_settings() -> void:
@@ -303,12 +358,14 @@ func _entries() -> Array[Dictionary]:
 	var register := func(from: int, to: int) -> String:
 		var lines: Array[String] = []
 		for ship: Dictionary in GameState.SHIPS.slice(from, to):
-			lines.append("%s: %s" % [ship.call, ship.register])
+			lines.append("%s: %s" % [ship.call, tr(ship.register)])
 		return "\n".join(lines)
-	var note_list: Array[String] = GameState.notes.duplicate()
+	var note_list: Array[String] = []
+	for note: String in GameState.notes:
+		note_list.append(GameState.unpacked(note))
 	if GameState.previous_keeper_line() != "":
 		note_list.push_front(GameState.previous_keeper_line())
-	var notes := "\n\n".join(note_list) if not note_list.is_empty() else "Nada anotado ainda. Leia placas, etiquetas e inscrições pela ilha."
+	var notes := "\n\n".join(note_list) if not note_list.is_empty() else tr("Nada anotado ainda. Leia placas, etiquetas e inscrições pela ilha.")
 	var entries: Array[Dictionary] = [
 		{"title": "ROTINA DO VIGIA", "stamp": "Das 17:30 às 06:00",
 			"body": "Manter a luz acesa, atender o rádio e manter o gerador vivo.\n\nSem energia não há rádio. Sem luz os navios encalham."},
@@ -319,17 +376,21 @@ func _entries() -> Array[Dictionary]:
 		{"title": "ONDE PEGAR ÓLEO", "stamp": "Reservas",
 			"body": "O tambor está no ilhéu a leste, depois da praia. Só se cruza pelas pedras na maré baixa. Há 3 latas.\n\nNa casa, o porão tem reservas e a despensa (cadeado de 3 números).\n\nÁgua: cisterna junto do rádio."},
 		{"title": "GERADOR E ENERGIA", "stamp": "Galpão do gerador",
-			"body": "Abrir as válvulas na ordem: %s.\nCombustível: barris atrás do galpão. O tanque enche com uma lata.\n\nFusíveis: o gerador aguenta só dois circuitos por vez." % order},
+			"body": tr("Abrir as válvulas na ordem: %s.\nCombustível: barris atrás do galpão. O tanque enche com uma lata.\n\nFusíveis: o gerador aguenta só dois circuitos por vez.") % order},
 		{"title": "RÁDIO E CHAMADOS", "stamp": "Mesa do rádio",
 			"body": "Com o rádio ligado, chega uma chamada. Gire a sintonia até o sinal ficar claro, ouça a carga e compare com o registro. Igual: autorize. Diferente: recuse.\n\nSem luz no farol, o navio encalha."},
 		{"title": "REGISTRO DE CARGAS", "stamp": "Navios 1 a 3", "body": register.call(0, 3)},
 		{"title": "REGISTRO DE CARGAS", "stamp": "Navios 4 a 6",
-			"body": register.call(3, 6) + "\n\nCarga diferente da registrada: não autorize."},
-		{"title": "ANOTAÇÕES", "stamp": "Noite %d · até as %s" % [GameState.night, GameState.clock_text()], "body": notes},
+			"body": register.call(3, 6) + "\n\n" + tr("Carga diferente da registrada: não autorize.")},
+		{"title": "ANOTAÇÕES", "stamp": tr("Noite %d · até as %s") % [GameState.night, GameState.clock_text()], "body": notes},
 	]
 	if GameState.scenes_seen.get("portinho_friend", false):
 		entries.append({"title": "O BONEQUINHO", "stamp": "Mesa do rádio",
 			"body": "Achei no fundo do armário do rádio um bonequinho de lata, um farol com chapéu azul, polegar levantado. Não sei de quem era. Anselmo? Algum filho de vigia? Tem ferrugem só nas juntas, como se alguém o tivesse segurado por décadas. Pus na mesa, junto ao rádio. Não pedi companhia, mas o polegar parece saber de algo que eu não sei."})
+	# translated here, before book_layout.gd measures and wraps them (tr() of a translated text is harmless)
+	for entry: Dictionary in entries:
+		for key: String in ["title", "stamp", "body"]:
+			entry[key] = tr(entry[key])
 	return entries
 
 
@@ -423,10 +484,10 @@ func _build_fate() -> Control:
 	_fate_title.add_theme_font_size_override("font_size", UiKit.HEADING_SIZE)
 	_fate_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	box.add_child(_fate_title)
-	_fate_text = UiKit.label("", 260, Color(0.7, 0.64, 0.56))
+	_fate_text = UiKit.label("", 260, Color(0.82, 0.76, 0.66))
 	_fate_text.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	box.add_child(_fate_text)
-	_fate_book = UiKit.label("", 260, Color(0.5, 0.45, 0.38))
+	_fate_book = UiKit.label("", 260, Color(0.68, 0.62, 0.52))
 	_fate_book.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	box.add_child(_fate_book)
 	_fate_buttons = VBoxContainer.new()
@@ -449,7 +510,7 @@ func _retry() -> void:
 func _show_death(cause: String) -> void:
 	var fate: Dictionary = GameState.fate(cause)
 	var tone := Color(0.05, 0.0, 0.0)
-	_show_fate(fate, "%s. %s." % [GameState.clock_text(), cause.to_upper() if cause != "" else "SEM CAUSA"], tone, UiKit.BLOOD, true)
+	_show_fate(fate, "%s. %s." % [GameState.clock_text(), tr(cause).to_upper() if cause != "" else tr("SEM CAUSA")], tone, UiKit.BLOOD, true)
 
 
 func _show_fate(fate: Dictionary, header: String, tone: Color, title_color: Color, died: bool) -> void:
@@ -458,13 +519,13 @@ func _show_fate(fate: Dictionary, header: String, tone: Color, title_color: Colo
 	for panel: Node in [_inventory, _radio]:
 		panel.close()
 	_fate.get_node("Back").color = tone
-	_fate_title.text = fate["title"]
+	_fate_title.text = tr(fate["title"])
 	_fate_title.add_theme_color_override("font_color", title_color)
-	_fate_text.text = "%s\n\n%s\nNavios salvos: %d. Perdidos: %d." % [header, fate["text"], GameState.ships_saved, GameState.ships_lost]
+	_fate_text.text = "%s\n\n%s\n%s" % [header, tr(fate["text"]), tr("Navios salvos: %d. Perdidos: %d.") % [GameState.ships_saved, GameState.ships_lost]]
 	if GameState.invasion_summary() != "":
 		_fate_text.text += "\n" + GameState.invasion_summary()
-	var who := "Vigia %d" % (GameState.keeper_number() - 1 if died else GameState.keeper_number())
-	_fate_book.text = "Livro de registros, %s:\n«%s»" % [who, fate["book"]]
+	var who := tr("Vigia %d") % (GameState.keeper_number() - 1 if died else GameState.keeper_number())
+	_fate_book.text = tr("Livro de registros, %s:\n«%s»") % [who, tr(fate["book"])]
 	_fate_title.visible_ratio = 0.0
 	_fate_text.visible_ratio = 0.0
 	_fate_book.visible_ratio = 0.0
@@ -476,7 +537,7 @@ func _show_fate(fate: Dictionary, header: String, tone: Color, title_color: Colo
 		_fate_tween.kill()
 	_fate_tween = create_tween().set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
 	_fate_tween.tween_property(_fate, "modulate:a", 1.0, 2.0).set_delay(0.8)
-	_fate_tween.tween_property(_fate_title, "visible_ratio", 1.0, 0.07 * fate["title"].length())
+	_fate_tween.tween_property(_fate_title, "visible_ratio", 1.0, 0.07 * _fate_title.text.length())
 	_fate_tween.tween_interval(0.6)
 	_fate_tween.tween_property(_fate_text, "visible_ratio", 1.0, 0.045 * _fate_text.text.length())
 	_fate_tween.tween_interval(0.8)
@@ -491,15 +552,15 @@ func _show_fate(fate: Dictionary, header: String, tone: Color, title_color: Colo
 
 func _show_ending() -> void:
 	if GameState.lighthouse_failed():
-		_show_fate(GameState.FAILURE, "06:00. O FAROL FALHOU", Color(0.02, 0.04, 0.05), Color(0.55, 0.62, 0.62), false)
+		_show_fate(GameState.FAILURE, tr("06:00. O FAROL FALHOU"), Color(0.02, 0.04, 0.05), Color(0.55, 0.62, 0.62), false)
 		GameState.play("bell")
 		return
 	_pause.visible = false
 	_book.visible = false
 	for panel: Node in [_inventory, _radio]:
 		panel.close()
-	var verdict := "O farol resistiu." if GameState.ships_lost <= GameState.ships_saved else "Muitos não voltaram."
-	_ending_text.text = "06:00. AMANHECEU (noite %d)\n\nNavios salvos: %d\nNavios perdidos: %d\n%s\n%s" % [GameState.night, GameState.ships_saved, GameState.ships_lost, GameState.invasion_summary(), verdict]
+	var verdict := tr("O farol resistiu.") if GameState.ships_lost <= GameState.ships_saved else tr("Muitos não voltaram.")
+	_ending_text.text = tr("06:00. AMANHECEU (noite %d)\n\nNavios salvos: %d\nNavios perdidos: %d\n%s\n%s") % [GameState.night, GameState.ships_saved, GameState.ships_lost, GameState.invasion_summary(), verdict]
 	_ending.visible = true
 	(_ending_buttons.get_child(_ending_buttons.get_child_count() - 2) as Button).grab_focus.call_deferred()
 	GameState.play("bell")

@@ -20,7 +20,7 @@ func _use(_by: Node) -> void:
 	GameState.give("biscuit", BISCUITS, at)
 	GameState.give("water", WATER, at)
 	GameState.play("eat", global_position)
-	GameState.say("Você colhe %d bolachas e enche uma garrafa na cisterna." % BISCUITS)
+	GameState.say(tr("Você colhe %d bolachas e enche uma garrafa na cisterna.") % BISCUITS)
 
 
 func _build_body(root: Node3D) -> void:

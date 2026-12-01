@@ -22,6 +22,8 @@ const FLAME_MIN_PRESSURE := 25.0
 const SAFETY_PRESSURE := 90.0
 const SAFETY_DUMP_TO := 70.0
 const OIL_PER_CAN := 50.0
+## At or above this the tank refuses another can (it would spill most of it).
+const OIL_FULL := 90.0
 const FILL_TIME := 1.5
 const CLEAN_TIME := 3.0
 const WIND_HIT := 10.0
@@ -205,17 +207,28 @@ func working() -> bool:
 
 func status_text() -> String:
 	if valve_lock > 0.0:
-		return "AFOGADA %ds" % ceili(valve_lock)
+		return tr("AFOGADA %ds") % ceili(valve_lock)
 	if not lit:
-		return "SEM CHAMA · válvula aberta" if valve_open else "APAGADA"
-	var text := "ACESA · alcance %d%%" % roundi(beam_range() * 100.0)
+		return tr("SEM CHAMA · válvula aberta") if valve_open else tr("APAGADA")
+	var text := tr("ACESA · alcance %d%%") % roundi(beam_range() * 100.0)
 	if is_fixed():
-		text += " · FIXA"
+		text += " · " + tr("FIXA")
 	return text
 
 
 func can_refuel() -> bool:
-	return GameState.oil_cans > 0
+	return GameState.oil_cans > 0 and not tank_full()
+
+
+func tank_full() -> bool:
+	return oil >= OIL_FULL
+
+
+## "restam 2 latas" / "resta 1 lata" / "nenhuma lata na mochila" (translated).
+static func cans_left_text(count: int) -> String:
+	if count <= 0:
+		return TranslationServer.translate("nenhuma lata na mochila")
+	return TranslationServer.translate("resta 1 lata") if count == 1 else TranslationServer.translate("restam %d latas") % count
 
 
 func simulate(delta: float) -> void:
@@ -250,7 +263,7 @@ func simulate(delta: float) -> void:
 		if not GameState.powered("motor"):
 			wound = maxf(wound - spring_unwind * nf * delta, 0.0)
 		if oil <= 0.0:
-			_go_out("o óleo acabou")
+			_go_out("A lâmpada apagou: o óleo acabou.")
 		elif pressure < FLAME_MIN_PRESSURE:
 			_flame_out()
 	else:
@@ -289,13 +302,22 @@ func _spin(delta: float) -> void:
 
 # ---- Actions (called by the console, or directly by tests)
 
-## Pours one can (+50). Without a can nothing happens but the warning.
+## Pours one can (+50, one can per fill). Without a can, or with the tank full, nothing
+## happens but the warning; every pour says how much went in and how many cans are left.
 func refuel() -> bool:
-	if not can_refuel():
-		GameState.say("Sem óleo. O tambor está no ilhéu, e só dá para chegar na maré baixa.")
+	if tank_full():
+		GameState.say(tr("O tanque de óleo está cheio (%d%%). Guarde a lata para depois.") % roundi(oil))
+		return false
+	if GameState.oil_cans <= 0:
+		if GameState.fuel_cans > 0:
+			GameState.say("Sem óleo. Combustível é do gerador; a lâmpada queima óleo (tambor no ilhéu, na maré baixa).")
+		else:
+			GameState.say("Sem óleo. O tambor está no ilhéu, e só dá para chegar na maré baixa.")
 		return false
 	GameState.oil_cans -= 1
+	var before := oil
 	oil = minf(oil + OIL_PER_CAN, 100.0)
+	GameState.say(tr("Óleo +%d%% (tanque %d%%) · %s.") % [roundi(oil - before), roundi(oil), cans_left_text(GameState.oil_cans)])
 	return true
 
 
@@ -324,7 +346,7 @@ func toggle_valve() -> void:
 		return
 	if valve_lock > 0.0:
 		GameState.play("jam", global_position)
-		GameState.say("A válvula está travada de fuligem (%ds)." % ceili(valve_lock))
+		GameState.say(tr("A válvula está travada de fuligem (%ds).") % ceili(valve_lock))
 		return
 	if oil <= 0.0:
 		GameState.play("lamp_pfft", global_position)
@@ -391,10 +413,10 @@ func _flame_out() -> void:
 	GameState.say("A chama apagou: pressão baixa. Bombeie já, enquanto o queimador está quente.")
 
 
-func _go_out(reason: String) -> void:
+func _go_out(message: String) -> void:
 	valve_open = false
 	lit = false
-	GameState.say("A lâmpada apagou: %s." % reason)
+	GameState.say(message)
 
 
 func _sync_working() -> void:
@@ -414,6 +436,7 @@ func _on_interacted(by: Node) -> void:
 # ---- Physical feedback
 
 func _update_visuals() -> void:
+	_switch.prompt = tr("Console da lâmpada · óleo %d%%") % roundi(oil)
 	_head.visible = lit
 	_bulb.visible = lit
 	_glow.visible = lit

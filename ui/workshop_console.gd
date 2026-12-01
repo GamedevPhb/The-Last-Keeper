@@ -52,9 +52,9 @@ func _action_count() -> int:
 func _on_press(index: int, _still_held: Callable) -> void:
 	var recipe: Array = workshop.RECIPES[index]
 	if workshop.craft(index):
-		GameState.say("Você fabrica %d %s." % [recipe[1], W_ITEMS.item_name(recipe[0]).to_lower()])
+		GameState.say(tr("Você fabrica %d %s.") % [recipe[1], W_ITEMS.item_name(recipe[0]).to_lower()])
 	else:
-		GameState.say("Faltam materiais: %s." % _cost_text(recipe))
+		GameState.say(tr("Faltam materiais: %s.") % _cost_text(recipe))
 
 
 func _cost_text(recipe: Array) -> String:
@@ -65,7 +65,7 @@ func _cost_text(recipe: Array) -> String:
 
 
 func _refresh() -> void:
-	_header.text = "RESTOS x%d  CARVÃO x%d" % [GameState.inventory.count("scrap"), GameState.inventory.count("coal")]
+	_header.text = tr("RESTOS x%d  CARVÃO x%d") % [GameState.inventory.count("scrap"), GameState.inventory.count("coal")]
 	for i in _captions.size():
 		_captions[i].text = "%s x%d" % [W_ITEMS.item_name(workshop.RECIPES[i][0]), workshop.RECIPES[i][1]]
-	_status.text = "Custo: " + _cost_text(workshop.RECIPES[clampi(_focus, 0, _captions.size() - 1)])
+	_status.text = tr("Custo: %s") % _cost_text(workshop.RECIPES[clampi(_focus, 0, _captions.size() - 1)])

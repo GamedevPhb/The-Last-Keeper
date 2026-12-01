@@ -180,15 +180,28 @@ func _status_icon() -> TextureRect:
 
 
 func _help_text() -> String:
-	return "[1-4] ações  [A/D] foco  [E/Espaço] usar  [R/Q/Esc] fechar"
+	return tr("[1-4] ações  [A/D] foco  [E/Espaço] usar  [R/Q/Esc] fechar")
 
 
 func open(by: Player = null) -> void:
 	if GameState.radio_battery <= 0.0:
 		GameState.say("O portátil está sem bateria. Recarregue na base, na casa.")
 		return
+	_fit_screen()
 	super(by)
 	GameState.radio_open = true
+
+
+## The screen keeps its size whatever the call says: the lines that do not fit are cut (the log,
+## printed last, goes first). Without the cap a call in contact plus the log (up to 10 lines, more
+## when a long name wraps) grew the panel past 240 px. Measured on open: the line height depends on
+## the language's font (CJK lines are taller).
+func _fit_screen() -> void:
+	var font := _screen.get_theme_font("font")
+	var gap := _screen.get_theme_constant("line_spacing")
+	var inner := _screen.custom_minimum_size.y - _screen.get_theme_stylebox("normal").get_minimum_size().y
+	var line := font.get_height(_screen.get_theme_font_size("font_size")) + gap
+	_screen.max_lines_visible = maxi(floori((inner + gap) / line), 1)
 
 
 func close() -> void:
@@ -289,27 +302,27 @@ func screen_text() -> String:
 	var desk = _desk()
 	var loss := signal_loss()
 	if not GameState.powered("radio") or desk == null:
-		lines.append("SEM PORTADORA")
+		lines.append(tr("SEM PORTADORA"))
 	elif ship.is_empty():
-		lines.append("SEM CHAMADAS. AGUARDANDO.")
+		lines.append(tr("SEM CHAMADAS. AGUARDANDO."))
 	elif loss >= 1.0:
-		lines.append("CHAMADA ENTRANDO · ESPERA %d s" % ceili(ship.left))
+		lines.append(tr("CHAMADA ENTRANDO · ESPERA %d s") % ceili(ship.left))
 	elif _repeat_left > 0.0:
-		lines.append("... REPETINDO (%d s)" % ceili(_repeat_left))
+		lines.append(tr("... REPETINDO (%d s)") % ceili(_repeat_left))
 	elif ship.status != "contact":
-		lines.append("%sCHAMADA TOCANDO · %s" % ["(!) " if GameState.ringing and int(Time.get_ticks_msec() / 400) % 2 == 0 else "", desk.freq_text()])
-		lines.append("NOME  ????")
-		lines.append("RUMO  " + ship.get("bearing", "?"))
-		lines.append("CARGA ????")
-		lines.append("ESPERA %d s · ATENDA PARA OUVIR" % ceili(ship.left))
+		lines.append(("(!) " if GameState.ringing and int(Time.get_ticks_msec() / 400) % 2 == 0 else "") + tr("CHAMADA TOCANDO · %s") % desk.freq_text())
+		lines.append(tr("NOME  ????"))
+		lines.append(tr("RUMO  %s") % tr(ship.get("bearing", "?")))
+		lines.append(tr("CARGA ????"))
+		lines.append(tr("ESPERA %d s · ATENDA PARA OUVIR") % ceili(ship.left))
 	else:
-		lines.append("CHAMADA EM CONTATO · %s" % desk.freq_text())
-		lines.append("\"AQUI É O %s. PEDIMOS ATRACAÇÃO.\"" % garble(ship.call, loss, 1))
-		lines.append("RUMO  " + ship.get("bearing", "?"))
-		lines.append("CARGA " + garble(ship.claim, loss, 2))
-		lines.append("ESPERA %d s · COMPARE COM O LIVRO" % ceili(ship.left))
-		lines.append("AUTORIZE OU RECUSE")
+		lines.append(tr("CHAMADA EM CONTATO · %s") % desk.freq_text())
+		lines.append(tr("\"AQUI É O %s. PEDIMOS ATRACAÇÃO.\"") % garble(ship.call, loss, 1))
+		lines.append(tr("RUMO  %s") % tr(ship.get("bearing", "?")))
+		lines.append(tr("CARGA %s") % garble(tr(ship.claim), loss, 2))
+		lines.append(tr("ESPERA %d s · COMPARE COM O LIVRO") % ceili(ship.left))
+		lines.append(tr("AUTORIZE OU RECUSE"))
 	lines.append("")
 	for entry in GameState.call_log.slice(0, 3):
-		lines.append(entry)
+		lines.append(GameState.unpacked(entry))
 	return "\n".join(lines)

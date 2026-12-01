@@ -18,13 +18,21 @@ var _switch: Interactable
 
 
 func _ready() -> void:
-	var label := prompt if not prompt.is_empty() else "Coletar " + Inventory.item_name(kind).to_lower()
-	_switch = Interactable.create(label, hold_time, 0.6)
+	_switch = Interactable.create(_label(), hold_time, 0.6)
 	_switch.name = "Gather"
 	add_child(_switch)
 	_switch.interacted.connect(_on_gathered)
 	_apply()
 	add_to_group("saveable")
+
+
+func _label() -> String:
+	return prompt if not prompt.is_empty() else tr("Coletar %s") % Inventory.item_name(kind).to_lower()
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and _switch:
+		_switch.prompt = _label()
 
 
 func unlock_id() -> String:
@@ -44,7 +52,7 @@ func _on_gathered(_by: Node) -> void:
 	GameState.play("clunk", global_position)
 	spent_night = GameState.night
 	_apply()
-	GameState.say("Você coleta %d %s." % [amount, Inventory.item_name(kind).to_lower()] if taken > 0 else "Sem espaço: %s ficou no chão." % Inventory.item_name(kind).to_lower())
+	GameState.say(tr("Você coleta %d %s.") % [amount, Inventory.item_name(kind).to_lower()] if taken > 0 else tr("Sem espaço: %s ficou no chão.") % Inventory.item_name(kind).to_lower())
 
 
 func is_spent() -> bool:

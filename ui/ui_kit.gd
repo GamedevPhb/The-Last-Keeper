@@ -3,8 +3,22 @@ class_name UiKit
 ## `build_theme()` is baked into res://ui/theme.tres (project setting gui/theme/custom) by tests/make_theme.gd;
 ## the helpers below build common widgets.
 
+## Smallest text size anywhere (HUD, panels, book, drawn strings). At 320x240 without antialiasing,
+## DejaVu Serif Condensed Bold keeps every stroke from 9 px up; at 8 px it drops strokes ("f" turns
+## into "l", counters close). tests/ui_fit_test.gd fails on any visible text below it.
 const FONT_SIZE := 9
 const HEADING_SIZE := 14
+## DejaVu has no CJK or Arabic: the theme font falls back to Noto Naskh Arabic and Droid Sans
+## Fallback (ui/fonts/, see LICENSE-ASSETS.md), also without antialiasing. CJK at 9 px loses strokes,
+## so its glyphs are drawn CJK_SCALE larger (9 px text -> ~12 px ideograms) with the advance and line
+## height grown to match: zh_CN / ja get bigger text from one place. A fallback's taller metrics
+## would also raise every Label (Font.get_height takes the tallest fallback), so at runtime the theme
+## font keeps only the fallback its language needs (`use_locale()`, called by Settings); the 9 px
+## layouts of the other languages stay as they are (tests/ui_fit_test.gd).
+const FONT_PATH := "res://ui/fonts/DejaVuSerifCondensed-Bold.ttf"
+const ARABIC_FONT_PATH := "res://ui/fonts/NotoNaskhArabic-Bold.ttf"
+const CJK_FONT_PATH := "res://ui/fonts/DroidSansFallbackFull.ttf"
+const CJK_SCALE := 4.0 / 3.0
 
 const BONE := Color(0.88, 0.84, 0.7)
 const SEA := Color(0.62, 0.78, 0.68)
@@ -12,6 +26,10 @@ const BRASS := Color(0.78, 0.64, 0.34)
 const RUST := Color(0.36, 0.2, 0.11)
 const BLOOD := Color(0.72, 0.12, 0.09)
 const INK := Color(0.03, 0.05, 0.05)
+## Bright cream for HUD text that must read over the scene (prompt, messages, objective).
+const CREAM := Color(1.0, 0.94, 0.78)
+## Secondary text (key help, hints): warm grey, opaque, still well above the dark plates.
+const MUTED := Color(0.76, 0.72, 0.6)
 
 static var _cache := {}
 
@@ -19,18 +37,18 @@ static var _cache := {}
 static func build_theme() -> Theme:
 	if _cache.has("theme"):
 		return _cache["theme"]
-	var font: Font = load("res://ui/fonts/DejaVuSerifCondensed-Bold.ttf")
 	var t := Theme.new()
-	t.default_font = font
+	t.default_font = _build_font(_fallbacks("")) # every fallback; Settings trims them per language
 	t.default_font_size = FONT_SIZE
 
 	t.set_stylebox("panel", "PanelContainer", slab())
 	t.set_stylebox("panel", "Panel", slab())
 
 	t.set_color("font_color", "Label", BONE)
-	t.set_color("font_shadow_color", "Label", Color(0, 0, 0, 0.9))
+	t.set_color("font_shadow_color", "Label", Color(0, 0, 0, 1))
 	t.set_constant("shadow_offset_x", "Label", 1)
 	t.set_constant("shadow_offset_y", "Label", 1)
+	t.set_constant("line_spacing", "Label", 1) # default 3 spreads 9 px lines too far apart at 240 lines
 
 	for kind in ["Button", "CheckBox"]:
 		t.set_color("font_color", kind, BONE)
@@ -72,14 +90,91 @@ static func build_theme() -> Theme:
 	return t
 
 
+## The UI font, shared by every Control (the project theme's default font, so changing its fallbacks
+## reaches the whole UI) and by the Label3D signs.
+static func font() -> Font:
+	var theme := ThemeDB.get_project_theme()
+	if theme and theme.default_font is FontVariation:
+		return theme.default_font
+	if not _cache.has("font"):
+		_cache["font"] = _build_font(_fallbacks(""))
+	return _cache["font"]
+
+
+## DejaVu with every fallback, for text in any script whatever the language (the language picker).
+static func font_all() -> Font:
+	if not _cache.has("font_all"):
+		_cache["font_all"] = _build_font(_fallbacks(""))
+	return _cache["font_all"]
+
+
+## Keeps on the theme font only the fallback `locale` needs ("" = all of them).
+static func use_locale(locale: String) -> void:
+	var main := font() as FontVariation
+	if main:
+		main.fallbacks = _fallbacks(locale)
+
+
+static func _fallbacks(locale: String) -> Array[Font]:
+	var language := locale.get_slice("_", 0)
+	var list: Array[Font] = []
+	if language == "" or language == "ar":
+		list.append(_arabic_font())
+	if language == "" or language in ["zh", "ja"]:
+		if not _cache.has("cjk"):
+			var cjk := FontVariation.new()
+			cjk.base_font = load(CJK_FONT_PATH)
+			cjk.variation_transform = Transform2D.IDENTITY.scaled(Vector2(CJK_SCALE, CJK_SCALE))
+			# the transform scales the outlines only: widen each glyph and raise the line by the same amount
+			cjk.spacing_glyph = roundi(FONT_SIZE * (CJK_SCALE - 1.0))
+			cjk.spacing_top = roundi(FONT_SIZE * (CJK_SCALE - 1.0))
+			_cache["cjk"] = cjk
+		list.append(_cache["cjk"])
+	return list
+
+
+## Noto Naskh Arabic with DejaVu's line metrics. Naskh reserves room for stacked marks (at 9 px:
+## 10 px up, 6 down, against DejaVu's 9 + 3), so every Arabic line cost a third more height and
+## the 320x240 panels overflowed. Only the line box changes (ascent/descent of each size cache, read
+## by Font.get_height and by shaped text alike; a FontVariation's spacing would not reach
+## get_height through the fallback): glyphs keep their size and the deepest marks may touch the
+## 1 px line gap. The FontFile is shared, so this reaches the baked theme too.
+static func _arabic_font() -> Font:
+	var arabic: FontFile = load(ARABIC_FONT_PATH)
+	if not _cache.has("arabic_metrics"):
+		var main: FontFile = load(FONT_PATH)
+		for size in range(1, 129):
+			arabic.set_cache_ascent(0, size, main.get_ascent(size))
+			arabic.set_cache_descent(0, size, main.get_descent(size))
+		_cache["arabic_metrics"] = true
+	return arabic
+
+
+static func _build_font(fallbacks: Array[Font]) -> FontVariation:
+	var main := FontVariation.new()
+	main.base_font = load(FONT_PATH)
+	main.fallbacks = fallbacks
+	return main
+
+
 ## Big bevelled frame with rivets in the corners, used for every panel.
 static func slab() -> StyleBoxTexture:
 	return _nine("slab", 20, 7, Color(0.045, 0.075, 0.07, 0.96), BRASS, RUST, true, 9)
 
 
-## Thin version of the slab for HUD strips.
+## Thin version of the slab for HUD strips: a near-black face so text reads over fog and lamplight.
 static func bar() -> StyleBoxTexture:
-	return _plate(Color(0.04, 0.07, 0.07, 0.9), Color(0.5, 0.4, 0.22), INK)
+	return _plate(Color(0.012, 0.018, 0.018, 0.84), Color(0.5, 0.4, 0.22), INK)
+
+
+## `bar()` with tight margins, as the "normal" stylebox of a one-line HUD Label (it hugs the text).
+static func tag() -> StyleBoxTexture:
+	var box := bar()
+	box.content_margin_left = 4
+	box.content_margin_right = 4
+	box.content_margin_top = 2
+	box.content_margin_bottom = 1
+	return box
 
 
 static func _plate(face: Color, hi: Color, lo: Color) -> StyleBoxTexture:

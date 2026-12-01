@@ -81,6 +81,15 @@ func look_by(yaw: float, pitch: float) -> void:
 	_head.rotation.x = clampf(_head.rotation.x, deg_to_rad(-85.0), deg_to_rad(85.0))
 
 
+## Moves the keeper instantly (shortcuts, cutscenes) without counting it as a fall.
+func teleport(to: Transform3D) -> void:
+	global_transform = to
+	velocity = Vector3.ZERO
+	_head.rotation.x = 0.0
+	_air_peak = to.origin.y
+	_was_on_floor = true
+
+
 func apply_settings(mouse: float, stick: float, fov: float) -> void:
 	mouse_sensitivity = mouse
 	stick_sensitivity = stick
@@ -97,13 +106,16 @@ func _physics_process(delta: float) -> void:
 		velocity.y -= _gravity * delta
 	elif Input.is_action_just_pressed("jump") and not locked:
 		velocity.y = jump_velocity
+		GameState.stamina_jump()
 		jumped.emit()
 
 	var frozen := locked or GameState.dead
 	var input := Vector2.ZERO if frozen else Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var direction := (transform.basis * Vector3(input.x, 0.0, input.y)).normalized()
+	# Sprint (keyboard, pad or the touch stick at its rim) spends stamina; winded, it is just a walk.
 	var sprinting := Input.is_action_pressed("sprint") and input != Vector2.ZERO and GameState.can_sprint()
 	GameState.sprinting = sprinting
+	GameState.tick_stamina(delta, sprinting, input != Vector2.ZERO)
 	var speed := sprint_speed if sprinting else walk_speed
 	velocity.x = move_toward(velocity.x, direction.x * speed, acceleration * delta)
 	velocity.z = move_toward(velocity.z, direction.z * speed, acceleration * delta)

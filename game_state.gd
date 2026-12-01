@@ -22,6 +22,8 @@ signal item_given(id: String)
 signal radio_requested
 ## The weapon in hand changed (or its magazine did): viewmodel and HUD redraw.
 signal weapon_changed
+## The selected hotbar slot changed (hands and HUD redraw).
+signal hotbar_changed
 ## Screen impact: a white flash and/or a camera shake (amplitude in meters of view offset).
 signal impact(flash: bool, shake: float)
 ## A loud action (a shot, a swing) at a point; `radius` is how far it carries (enemies listen).
@@ -67,6 +69,15 @@ const COLD_TIME := 60.0 ## real seconds of doubled hunger after a soaking
 const COLD_FROM := 26 * 60 ## 02:00: hunger x1.5 outdoors
 const HEAVY_CANS := 4 ## oil + fuel cans that stop sprinting
 
+# Stamina (GDD 4.10), per real second: sprinting is a resource.
+const STAMINA_DRAIN := 100.0 / 6.0 ## empty after ~6 s of sprinting
+const STAMINA_REGEN_WALK := 20.0 ## full in ~5 s walking
+const STAMINA_REGEN_REST := 100.0 / 3.5 ## full in ~3.5 s standing still
+const STAMINA_PAUSE := 1.0 ## seconds without spending before it starts to come back
+const STAMINA_JUMP := 10.0
+const STAMINA_RECOVER := 30.0 ## winded until it climbs back here
+const STAMINA_LOW_NEED := 25.0 ## thirst or hunger below this: drain x1.5, regen x0.6
+
 # Portable radio battery (GDD 4.8), per real second.
 const RADIO_OPEN_DRAIN := 0.5
 const RADIO_IDLE_DRAIN := 0.05
@@ -111,7 +122,9 @@ var flashlight_on := false
 ## True while a story scene plays: the night clock, status and radio wait for it.
 var scene_active := false
 ## Weapon in hand ("" = bare hands) and the rounds loaded in each firearm's magazine.
+## Derived from the selected hotbar slot (`inventory.selected`) unless the keeper holstered it.
 var equipped := ""
+var _holstered := false
 const EMERGE_RANGE := 45.0
 var _last_impact := -100.0
 var mags := {"pistol": 0, "shotgun": 0}
@@ -153,6 +166,10 @@ var death_cause := ""
 ## Set by the Player every physics frame.
 var player: Node3D
 var sprinting := false
+## 0-100. Hitting 0 leaves the keeper winded (no sprint) until STAMINA_RECOVER.
+var stamina := 100.0
+var winded := false
+var _stamina_pause := 0.0
 var in_water := false
 var cold_left := 0.0
 var _critical := {"thirst": false, "hunger": false, "health": false}
@@ -246,7 +263,9 @@ const FLASH_LOW := 20.0 ## below this the beam dims and flickers
 
 func _ready() -> void:
 	_load_keepers()
-	inventory.changed.connect(func() -> void: changed.emit())
+	inventory.changed.connect(func() -> void:
+		_sync_hand()
+		changed.emit())
 	ship_event.connect(_on_ship_event)
 
 
@@ -293,14 +312,17 @@ func reset() -> void:
 	_last_hour = -1
 	minutes = START_MINUTES
 	inventory.clear()
+	inventory.selected = 0
 	equipped = ""
-	mags = {"pistol": 0, "shotgun": 0}
+	_holstered = false
+	mags ={"pistol": 0, "shotgun": 0}
 	thirst = THIRST_START
 	hunger = HUNGER_START
 	health = 100.0
 	dead = false
 	death_cause = ""
 	sprinting = false
+	_reset_stamina()
 	flashlight_on = false
 	flashlight_battery = 100.0
 	lens_left = 0.0
@@ -348,26 +370,76 @@ func reset() -> void:
 
 # ---- Weapons
 
-## Puts a weapon in hand ("" = holster). False if it is not in the inventory.
+## Puts a weapon in hand ("" = holster): it moves into the hotbar if needed and gets selected.
+## False if it is not in the inventory.
 func equip(id: String) -> bool:
-	if id != "" and (not WEAPON_DEFS.is_weapon(id) or inventory.count(id) <= 0):
+	if id == "":
+		if equipped != "":
+			_holstered = true
+			_sync_hand()
+		return true
+	if not WEAPON_DEFS.is_weapon(id) or inventory.count(id) <= 0:
 		return false
 	if id == equipped:
 		return true
-	equipped = id
-	if id != "":
-		say("%s na mão." % INVENTORY.item_name(id))
-	weapon_changed.emit()
+	return hold(id)
+
+
+# ---- Hotbar (first inventory row): what the keeper holds
+
+## Id of the item in the selected hotbar slot ("" if empty).
+func held_item() -> String:
+	return inventory.selected_id()
+
+
+## Selects a hotbar slot (wraps). Selecting the slot already selected draws / holsters its weapon.
+func select_hotbar(index: int) -> void:
+	index = posmod(index, INVENTORY.HOTBAR)
+	if index == inventory.selected:
+		if WEAPON_DEFS.is_weapon(held_item()):
+			_holstered = not _holstered
+	else:
+		inventory.selected = index
+		_holstered = false
+	_sync_hand()
+	hotbar_changed.emit()
+
+
+func cycle_hotbar(step: int) -> void:
+	select_hotbar(inventory.selected + step)
+
+
+## Moves `id` into the hotbar (first free slot, else swapping with the selected one) and selects
+## it. False if it is not carried in a slot.
+func hold(id: String, quiet := false) -> bool:
+	var was_holstered := _holstered
+	_holstered = true # no hand change while the stack moves; settled below
+	var index: int = inventory.bring_to_hotbar(id)
+	if index < 0:
+		_holstered = was_holstered
+		return false
+	inventory.selected = index
+	_holstered = false
+	_sync_hand(quiet)
+	hotbar_changed.emit()
 	return true
 
 
-## Cycles bare hands -> axe -> pistol -> shotgun over what the keeper carries.
-func cycle_weapon() -> void:
-	var owned: Array[String] = [""]
-	for id: String in WEAPON_DEFS.ORDER:
-		if inventory.count(id) > 0:
-			owned.append(id)
-	equip(owned[(owned.find(equipped) + 1) % owned.size()])
+## The beam can shine: the flashlight is in hand, or in the off hand while a weapon is drawn (GDD 4.11).
+func flashlight_ready() -> bool:
+	return has_flashlight and (held_item() == "flashlight" or equipped != "")
+
+
+## `equipped` follows the selected slot: its weapon, unless holstered.
+func _sync_hand(quiet := false) -> void:
+	var id := held_item()
+	var want := id if WEAPON_DEFS.is_weapon(id) and not _holstered else ""
+	if want == equipped:
+		return
+	equipped = want
+	if want != "" and not quiet:
+		say(tr("%s na mão.") % INVENTORY.item_name(want))
+	weapon_changed.emit()
 
 
 ## Rounds of the equipped firearm's ammo still in the inventory (0 for the axe / bare hands).
@@ -413,7 +485,7 @@ func give(id: String, amount: int, at := Vector3.INF) -> int:
 	var rest: int = inventory.add(id, amount)
 	if rest > 0:
 		drop_item(id, rest, at)
-		say("Inventário cheio: %s ficou no chão." % INVENTORY.item_name(id))
+		say(tr("Inventário cheio: %s ficou no chão.") % INVENTORY.item_name(id))
 	if amount - rest > 0:
 		item_given.emit(id)
 	return amount - rest
@@ -535,7 +607,7 @@ func portinho_sweep(lamp_ok: bool, reaches: bool) -> bool:
 		portinho_solved = true
 		play_scene("portinho_friend")
 	else:
-		say("O gigante responde ao feixe (%d/%d)." % [portinho_sweeps, PORTINHO_SWEEPS])
+		say(tr("O gigante responde ao feixe (%d/%d).") % [portinho_sweeps, PORTINHO_SWEEPS])
 	return true
 
 
@@ -595,7 +667,7 @@ func use_battery() -> bool:
 		return false
 	flashlight_battery = minf(flashlight_battery + BATTERY_CHARGE, 100.0)
 	play("switch")
-	say("Pilha nova na lanterna: %d%%." % roundi(flashlight_battery))
+	say(tr("Pilha nova na lanterna: %d%%.") % roundi(flashlight_battery))
 	changed.emit()
 	return true
 
@@ -618,7 +690,44 @@ func use_lens_cleaner() -> bool:
 
 
 func can_sprint() -> bool:
-	return thirst > 0.0 and hunger > 0.0 and oil_cans + fuel_cans < HEAVY_CANS
+	return thirst > 0.0 and hunger > 0.0 and oil_cans + fuel_cans < HEAVY_CANS and not winded and stamina > 0.0
+
+
+# ---- Stamina
+
+## Advances stamina by `delta` real seconds (called by the Player every physics frame).
+## Sprinting drains it; after STAMINA_PAUSE without spending it refills, faster standing still.
+func tick_stamina(delta: float, is_sprinting: bool, moving: bool) -> void:
+	var low_need := thirst < STAMINA_LOW_NEED or hunger < STAMINA_LOW_NEED
+	if is_sprinting:
+		_spend_stamina(STAMINA_DRAIN * (1.5 if low_need else 1.0) * delta)
+		return
+	if _stamina_pause > 0.0:
+		_stamina_pause = maxf(_stamina_pause - delta, 0.0)
+		return
+	var regen := STAMINA_REGEN_WALK if moving else STAMINA_REGEN_REST
+	stamina = minf(stamina + regen * (0.6 if low_need else 1.0) * delta, 100.0)
+	if winded and stamina >= STAMINA_RECOVER:
+		winded = false
+
+
+## A jump costs STAMINA_JUMP (it can leave the keeper winded).
+func stamina_jump() -> void:
+	_spend_stamina(STAMINA_JUMP)
+
+
+func _spend_stamina(amount: float) -> void:
+	stamina = maxf(stamina - amount, 0.0)
+	_stamina_pause = STAMINA_PAUSE
+	if stamina <= 0.0 and not winded:
+		winded = true
+		play("winded")
+
+
+func _reset_stamina() -> void:
+	stamina = 100.0
+	winded = false
+	_stamina_pause = 0.0
 
 
 # ---- Keeper status
@@ -746,8 +855,8 @@ func keeper_number() -> int:
 func previous_keeper_line() -> String:
 	if keepers_lost <= 0:
 		return ""
-	var book: String = fate(last_death.get("cause", ""))["book"]
-	return "VIGIA %d\n\nO vigia %d morreu às %s. A última linha dele ainda estava fresca:\n«%s»" % [
+	var book: String = tr(fate(last_death.get("cause", ""))["book"])
+	return tr("VIGIA %d\n\nO vigia %d morreu às %s. A última linha dele ainda estava fresca:\n«%s»") % [
 		keeper_number(), keeper_number() - 1, last_death.get("clock", "??:??"), book]
 
 
@@ -813,8 +922,8 @@ func to_save() -> Dictionary:
 		"slots": inventory.slots.duplicate(true), "cursor": inventory.cursor.duplicate(),
 		"thirst": thirst, "hunger": hunger, "health": health, "dead": dead, "death_cause": death_cause,
 		"scenes_seen": scenes_seen.duplicate(), "flashlight_battery": flashlight_battery, "lens_left": lens_left,
-		"cold_left": cold_left, "radio_battery": radio_battery, "radio_docked": radio_docked,
-		"equipped": equipped, "mags": mags.duplicate(),
+		"cold_left": cold_left, "stamina": stamina, "winded": winded, "radio_battery": radio_battery, "radio_docked": radio_docked,
+		"equipped": equipped, "hotbar": inventory.selected, "mags": mags.duplicate(),
 		"invasion_active": invasion_active, "invasion_done": invasion_done, "invasion_wave": invasion_wave,
 		"invasion_kills": invasion_kills, "invasion_spent": invasion_spent, "invasion_crate": invasion_crate,
 		"fence_level": fence_level,
@@ -839,6 +948,8 @@ func from_save(data: Dictionary) -> void:
 	var saved_breakers: Dictionary = data.get("breakers", {})
 	for circuit: String in breakers:
 		breakers[circuit] = saved_breakers.get(circuit, false)
+	inventory.selected = clampi(int(data.get("hotbar", 0)), 0, INVENTORY.HOTBAR - 1)
+	_holstered = true # no "na mão" while the slots refill; the hand is settled below
 	inventory.load_slots(data.get("slots", []), data.get("cursor", {}))
 	var saved_mags: Dictionary = data.get("mags", {})
 	for firearm: String in mags:
@@ -859,9 +970,12 @@ func from_save(data: Dictionary) -> void:
 	portinho_hinted = saved_portinho.get("hinted", false)
 	_portinho_reach_said = false
 	invasion_left = 0
-	equipped = str(data.get("equipped", ""))
-	if equipped != "" and inventory.count(equipped) <= 0:
-		equipped = ""
+	var saved_weapon := str(data.get("equipped", ""))
+	_holstered = false
+	if saved_weapon == "" or not hold(saved_weapon, true):
+		# an empty hand over a weapon slot means it was holstered
+		_holstered = WEAPON_DEFS.is_weapon(held_item())
+		_sync_hand(true)
 	weapon_changed.emit()
 	thirst = data.get("thirst", THIRST_START)
 	hunger = data.get("hunger", HUNGER_START)
@@ -869,6 +983,9 @@ func from_save(data: Dictionary) -> void:
 	dead = data.get("dead", false)
 	death_cause = data.get("death_cause", "")
 	cold_left = data.get("cold_left", 0.0)
+	stamina = clampf(float(data.get("stamina", 100.0)), 0.0, 100.0)
+	winded = bool(data.get("winded", false)) and stamina < STAMINA_RECOVER
+	_stamina_pause = 0.0
 	scenes_seen = data.get("scenes_seen", {}).duplicate()
 	if lamp_lit_once:
 		scenes_seen["lamp"] = true # an old save: the lamp is already burning
@@ -910,8 +1027,32 @@ func set_panel_open(panel: Object, open: bool) -> void:
 		panel_changed.emit(now)
 
 
+## Shows `text` on the HUD, translated (the Portuguese text is the key in locale/translations.csv).
+## Formatted lines translate before formatting: `say(tr("Onda %d vencida. Recarregue.") % n)`; translating twice is harmless.
 func say(text: String) -> void:
-	toast.emit(text)
+	toast.emit(tr(text))
+
+
+## Lines kept for later (notes, call log) stay in Portuguese, the translation key, and are translated
+## when shown, so they follow the language picked in Options. `packed()` keeps a key with its format
+## arguments (string arguments are translated too, e.g. cargo names); `unpacked()` gives the shown text.
+const PACK := "\u001f"
+
+
+static func packed(key: String, args: Array) -> String:
+	return PACK + JSON.stringify([key, args])
+
+
+static func unpacked(text: String) -> String:
+	if not text.begins_with(PACK):
+		return TranslationServer.translate(text)
+	var data: Variant = JSON.parse_string(text.substr(PACK.length()))
+	if not (data is Array and data.size() == 2 and data[1] is Array):
+		return text
+	var args: Array = []
+	for arg: Variant in data[1]:
+		args.append(TranslationServer.translate(arg) if arg is String else arg)
+	return TranslationServer.translate(str(data[0])) % args
 
 
 func play(sound_name: String, position := Vector3.INF) -> void:
@@ -960,6 +1101,7 @@ func advance_night() -> void:
 	health = 100.0
 	dead = false
 	death_cause = ""
+	_reset_stamina()
 	flashlight_on = false
 	flashlight_battery = 100.0
 	lens_left = 0.0
@@ -1016,6 +1158,7 @@ func tension() -> float:
 	return clampf(value, 0.0, 1.0)
 
 
+## `text` is a key or a `packed()` line; the radio panel shows it with `unpacked()`.
 func log_call(text: String) -> void:
 	call_log.push_front(text)
 	if call_log.size() > 6:
@@ -1052,10 +1195,10 @@ func breakers_on() -> int:
 func invasion_summary() -> String:
 	if not invasion_done and not invasion_active:
 		return ""
-	var line := "A maré: %d afogados abatidos" % invasion_kills
 	if invasion_spent > 0:
-		line += ", %d tiros gastos" % invasion_spent
-	return line + (". A maré recuou." if invasion_done else ". Ela não recuou.")
+		var spent := "A maré: %d afogados abatidos, %d tiros gastos. A maré recuou." if invasion_done else "A maré: %d afogados abatidos, %d tiros gastos. Ela não recuou."
+		return tr(spent) % [invasion_kills, invasion_spent]
+	return tr("A maré: %d afogados abatidos. A maré recuou." if invasion_done else "A maré: %d afogados abatidos. Ela não recuou.") % invasion_kills
 
 
 ## Firearm rounds the keeper holds (magazines plus spare ammo), for counting what was spent.
@@ -1077,36 +1220,36 @@ func add_note(text: String) -> void:
 		changed.emit()
 
 
-## What the keeper should do next, derived from what has already happened.
+## What the keeper should do next, derived from what has already happened (translated).
 func objective() -> String:
 	var text := _base_objective()
 	if portinho_active() and lamp_lit_once:
-		text += "\nUm farol gigante acena no horizonte a nordeste: varra-o com o feixe da lâmpada (%d/%d)." % [portinho_sweeps, PORTINHO_SWEEPS]
+		text += "\n" + tr("Um farol gigante acena no horizonte a nordeste: varra-o com o feixe da lâmpada (%d/%d).") % [portinho_sweeps, PORTINHO_SWEEPS]
 	return text
 
 
 func _base_objective() -> String:
 	if not chest_opened:
-		return "Abra o baú aqui no píer e pegue os suprimentos."
+		return tr("Abra o baú aqui no píer e pegue os suprimentos.")
 	if not book_read:
-		return "Siga a trilha até a casa do vigia, a leste. Na mesa do rádio, leia o livro de registros (E)."
+		return tr("Siga a trilha até a casa do vigia, a leste. Na mesa do rádio, leia o livro de registros (E).")
 	if not generator_started:
-		return "Ligue o gerador no galpão, a oeste: abasteça o tanque com combustível e abra as válvulas na ordem do livro."
+		return tr("Ligue o gerador no galpão, a oeste. A partida está escrita a giz na parede.")
 	if not breakers.values().has(true):
-		return "Ligue os disjuntores na caixa de fusíveis, dentro da casa. O gerador aguenta só dois."
+		return tr("Ligue os disjuntores no quadro de força da casa. Leia a plaqueta embaixo dele.")
 	if not lamp_lit_once:
 		if oil_cans == 0:
-			return "Sem óleo! O tambor fica no ilhéu a leste: cruze as pedras na maré baixa."
-		return "Suba o farol, ao norte, e use o console da lâmpada:\n1) abasteça o óleo; 2) segure AQUECER e bombeie até temperatura e pressão ficarem NO VERDE; 3) só então abra a válvula (frio afoga!); 4) dê corda no ritmo."
+			return tr("Sem óleo! O tambor fica no ilhéu a leste. A régua na praia mostra a maré.")
+		return tr("Suba o farol, ao norte, e acenda a lâmpada. A placa ao lado do console ensina.")
 	if tutorial() and ships_saved + ships_lost == 0:
-		return "Lâmpada acesa! Agora atenda o rádio na casa: sintonize, compare a carga com o livro (J) e autorize ou recuse."
-	var line := "Mantenha a luz acesa e atenda o rádio até as 06:00."
+		return tr("Lâmpada acesa! Atenda o rádio na casa. O cartão na parede da mesa ensina.")
+	var line := tr("Mantenha a luz acesa e atenda o rádio até as 06:00.")
 	if oil_cans == 0:
-		line += "\nSem óleo na mochila: o tambor fica no ilhéu a leste, na maré baixa."
+		line += "\n" + tr("Sem óleo na mochila: o tambor fica no ilhéu a leste, na maré baixa.")
 	elif fuel_cans == 0 and not generator_on:
-		line += "\nGerador parado: há combustível nos barris atrás do galpão."
+		line += "\n" + tr("Gerador parado: há combustível nos barris atrás do galpão.")
 	if tutorial() and generator_started and unlocked("oil_factory"):
-		line += "\nDica: as fábricas, perto do galpão, viram lenha, gordura e algas em óleo, e lenha, carvão e restos em combustível."
+		line += "\n" + tr("Dica: as fábricas, perto do galpão, viram lenha, gordura e algas em óleo, e lenha, carvão e restos em combustível.")
 	return line
 
 
