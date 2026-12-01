@@ -291,7 +291,7 @@ func _refresh() -> void:
 			tint = Color(0.55, 0.55, 0.55)
 		_buttons[i].modulate = tint
 	var action: Dictionary = ACTIONS[_focus]
-	_hint.text = "[%d] %s · %s" % [_focus + 1, action.name, _hint_for(_focus)]
+	_hint.text = "[%d] %s · %s" % [_focus + 1, tr(action.name), _hint_for(_focus)]
 	if _held >= 0 and ACTIONS[_held].kind == Kind.TIMED:
 		_bar.value = _hold_time / _hold_needed(_held)
 	elif _held == HEAT:
@@ -303,13 +303,13 @@ func _refresh() -> void:
 ## The FILL hint carries the cans in the pack and the tank state; the others are static.
 func _hint_for(index: int) -> String:
 	if index != FILL:
-		return ACTIONS[index].hint
+		return tr(ACTIONS[index].hint)
 	if beacon.tank_full():
-		return "tanque cheio (%d%%) · guarde a lata" % roundi(beacon.oil)
+		return tr("tanque cheio (%d%%) · guarde a lata") % roundi(beacon.oil)
 	var cans: int = GameState.oil_cans
 	if cans <= 0:
-		return "sem lata de óleo na mochila"
-	return "segure 1,5 s · +%d%% · %d na mochila" % [roundi(minf(Beacon.OIL_PER_CAN, 100.0 - beacon.oil)), cans]
+		return tr("sem lata de óleo na mochila")
+	return tr("segure 1,5 s · +%d%% · %d na mochila") % [roundi(minf(Beacon.OIL_PER_CAN, 100.0 - beacon.oil)), cans]
 
 
 ## A vertical brass gauge with painted green and red zones and a bone needle.

@@ -61,7 +61,7 @@ func _action_count() -> int:
 
 
 func _help_text() -> String:
-	return "[A/D ←/→] dígito  [W/S ↑/↓] girar  [E] confirmar  [Esc] sair"
+	return tr("[A/D ←/→] dígito  [W/S ↑/↓] girar  [E] confirmar  [Esc] sair")
 
 
 func open(by: Player = null) -> void:
@@ -157,4 +157,4 @@ func _refresh() -> void:
 	else:
 		_header.text = "TRAVADO"
 		_header.add_theme_color_override("font_color", UiKit.BRASS)
-		_status.text = "Dígito %d de 3 selecionado" % (_focus + 1)
+		_status.text = tr("Dígito %d de 3 selecionado") % (_focus + 1)

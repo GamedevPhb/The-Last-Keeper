@@ -170,7 +170,7 @@ func _update_stamina(delta: float) -> void:
 func _on_hotbar_changed() -> void:
 	_hotbar.queue_redraw()
 	var id: String = GameState.held_item()
-	_hotbar_name.text = GameState.INVENTORY.item_name(id) if id != "" else "Mãos vazias"
+	_hotbar_name.text = GameState.INVENTORY.item_name(id) if id != "" else tr("Mãos vazias")
 	_hotbar_name_left = HOTBAR_NAME_TIME
 	_hints_left = 0.0 # the name takes the hints' line
 
@@ -327,7 +327,7 @@ func _process(delta: float) -> void:
 	_fade(_hotbar_name_left if _hotbar.visible else 0.0, [_hotbar_name])
 	_wave.visible = GameState.invasion_active and GameState.invasion_wave > 0
 	if _wave.visible:
-		_wave.text = "Onda %d/3 · restam %d" % [GameState.invasion_wave, GameState.invasion_left]
+		_wave.text = tr("Onda %d/3 · restam %d") % [GameState.invasion_wave, GameState.invasion_left]
 	var critical: Dictionary = GameState.critical()
 	for key: String in _critical_icons:
 		var icon: TextureRect = _critical_icons[key]
@@ -335,14 +335,14 @@ func _process(delta: float) -> void:
 		icon.modulate.a = 0.55 + 0.45 * sin(_blink * 2.0)
 	# Prompts change while focused (e.g. a counter in the text), so poll them.
 	if _target:
-		_prompt.text = _target.prompt if TouchControls.enabled else "[%s] %s" % ["Quadrado" if _gamepad else "E", _target.prompt]
+		_prompt.text = _target.shown_prompt() if TouchControls.enabled else "[%s] %s" % [tr("Quadrado") if _gamepad else "E", _target.shown_prompt()]
 
 
 ## "Pilha 80%" while the beam is on; blinks when low, "+" marks the lens boost.
 func _update_battery() -> void:
 	var charge: float = GameState.flashlight_battery
 	_battery.visible = GameState.flashlight_on
-	_battery.text = "Pilha %d%%%s" % [ceili(charge), " +" if GameState.lens_left > 0.0 else ""]
+	_battery.text = (tr("Pilha %d%%") % ceili(charge)) + (" +" if GameState.lens_left > 0.0 else "")
 	var low := charge < GameState.FLASH_LOW
 	_battery.add_theme_color_override("font_color", UiKit.BLOOD.lightened(0.4) if low and fmod(_blink, 1.0) < 0.5 else UiKit.BRASS)
 
@@ -355,12 +355,12 @@ func _update_ammo() -> void:
 		return
 	var def: Dictionary = GameState.WEAPON_DEFS.get_def(id)
 	if not def.ranged:
-		_ammo.text = def.name
+		_ammo.text = tr(def.name)
 		return
 	var weapons := player.get_node_or_null("Head/Camera3D/Weapons") if player else null
 	var reloading: bool = weapons != null and weapons.is_reloading()
 	var mag: int = GameState.mags[id]
-	_ammo.text = "%s %s" % [def.name, "recarregando..." if reloading else "%d/%d" % [mag, GameState.reserve_ammo(id)]]
+	_ammo.text = "%s %s" % [tr(def.name), tr("recarregando...") if reloading else "%d/%d" % [mag, GameState.reserve_ammo(id)]]
 	var empty := mag <= 0 and not reloading
 	_ammo.add_theme_color_override("font_color", UiKit.BLOOD.lightened(0.4) if empty else UiKit.BRASS)
 
@@ -394,9 +394,9 @@ func _on_toast(text: String) -> void:
 
 
 func _refresh_status() -> void:
-	var text := "Óleo %d  Comb. %d  Navios %d/%d%s" % [
+	var text := tr("Óleo %d  Comb. %d  Navios %d/%d") % [
 		GameState.oil_cans, GameState.fuel_cans, GameState.ships_saved,
-		GameState.ships_saved + GameState.ships_lost, "  [gerador]" if GameState.generator_on else ""]
+		GameState.ships_saved + GameState.ships_lost] + ("  " + tr("[gerador]") if GameState.generator_on else "")
 	if text != _last_status:
 		_last_status = text
 		_status.text = text
@@ -406,7 +406,7 @@ func _refresh_status() -> void:
 func _heading() -> String:
 	var forward := -player.global_transform.basis.z
 	var degrees := rad_to_deg(atan2(forward.x, -forward.z))
-	return ["N", "NE", "L", "SE", "S", "SO", "O", "NO"][posmod(roundi(degrees / 45.0), 8)]
+	return tr(["N", "NE", "L", "SE", "S", "SO", "O", "NO"][posmod(roundi(degrees / 45.0), 8)])
 
 
 func _input(event: InputEvent) -> void:
@@ -420,20 +420,20 @@ func _input(event: InputEvent) -> void:
 
 func _update_hints() -> void:
 	# One line that fits 320 px at UiKit.FONT_SIZE (Options needs no hint on the pad).
-	_hints.text = "[Triângulo] Inventário  [↑] Rádio  [L1] Livro  [R1] Lanterna" if _gamepad else "[Tab] Inventário  [R] Rádio  [J] Livro  [F] Lanterna  [Esc] Pausa"
+	_hints.text = tr("[Triângulo] Inventário  [↑] Rádio  [L1] Livro  [R1] Lanterna") if _gamepad else tr("[Tab] Inventário  [R] Rádio  [J] Livro  [F] Lanterna  [Esc] Pausa")
 
 
 ## Distance and direction to the current objective, relative to where the player is looking.
 func _target_line() -> String:
 	var target := GameState.objective_target()
 	if target == Vector3.INF:
-		return "\nRumo %s" % _heading()
+		return "\n" + tr("Rumo %s") % _heading()
 	var to := target - player.global_position
 	to.y = 0.0
 	var forward := -player.global_transform.basis.z
 	var bearing := rad_to_deg(atan2(to.x, -to.z)) - rad_to_deg(atan2(forward.x, -forward.z))
 	var side: String = ["à frente", "à frente, direita", "à direita", "atrás, direita", "atrás", "atrás, esquerda", "à esquerda", "à frente, esquerda"][posmod(roundi(bearing / 45.0), 8)]
-	return "\n%d m, %s · rumo %s" % [roundi(to.length()), side, _heading()]
+	return "\n" + tr("%d m, %s · rumo %s") % [roundi(to.length()), tr(side), _heading()]
 
 
 ## The hotbar: the first inventory row as small slots (icon + count), the selected one in brass,

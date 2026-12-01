@@ -77,7 +77,7 @@ func open(by: Player = null) -> void:
 	_focus = clampi(_initial_focus(), 0, _action_count() - 1)
 	for button in _touch_only:
 		button.visible = TouchControls.enabled
-	_help.visible = not TouchControls.enabled
+	_sync_footer()
 	visible = true
 	GameState.set_panel_open(self, true)
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -136,7 +136,7 @@ func _refresh() -> void:
 
 
 func _help_text() -> String:
-	return "[1-%d] ações  [A/D] foco  [E/Espaço] usar  [Q/Esc] fechar" % _action_count()
+	return tr("[1-%d] ações  [A/D] foco  [E/Espaço] usar  [Q/Esc] fechar") % _action_count()
 
 
 # ---- Holds
@@ -158,6 +158,7 @@ func _process(delta: float) -> void:
 		_toast_left -= delta
 		if _toast_left <= 0.0:
 			_message.text = ""
+			_sync_footer()
 	if _held >= 0:
 		if _hold_check.is_valid() and not _hold_check.call():
 			_release()
@@ -172,6 +173,16 @@ func _on_toast(text: String) -> void:
 		return
 	_message.text = text
 	_toast_left = TOAST_TIME
+	_sync_footer()
+
+
+## The message and the key help share the foot of the panel: a message covers the help while it
+## shows. One line less in every panel, which longer languages need at 320x240. With touch controls
+## the help is hidden and the message line stays reserved, so the panel does not jump.
+func _sync_footer() -> void:
+	var toast := not _message.text.is_empty()
+	_message.visible = toast or TouchControls.enabled
+	_help.visible = not toast and not TouchControls.enabled
 
 
 # ---- Input
@@ -259,9 +270,8 @@ func _build_frame() -> void:
 	_message.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_message.custom_minimum_size.y = 11
 	box.add_child(_message)
-	_help = UiKit.label(_help_text(), 0, UiKit.MUTED)
+	_help = UiKit.label(_help_text(), 270, UiKit.MUTED) # as wide as the message line it alternates with
 	_help.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_help.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(_help)
 
 
