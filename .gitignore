@@ -2,3 +2,6 @@
 .godot/
 /android/
 build/
+__pycache__/
+# contracts carry personal data (CPF); never commit
+docs/contratos/

@@ -138,7 +138,7 @@ func _refresh() -> void:
 	_meter.alarm = _overload
 	_meter.queue_redraw()
 	if _overload > 0.0:
-		_warning.text = "SOBRECARGA! O gerador só aguenta %d circuitos." % GameState.POWER_CAPACITY
+		_warning.text = tr("SOBRECARGA! O gerador só aguenta %d circuitos.") % GameState.POWER_CAPACITY
 		_warning.add_theme_color_override("font_color", UiKit.BLOOD.lightened(0.25))
 	elif not running:
 		_warning.text = "Gerador parado: nenhum circuito tem energia."
@@ -149,7 +149,7 @@ func _refresh() -> void:
 	else:
 		_warning.text = ""
 	var circuit: String = CIRCUITS[_focus]
-	_hint.text = "[%d] %s · %s" % [_focus + 1, NAMES[circuit], "desligar" if GameState.breakers[circuit] else "ligar"]
+	_hint.text = "[%d] %s · %s" % [_focus + 1, tr(NAMES[circuit]), tr("desligar") if GameState.breakers[circuit] else tr("ligar")]
 
 
 ## A knife-switch lever with its pilot light on top.

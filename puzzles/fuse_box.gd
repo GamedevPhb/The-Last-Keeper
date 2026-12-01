@@ -28,6 +28,11 @@ func _ready() -> void:
 	_refresh()
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and _switch:
+		_refresh()
+
+
 func _on_interacted(by: Node) -> void:
 	if _console == null:
 		_console = FUSE_CONSOLE.new()
@@ -38,7 +43,7 @@ func _on_interacted(by: Node) -> void:
 
 func _refresh() -> void:
 	var used: int = GameState.breakers.values().count(true)
-	_switch.prompt = "Quadro de força (%d/%d ligados)" % [used, GameState.POWER_CAPACITY]
+	_switch.prompt = tr("Quadro de força (%d/%d ligados)") % [used, GameState.POWER_CAPACITY]
 	var any_powered := false
 	for i in CIRCUITS.size():
 		var on: bool = GameState.breakers[CIRCUITS[i]]
@@ -61,7 +66,7 @@ func _refresh() -> void:
 func _build_sign() -> void:
 	var plaque := Label3D.new()
 	plaque.text = "QUADRO DE FORÇA"
-	plaque.font = load("res://ui/fonts/DejaVuSerifCondensed-Bold.ttf")
+	plaque.font = UiKit.font()
 	plaque.font_size = 24
 	plaque.pixel_size = 0.0036
 	plaque.outline_size = 6

@@ -88,7 +88,7 @@ func _physics_process(delta: float) -> void:
 		return
 	if _rest <= 0.0:
 		_rest = REST
-		GameState.say("Onda %d vencida. Recarregue." % GameState.invasion_wave)
+		GameState.say(tr("Onda %d vencida. Recarregue.") % GameState.invasion_wave)
 	_rest -= delta
 	if _rest <= 0.0:
 		_rest = 0.0
@@ -121,7 +121,7 @@ func _start_wave(number: int) -> void:
 	var count: int = waves()[number - 1]
 	for i in count:
 		_queue.append([MODELS[_rng.randi() % MODELS.size()], number == WAVES.size() and i == count - 1])
-	GameState.say("Onda %d de %d. Eles vêm da praia." % [number, WAVES.size()])
+	GameState.say(tr("Onda %d de %d. Eles vêm da praia.") % [number, WAVES.size()])
 	GameState.play("horn")
 	GameState.changed.emit()
 
@@ -159,7 +159,8 @@ func _finish(cleared: bool) -> void:
 	_queue.clear()
 	GameState.say("A maré recuou.")
 	GameState.play("bell")
-	GameState.add_note("A maré recuou. %d afogados caíram%s. Os outros voltaram para a água." % [GameState.invasion_kills, "" if cleared else " até o amanhecer"])
+	var note := "A maré recuou. %d afogados caíram. Os outros voltaram para a água." if cleared else "A maré recuou. %d afogados caíram até o amanhecer. Os outros voltaram para a água."
+	GameState.add_note(GameState.packed(note, [GameState.invasion_kills]))
 	GameState.changed.emit()
 	GameState.autosave()
 

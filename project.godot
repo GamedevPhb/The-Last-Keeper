@@ -258,6 +258,11 @@ pause={
 ]
 }
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://locale/translations.pt_BR.translation")
+locale/fallback="pt_BR"
+
 [layer_names]
 
 3d_physics/layer_1="world"

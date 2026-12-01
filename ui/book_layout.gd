@@ -13,7 +13,7 @@ const HEADER_LINES := 2 ## title + stamp
 const FOOTER_HEIGHT := 12.0
 const RULE_GAP := 3.0
 const NUMBER_FORMAT := "- %d -"
-const CONTINUED := " (cont.)"
+const CONTINUED := "(cont.)" ## appended after a space
 const DEFAULT_STAMP := "Farol 7 · Noite 1"
 const PAPER := Color(0.76, 0.7, 0.55)
 const PAPER_EDGE := Color(0.4, 0.32, 0.2)
@@ -62,6 +62,13 @@ static func wrap_text(text: String, font: Font) -> Array[String]:
 			else:
 				lines.append(line)
 				line = word
+			# a "word" wider than the page (Chinese and Japanese have no spaces) breaks between characters
+			while font.get_string_size(line, HORIZONTAL_ALIGNMENT_LEFT, -1, FONT_SIZE).x > width and line.length() > 1:
+				var cut := line.length() - 1
+				while cut > 1 and font.get_string_size(line.left(cut), HORIZONTAL_ALIGNMENT_LEFT, -1, FONT_SIZE).x > width:
+					cut -= 1
+				lines.append(line.left(cut))
+				line = line.substr(cut)
 		lines.append(line)
 	return lines
 
@@ -85,8 +92,8 @@ static func paginate(entries: Array, font: Font) -> Array[Dictionary]:
 			while not lines.is_empty() and lines[0] == "":
 				lines.pop_front()
 			sheets.append({
-				"title": entry.title if first else entry.title + CONTINUED,
-				"stamp": entry.get("stamp", DEFAULT_STAMP),
+				"title": entry.title if first else entry.title + " " + TranslationServer.translate(CONTINUED),
+				"stamp": entry.get("stamp", TranslationServer.translate(DEFAULT_STAMP)),
 				"body": "\n".join(chunk),
 				"number": sheets.size() + 1,
 			})

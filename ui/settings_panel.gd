@@ -25,6 +25,8 @@ const TOUCH_MODES := ["Auto", "Ligados", "Desligados"]
 ## Layout the panel was built for, to rebuild when touch or the viewport shape changes.
 var _built_key := ""
 var _first: Control
+var _language: Button
+var _refocus_language := false
 
 
 func _ready() -> void:
@@ -48,6 +50,14 @@ func _columns() -> int:
 ## Switching the touch controls or the viewport shape changes the layout; rebuild once the click that did it is over.
 func _on_applied() -> void:
 	if _layout_key() != _built_key:
+		_build.call_deferred()
+
+
+## Formatted texts (fps, aspect, language...) are built with tr(): rebuild them in the new language,
+## keeping the focus on the language button that changed it.
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_inside_tree() and _built_key != "":
+		_refocus_language = _language != null and _language.has_focus()
 		_build.call_deferred()
 
 
@@ -96,6 +106,12 @@ func _build() -> void:
 	grid.add_theme_constant_override("v_separation", 1)
 	inset.add_child(grid)
 	_first = null
+	_language = _cycle_button(func() -> String: return tr("Idioma: %s") % Settings.LOCALES[maxi(Settings.locale_index(str(Settings.values["locale"])), 0)][1],
+		func() -> void: Settings.set_value("locale", Settings.LOCALES[(Settings.locale_index(str(Settings.values["locale"])) + 1) % Settings.LOCALES.size()][0]))
+	_language.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED # the language's own name
+	_language.add_theme_font_override("font", UiKit.font_all()) # 中文 / العربية / 日本語 in any language
+	grid.add_child(_language)
+	_first = _language
 	for row: Array in SLIDERS:
 		var line := HBoxContainer.new()
 		line.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -122,17 +138,17 @@ func _build() -> void:
 		check.toggled.connect(func(on: bool) -> void: Settings.set_value(row[1], on))
 		grid.add_child(check)
 	var fps := Button.new()
-	fps.text = "Quadros: %d fps" % int(Settings.values["fps"])
+	fps.text = tr("Quadros: %d fps") % int(Settings.values["fps"])
 	fps.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	fps.add_theme_font_size_override("font_size", UiKit.FONT_SIZE)
 	fps.pressed.connect(func() -> void:
 		Settings.set_value("fps", 60 if int(Settings.values["fps"]) == 30 else 30)
-		fps.text = "Quadros: %d fps" % int(Settings.values["fps"]))
+		fps.text = tr("Quadros: %d fps") % int(Settings.values["fps"]))
 	grid.add_child(fps)
-	var aspect := _cycle_button(func() -> String: return "Proporção: %s" % Settings.ASPECTS[int(Settings.values["aspect"])][0],
+	var aspect := _cycle_button(func() -> String: return tr("Proporção: %s") % tr(Settings.ASPECTS[int(Settings.values["aspect"])][0]),
 		func() -> void: Settings.set_value("aspect", (int(Settings.values["aspect"]) + 1) % Settings.ASPECTS.size()))
 	grid.add_child(aspect)
-	var resolution := _cycle_button(func() -> String: return "Janela: %s" % Settings.values["resolution"],
+	var resolution := _cycle_button(func() -> String: return tr("Janela: %s") % Settings.values["resolution"],
 		func() -> void:
 			var sizes := Settings.resolutions()
 			var now := Settings.parse_resolution(str(Settings.values["resolution"]))
@@ -152,7 +168,10 @@ func _build() -> void:
 	back.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	back.custom_minimum_size.x = 90
 	box.add_child(back)
-	if visible and _first:
+	if _refocus_language:
+		_refocus_language = false
+		_language.grab_focus.call_deferred()
+	elif visible and _first:
 		_focus_first.call_deferred()
 
 
@@ -170,4 +189,4 @@ func _cycle_button(label: Callable, step: Callable) -> Button:
 
 func _touch_text() -> String:
 	var mode: String = TOUCH_MODES[clampi(int(Settings.values["touch"]), 0, TOUCH_MODES.size() - 1)]
-	return "Controles de toque: %s" % mode
+	return tr("Controles de toque: %s") % tr(mode)

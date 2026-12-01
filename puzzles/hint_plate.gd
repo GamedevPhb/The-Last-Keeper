@@ -7,7 +7,6 @@ extends Node3D
 
 enum Style { BRASS, CHALK, TAG }
 
-const FONT := preload("res://ui/fonts/DejaVuSerifCondensed-Bold.ttf")
 const REFRESH := 0.5 ## seconds between `hint_title()` polls
 
 @export_multiline var title := ""
@@ -32,7 +31,7 @@ func _ready() -> void:
 		_build_plate()
 	_label = Label3D.new()
 	_label.name = "Text"
-	_label.font = FONT
+	_label.font = UiKit.font() # with the CJK / Arabic fallbacks
 	_label.font_size = font_size
 	_label.pixel_size = 0.004
 	_label.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST

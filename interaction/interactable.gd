@@ -1,7 +1,9 @@
 class_name Interactable
 extends Area3D
 ## Something the player can aim at and use with the "interact" action.
-## Owners connect to `interacted` and keep `prompt` up to date.
+## Owners connect to `interacted` and keep `prompt` up to date. `prompt` is the Portuguese text, the
+## translation key (locale/translations.csv); the HUD shows `shown_prompt()`. A formatted prompt is
+## translated by its owner before formatting: `prompt = tr("Pegar %s") % name`.
 
 signal interacted(by: Node)
 
@@ -19,6 +21,11 @@ func _init() -> void:
 	collision_layer = LAYER
 	collision_mask = 0
 	monitoring = false
+
+
+## The prompt in the current language.
+func shown_prompt() -> String:
+	return tr(prompt)
 
 
 func interact(by: Node) -> void:

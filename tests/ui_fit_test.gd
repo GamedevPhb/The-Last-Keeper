@@ -12,6 +12,7 @@ var _size_index := 0
 var _step := 0
 var _node: Node
 var _wait := 0
+var _book_open := false
 
 
 func _check_fit(label: String) -> void:
@@ -93,11 +94,15 @@ func _process(_delta: float) -> bool:
 			_check_fit("pausa+controles")
 			overlay._open_settings()
 			_next()
-		4:
+		4 when not _book_open:
 			_check_fit("opcoes")
 			overlay._close_settings()
 			overlay.resume()
 			overlay.open_book()
+			_book_open = true
+			_wait = 3 # the spread lays out on a later frame (a stale rect would pass or fail by chance)
+		4:
+			_book_open = false
 			for i in 9:
 				overlay._turn(1 if i > 0 else 0)
 				_check_fit("livro %d" % i)

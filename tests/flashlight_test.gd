@@ -65,7 +65,7 @@ func _process(_delta: float) -> bool:
 	_check(sheets.size() >= 3, "long text paginates into several sheets")
 	for sheet: Dictionary in sheets:
 		_check(sheet.body.count("\n") + 1 <= layout.max_lines(font), "sheet %d fits" % sheet.number)
-	_check(sheets[1].title == "T" + layout.CONTINUED and sheets[-1].number == sheets.size(), "continuation title and numbering")
+	_check(sheets[1].title == "T " + layout.CONTINUED and sheets[-1].number == sheets.size(), "continuation title and numbering")
 	if _failures > 0:
 		printerr("FLASHLIGHT TEST FAILED: %d checks" % _failures)
 		quit(1)

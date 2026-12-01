@@ -43,8 +43,8 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	var on := GameState.powered("radio")
 	_base.enabled = GameState.radio_docked or GameState.has_radio
-	_base.prompt = "Pegar o rádio portátil (bateria %d%%)" % roundi(GameState.radio_battery) if GameState.radio_docked else "Deixar o portátil na base para carregar"
-	_tune.prompt = "Sintonizar (%.1f MHz)" % FREQS[_freq] if on else "Rádio sem energia"
+	_base.prompt = tr("Pegar o rádio portátil (bateria %d%%)") % roundi(GameState.radio_battery) if GameState.radio_docked else "Deixar o portátil na base para carregar"
+	_tune.prompt = tr("Sintonizar (%.1f MHz)") % FREQS[_freq] if on else "Rádio sem energia"
 	_authorize.enabled = on and _contact
 	_refuse.enabled = on and _contact
 	_sync_ring(on)
@@ -58,7 +58,7 @@ func _process(delta: float) -> void:
 		_call.left -= delta
 		GameState.active_call = _call
 		if _call.left <= 0.0:
-			_lose("A chamada se perdeu na estática.", "- %s: perdida" % _call.call)
+			_lose("A chamada se perdeu na estática.", GameState.packed("- %s: perdida", [_call.call]))
 
 
 func _add(node_name: String, x: float, prompt_text: String, hold: float, z := 0.5) -> Interactable:
@@ -127,7 +127,7 @@ func _on_tune(_by: Node) -> void:
 	_freq = (_freq + 1) % FREQS.size()
 	GameState.play("static", global_position)
 	if not _check_contact():
-		GameState.say("Estática em %.1f MHz." % FREQS[_freq])
+		GameState.say(tr("Estática em %.1f MHz.") % FREQS[_freq])
 
 
 ## The phone rings (non-positional, so it carries through the lighthouse) while a call is
@@ -146,7 +146,7 @@ func _check_contact(announce := true) -> bool:
 		_call.status = "contact"
 		_call.answered = true
 		if announce:
-			GameState.say("\"Aqui é o %s, pedimos atracação. Carga: %s.\"" % [_call.call, _call.claim])
+			GameState.say(tr("\"Aqui é o %s, pedimos atracação. Carga: %s.\"") % [_call.call, tr(_call.claim)])
 	elif not _call.is_empty():
 		_call.status = "incoming"
 	return _contact
@@ -157,17 +157,17 @@ func _resolve(accept: bool) -> void:
 	var ship: String = _call.call
 	_end_call()
 	if accept and not GameState.lamp_lit:
-		_fail("Sem a luz do farol o %s não achou o canal e encalhou." % ship, "- %s: encalhou no escuro" % ship, ship, "wrecked")
+		_fail(tr("Sem a luz do farol o %s não achou o canal e encalhou.") % ship, GameState.packed("- %s: encalhou no escuro", [ship]), ship, "wrecked")
 	elif accept and not GameState.lamp_working:
-		_fail("O farol estava fraco ou parado e o %s não o reconheceu. Encalhou nas pedras." % ship, "- %s: farol falhando" % ship, ship, "wrecked")
+		_fail(tr("O farol estava fraco ou parado e o %s não o reconheceu. Encalhou nas pedras.") % ship, GameState.packed("- %s: farol falhando", [ship]), ship, "wrecked")
 	elif accept and liar:
-		_fail("O %s atracou. O registro dizia outra carga, e a tripulação nunca desceu." % ship, "- %s: carga falsa" % ship, ship, "liar")
+		_fail(tr("O %s atracou. O registro dizia outra carga, e a tripulação nunca desceu.") % ship, GameState.packed("- %s: carga falsa", [ship]), ship, "liar")
 	elif accept:
-		_succeed("O %s atracou em segurança." % ship, "+ %s: atracou" % ship, ship, "docked")
+		_succeed(tr("O %s atracou em segurança.") % ship, GameState.packed("+ %s: atracou", [ship]), ship, "docked")
 	elif liar:
-		_succeed("Você recusou o %s. A voz no rádio se calou." % ship, "+ %s: recusado" % ship, ship, "refused")
+		_succeed(tr("Você recusou o %s. A voz no rádio se calou.") % ship, GameState.packed("+ %s: recusado", [ship]), ship, "refused")
 	else:
-		_fail("O %s seguiu viagem sem ajuda." % ship, "- %s: recusado sem motivo" % ship, ship, "refused")
+		_fail(tr("O %s seguiu viagem sem ajuda.") % ship, GameState.packed("- %s: recusado sem motivo", [ship]), ship, "refused")
 
 
 func _lose(message: String, log_entry: String) -> void:
@@ -246,7 +246,7 @@ func _on_base(_by: Node) -> void:
 			GameState.say("Inventário cheio.")
 			return
 		GameState.radio_docked = false
-		GameState.say("Você pega o portátil. Bateria %d%%." % roundi(GameState.radio_battery))
+		GameState.say(tr("Você pega o portátil. Bateria %d%%.") % roundi(GameState.radio_battery))
 	elif GameState.inventory.remove("radio", 1):
 		GameState.radio_docked = true
 		GameState.say("O portátil fica na base, carregando.")

@@ -17,9 +17,9 @@ func _use(_by: Node) -> void:
 	if info.is_empty():
 		GameState.say("Binóculo: o mar está vazio. Sem rádio, ninguém avisa o que vem.")
 	elif info.eta <= 0.0:
-		GameState.say("Binóculo: %s já está na linha, rumo %s." % [info.call, info.bearing])
+		GameState.say(tr("Binóculo: %s já está na linha, rumo %s.") % [info.call, tr(info.bearing)])
 	else:
-		GameState.say("Binóculo: %s vem pelo %s, em cerca de %d min." % [info.call, info.bearing, ceili(info.eta)])
+		GameState.say(tr("Binóculo: %s vem pelo %s, em cerca de %d min.") % [info.call, tr(info.bearing), ceili(info.eta)])
 
 
 func _build_body(root: Node3D) -> void:

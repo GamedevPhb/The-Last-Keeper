@@ -20,7 +20,7 @@ Todo o resto (código, shaders, cenas e o gerador de áudio procedural em `audio
 ## Not covered / Fora destas licenças
 
 - **Names and logos:** "The Last Keeper", VKS Games (`ui/intro/vks.png`) and Porto Indie (`ui/intro/porto_indie.svg`) are trademarks of their owners and may not be used to present a derivative work as official.
-- **Fonts** in `ui/fonts/` keep their own licenses (DejaVu Fonts License; URW Nimbus Roman).
+- **Fonts** in `ui/fonts/` keep their own licenses (DejaVu Fonts License; URW Nimbus Roman; `DroidSansFallbackFull.ttf`, Droid Sans Fallback, Apache License 2.0, used for Chinese and Japanese; `NotoNaskhArabic-Bold.ttf`, Noto Naskh Arabic, SIL Open Font License 1.1, used for Arabic).
 - **Third-party tooling** in `.claude/` keeps its own license (see `.claude/THIRD_PARTY.md`).
 
 ## Third-party weapon models / Modelos de armas de terceiros

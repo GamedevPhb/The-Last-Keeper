@@ -63,7 +63,7 @@ func _process(_delta: float) -> bool:
 	_step(inv, 0.5)
 	_check(state.invasion_done and not state.invasion_active, "the invasion ends when the last wave falls")
 	_check(state.invasion_kills == 18, "18 kills, got %d" % state.invasion_kills)
-	_check(state.notes[-1].begins_with("A maré recuou"), "the book records the ebb")
+	_check(state.unpacked(state.notes[-1]).begins_with("A maré recuou"), "the book records the ebb")
 	_check(state.invasion_summary().contains("recuou"), "summary mentions the ebb")
 	_check(root.get_tree().get_nodes_in_group("pickups").size() == crate_count, "the crate came only once")
 	state.minutes = 26.0 * 60.0 + 31.0

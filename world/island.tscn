@@ -13,8 +13,8 @@
 [ext_resource type="Script" uid="uid://by73718tchmi2" path="res://puzzles/power_light.gd" id="12_light"]
 [ext_resource type="PackedScene" path="res://world/expansion.tscn" id="13_expansion"]
 [ext_resource type="PackedScene" path="res://world/terrain.tscn" id="14_terrain"]
-[ext_resource type="Material" path="res://materials/m_lighthouse.tres" id="lh_mat"]
 [ext_resource type="Material" path="res://materials/m_lamp.tres" id="lamp_mat"]
+[ext_resource type="Material" path="res://materials/m_lighthouse.tres" id="lh_mat"]
 
 [sub_resource type="PlaneMesh" id="sea_mesh"]
 size = Vector2(300, 300)
@@ -164,6 +164,17 @@ material = ExtResource("6_concrete")
 [node name="Beacon" parent="Lighthouse" unique_id=1035812892 instance=ExtResource("2_beacon")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 17.4, 0)
 
+[node name="DoorLight" type="OmniLight3D" parent="Lighthouse" unique_id=1892889101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7, 2.6, -1.55)
+light_color = Color(1, 0.72, 0.4, 1)
+light_energy = 0.7
+omni_range = 6.5
+
+[node name="DoorLamp" type="MeshInstance3D" parent="Lighthouse" unique_id=2109091805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 2.6, -1.55)
+mesh = SubResource("BoxMesh_lamp")
+surface_material_override/0 = ExtResource("lamp_mat")
+
 [node name="KeeperHouse" type="CSGCombiner3D" parent="." unique_id=1891374270]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.253288, 0, 7.1977167)
 use_collision = true
@@ -205,6 +216,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 0)
 light_color = Color(1, 0.8, 0.55, 1)
 light_energy = 0.6
 script = ExtResource("12_light")
+
+[node name="PorchLight" type="OmniLight3D" parent="KeeperHouse" unique_id=222788857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3, 3)
+light_color = Color(1, 0.72, 0.4, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="PorchLamp" type="MeshInstance3D" parent="KeeperHouse" unique_id=1113223398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3, 2.65)
+mesh = SubResource("BoxMesh_lamp")
+surface_material_override/0 = ExtResource("lamp_mat")
 
 [node name="GeneratorShed" type="CSGCombiner3D" parent="." unique_id=687146262]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.63895, 0, 14.691367)
@@ -293,25 +315,3 @@ material = ExtResource("9_wood")
 [node name="Details" parent="." unique_id=636149627 instance=ExtResource("11_details")]
 
 [node name="Expansion" parent="." unique_id=1970665054 instance=ExtResource("13_expansion")]
-
-[node name="PorchLight" type="OmniLight3D" parent="KeeperHouse"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3, 3)
-light_color = Color(1, 0.72, 0.4, 1)
-light_energy = 0.8
-omni_range = 7.0
-
-[node name="PorchLamp" type="MeshInstance3D" parent="KeeperHouse"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3, 2.65)
-mesh = SubResource("BoxMesh_lamp")
-surface_material_override/0 = ExtResource("lamp_mat")
-
-[node name="DoorLight" type="OmniLight3D" parent="Lighthouse"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7, 2.6, -1.55)
-light_color = Color(1, 0.72, 0.4, 1)
-light_energy = 0.7
-omni_range = 6.5
-
-[node name="DoorLamp" type="MeshInstance3D" parent="Lighthouse"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 2.6, -1.55)
-mesh = SubResource("BoxMesh_lamp")
-surface_material_override/0 = ExtResource("lamp_mat")

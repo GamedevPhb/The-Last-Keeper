@@ -1,0 +1,1106 @@
+keys,pt_BR,en,es,fr,ru,zh_CN,ar,ja
+café,café,coffee,café,café,кофе,咖啡,قهوة,コーヒー
+carvão,carvão,coal,carbón,charbon,уголь,煤,فحم,石炭
+sal,sal,salt,sal,sel,соль,盐,ملح,塩
+lã,lã,wool,lana,laine,шерсть,羊毛,صوف,羊毛
+peixe,peixe,fish,pescado,poisson,рыба,鱼,سمك,魚
+tijolos,tijolos,bricks,ladrillos,briques,кирпич,砖,طوب,レンガ
+17:30. O sol está baixo. Você assume o Farol 7 até o amanhecer.,17:30. O sol está baixo. Você assume o Farol 7 até o amanhecer.,17:30. The sun is low. You take Lighthouse 7 until dawn.,17:30. El sol está bajo. Tomas el Faro 7 hasta el amanecer.,17:30. Le soleil est bas. Vous prenez le Phare 7 jusqu'à l'aube.,17:30. Солнце низко. Маяк 7 на вас до рассвета.,17:30。日头低垂。你接管7号灯塔，直到天亮。,17:30. الشمس منخفضة. تتولى المنارة 7 حتى الفجر.,17:30。日が傾いた。夜明けまで第7灯台はあなたの番だ。
+%s na mão.,%s na mão.,%s in hand.,%s en la mano.,%s en main.,В руке: %s.,手持%s。,%s في اليد.,%sを手に。
+Inventário cheio: %s ficou no chão.,Inventário cheio: %s ficou no chão.,Inventory full: %s left on the ground.,Inventario lleno: %s quedó en el suelo.,Inventaire plein: %s reste au sol.,Инвентарь полон: %s на земле.,背包已满：%s留在了地上。,المخزون ممتلئ: بقي %s على الأرض.,持ち物がいっぱい：%sは地面に残った。
+Alguém acena no horizonte. Acenda o farol.,Alguém acena no horizonte. Acenda o farol.,Someone signals on the horizon. Light the lighthouse.,Alguien hace señas en el horizonte. Enciende el faro.,Quelqu'un fait signe à l'horizon. Allumez le phare.,На горизонте кто-то машет. Зажгите маяк.,有人在海平线上挥手。点亮灯塔。,أحدهم يلوح في الأفق. أشعل المنارة.,水平線で何かが手を振る。灯台を灯せ。
+A luz não chega lá.,A luz não chega lá.,The light doesn't reach there.,La luz no llega allá.,La lumière n'arrive pas jusque-là.,Свет туда не достаёт.,光照不到那里。,الضوء لا يصل إلى هناك.,光が届かない。
+O gigante responde ao feixe (%d/%d).,O gigante responde ao feixe (%d/%d).,The giant answers the beam (%d/%d).,El gigante responde al haz (%d/%d).,Le géant répond au faisceau (%d/%d).,Гигант отвечает на луч (%d/%d).,巨塔回应了光束（%d/%d）。,العملاق يرد على الشعاع (%d/%d).,巨人が光線に応えた (%d/%d)。
+A lanterna já está com a pilha cheia.,A lanterna já está com a pilha cheia.,The flashlight battery is already full.,La linterna ya tiene la pila llena.,La torche est déjà chargée à fond.,Батарея фонаря уже полная.,手电筒电量已满。,بطارية الكشاف ممتلئة بالفعل.,ライトの電池はもう満タンだ。
+Pilha nova na lanterna: %d%%.,Pilha nova na lanterna: %d%%.,New flashlight battery: %d%%.,Pila nueva en la linterna: %d%%.,Pile neuve dans la torche: %d%%.,Новая батарея в фонаре: %d%%.,手电筒换上新电池：%d%%。,بطارية جديدة في الكشاف: %d%%.,ライトに新しい電池：%d%%。
+Você não tem lanterna para limpar.,Você não tem lanterna para limpar.,You have no flashlight to clean.,No tienes linterna que limpiar.,Vous n'avez pas de torche à nettoyer.,"Нет фонаря, чтобы чистить.",你没有手电筒可擦。,ليس لديك كشاف لتنظيفه.,磨くライトがない。
+A lente ainda está limpa.,A lente ainda está limpa.,The lens is still clean.,La lente aún está limpia.,La lentille est encore propre.,Линза ещё чистая.,镜片还很干净。,العدسة ما زالت نظيفة.,レンズはまだきれいだ。
+Lente limpa: a luz da lanterna ficou mais forte e alcança mais longe.,Lente limpa: a luz da lanterna ficou mais forte e alcança mais longe.,Lens clean: the flashlight shines brighter and reaches farther.,Lente limpia: la luz de la linterna es más fuerte y llega más lejos.,Lentille propre: la torche éclaire plus fort et plus loin.,Линза чиста: фонарь светит ярче и дальше.,镜片已擦净：手电筒更亮，照得更远。,العدسة نظيفة: صار ضوء الكشاف أقوى ويصل أبعد.,レンズを磨いた：ライトが強まり、遠くまで届く。
+O mar,O mar,The sea,El mar,La mer,Море,大海,البحر,海
+A sede,A sede,Thirst,La sed,La soif,Жажда,口渴,العطش,渇き
+A fome,A fome,Hunger,El hambre,La faim,Голод,饥饿,الجوع,飢え
+A queda,A queda,The fall,La caída,La chute,Падение,坠落,السقوط,転落
+A RAMPA ESTAVA ESPERANDO,A RAMPA ESTAVA ESPERANDO,THE RAMP WAS WAITING,LA RAMPA ESPERABA,LA RAMPE ATTENDAIT,ЛЕСТНИЦА ЖДАЛА,坡道一直在等,المنحدر كان ينتظر,坂は待っていた
+"O chão chegou antes do grito.
+Lá em cima, a luz continuou girando para ninguém.","O chão chegou antes do grito.
+Lá em cima, a luz continuou girando para ninguém.","The ground came before the scream.
+Up above, the light kept turning for no one.","El suelo llegó antes que el grito.
+Allá arriba, la luz siguió girando para nadie.","Le sol est arrivé avant le cri.
+Là-haut, la lumière a continué de tourner pour personne.","Земля успела раньше крика.
+Наверху свет всё кружил — ни для кого.","地面比喊声先到。
+上面，灯光继续为无人旋转。","الأرض وصلت قبل الصرخة.
+في الأعلى، ظل الضوء يدور لا لأحد.","叫びより先に床が来た。
+上では、光が誰のためでもなく回り続けた。"
+Contei os degraus no escuro. Errei o último.,Contei os degraus no escuro. Errei o último.,I counted the steps in the dark. I missed the last one.,Conté los escalones a oscuras. Fallé el último.,J'ai compté les marches dans le noir. J'ai raté la dernière.,Считал ступени в темноте. Ошибся в последней.,我在黑暗里数台阶。最后一级数错了。,عددت الدرجات في الظلام. أخطأت الأخيرة.,暗闇で段を数えた。最後を間違えた。
+A CISTERNA FICOU PARA TRÁS,A CISTERNA FICOU PARA TRÁS,THE CISTERN WAS LEFT BEHIND,LA CISTERNA QUEDÓ ATRÁS,LA CITERNE EST RESTÉE DERRIÈRE,ЦИСТЕРНА ОСТАЛАСЬ ПОЗАДИ,蓄水池被抛在身后,الصهريج بقي في الخلف,貯水槽は遠すぎた
+"O mar tem água de sobra e nenhuma serve.
+A língua foi a primeira a parar de pedir.","O mar tem água de sobra e nenhuma serve.
+A língua foi a primeira a parar de pedir.","The sea has water to spare and none will do.
+The tongue was the first to stop asking.","El mar tiene agua de sobra y ninguna sirve.
+La lengua fue la primera en dejar de pedir.","La mer a de l'eau à revendre et aucune ne sert.
+La langue a été la première à ne plus rien demander.","В море воды вдоволь, и ни капли для питья.
+Язык первым перестал просить.","海里的水多得是，一滴也喝不得。
+舌头最先不再索求。","في البحر ماء وفير ولا يصلح منه شيء.
+اللسان أول من كف عن الطلب.","海に水はあり余るが、どれも飲めない。
+最初に求めるのをやめたのは舌だった。"
+Tinha água a cem passos. Fiquei para anotar a carga.,Tinha água a cem passos. Fiquei para anotar a carga.,Water was a hundred steps away. I stayed to log the cargo.,Había agua a cien pasos. Me quedé a anotar la carga.,Il y avait de l'eau à cent pas. Je suis resté noter la cargaison.,Вода была в ста шагах. Я остался записать груз.,水就在百步之外。我留下来记货物。,كان الماء على بعد مئة خطوة. بقيت لأدون الحمولة.,水は百歩先にあった。積荷を記すために残った。
+NINGUÉM DEIXOU PÃO NO LIVRO,NINGUÉM DEIXOU PÃO NO LIVRO,NO ONE LEFT BREAD IN THE BOOK,NADIE DEJÓ PAN EN EL LIBRO,PERSONNE N'A MIS DE PAIN DANS LE JOURNAL,В ЖУРНАЛЕ НЕ ОСТАВИЛИ ХЛЕБА,日志里没人留下面包,لم يترك أحد خبزا في السجل,記録簿にパンはなかった
+"A regra diz o que recusar, não o que comer.
+O estômago fechou antes dos olhos.","A regra diz o que recusar, não o que comer.
+O estômago fechou antes dos olhos.","The rule says what to refuse, not what to eat.
+The stomach closed before the eyes.","La regla dice qué rechazar, no qué comer.
+El estómago se cerró antes que los ojos.","La règle dit quoi refuser, pas quoi manger.
+L'estomac s'est fermé avant les yeux.","Правило говорит, что отклонять, а не что есть.
+Желудок закрылся раньше глаз.","规矩只说该拒绝什么，没说该吃什么。
+胃比眼睛先合上。","القاعدة تقول ما ترفض، لا ما تأكل.
+انغلقت المعدة قبل العينين.","規則は拒むものを教えるが、食べるものは教えない。
+目より先に胃が閉じた。"
+A despensa tinha cadeado. A fome não tem regra.,A despensa tinha cadeado. A fome não tem regra.,The pantry had a lock. Hunger has no rule.,La despensa tenía candado. El hambre no tiene regla.,Le garde-manger avait un cadenas. La faim n'a pas de règle.,На кладовой был замок. У голода правил нет.,储藏室上了锁。饥饿不讲规矩。,المخزن كان له قفل. الجوع بلا قاعدة.,食料庫には錠があった。飢えに規則はない。
+O MAR LEVOU O DÉCIMO,O MAR LEVOU O DÉCIMO,THE SEA TOOK THE TENTH,EL MAR SE LLEVÓ AL DÉCIMO,LA MER A PRIS LE DIXIÈME,МОРЕ ЗАБРАЛО ДЕСЯТОГО,大海带走了第十任,البحر أخذ العاشر,海が十人目を連れ去った
+"A água não pergunta a carga. Só leva.
+Os afogados abriram espaço na fila.","A água não pergunta a carga. Só leva.
+Os afogados abriram espaço na fila.","The water doesn't ask the cargo. It just takes.
+The Drowned made room in line.","El agua no pregunta la carga. Solo se lleva.
+Los ahogados abrieron espacio en la fila.","L'eau ne demande pas la cargaison. Elle prend.
+Les noyés ont fait de la place dans la file.","Вода не спрашивает про груз. Просто забирает.
+Утопленники подвинулись в очереди.","海水不问货物。只管带走。
+溺尸在队伍里让出了位置。","الماء لا يسأل عن الحمولة. يأخذ فقط.
+الغرقى أفسحوا مكانا في الطابور.","水は積荷を問わない。ただ連れ去る。
+溺死者たちは列に場所を空けた。"
+A maré subiu mais rápido que a regra.,A maré subiu mais rápido que a regra.,The tide rose faster than the rule.,La marea subió más rápido que la regla.,La marée est montée plus vite que la règle.,Прилив пришёл быстрее правила.,潮水涨得比规矩还快。,المد ارتفع أسرع من القاعدة.,潮は規則より速く満ちた。
+Algo na escada,Algo na escada,Something on the stairs,Algo en la escalera,Quelque chose dans l'escalier,Что-то на лестнице,楼梯上的东西,شيء على الدرج,階段の何か
+O NONO AINDA VIGIA,O NONO AINDA VIGIA,THE NINTH STILL KEEPS WATCH,EL NOVENO AÚN VIGILA,LE NEUVIÈME VEILLE ENCORE,ДЕВЯТЫЙ ЕЩЁ НА ПОСТУ,第九任仍在守望,التاسع ما زال يحرس,九人目はまだ見張っている
+"Na escada, passos que não eram seus.
+O farol nunca ficou sem vigia. Só trocou.","Na escada, passos que não eram seus.
+O farol nunca ficou sem vigia. Só trocou.","On the stairs, steps that weren't yours.
+The lighthouse was never without a keeper. It just changed.","En la escalera, pasos que no eran tuyos.
+El faro nunca quedó sin vigía. Solo cambió.","Dans l'escalier, des pas qui n'étaient pas les vôtres.
+Le phare n'a jamais manqué de gardien. Il a juste changé.","На лестнице — чужие шаги.
+Маяк не оставался без смотрителя. Лишь менял его.","楼梯上，有不属于你的脚步声。
+灯塔从未缺过守塔人。只是换了人。","على الدرج، خطوات ليست خطواتك.
+المنارة لم تبق بلا حارس قط. تبدل فقط.","階段に、自分のものではない足音。
+灯台に守り手が欠けたことはない。入れ替わっただけだ。"
+Alguém subiu atrás de mim. Conhecia o caminho.,Alguém subiu atrás de mim. Conhecia o caminho.,Someone climbed behind me. They knew the way.,Alguien subió detrás de mí. Conocía el camino.,Quelqu'un est monté derrière moi. Il connaissait le chemin.,Кто-то поднялся следом. Он знал дорогу.,有人跟在我身后上楼。他认得路。,أحدهم صعد خلفي. كان يعرف الطريق.,誰かが後ろから上ってきた。道を知っていた。
+O DÉCIMO CAIU,O DÉCIMO CAIU,THE TENTH FELL,EL DÉCIMO CAYÓ,LE DIXIÈME EST TOMBÉ,ДЕСЯТЫЙ ПАЛ,第十任倒下了,سقط العاشر,十人目が倒れた
+"O turno acabou antes da noite.
+A luz não perguntou por quê.","O turno acabou antes da noite.
+A luz não perguntou por quê.","The shift ended before the night did.
+The light didn't ask why.","El turno acabó antes que la noche.
+La luz no preguntó por qué.","Le service a fini avant la nuit.
+La lumière n'a pas demandé pourquoi.","Смена кончилась раньше ночи.
+Свет не спросил почему.","班次比夜晚先结束。
+灯光没有问为什么。","انتهت النوبة قبل الليل.
+الضوء لم يسأل لماذا.","夜より先に当番が終わった。
+光は理由を問わなかった。"
+Não deu tempo de escrever.,Não deu tempo de escrever.,No time to write.,No hubo tiempo de escribir.,Pas eu le temps d'écrire.,Не успел записать.,来不及写下什么。,لم يتسع الوقت للكتابة.,書く時間はなかった。
+A LUZ NÃO CHEGOU,A LUZ NÃO CHEGOU,THE LIGHT DIDN'T REACH,LA LUZ NO LLEGÓ,LA LUMIÈRE N'EST PAS ARRIVÉE,СВЕТ НЕ ДОШЁЛ,光没有到达,الضوء لم يصل,光は届かなかった
+"O sol voltou. As pedras já tinham dono.
+Você sobreviveu. Eles, não.","O sol voltou. As pedras já tinham dono.
+Você sobreviveu. Eles, não.","The sun came back. The rocks had already claimed them.
+You survived. They didn't.","Volvió el sol. Las piedras ya tenían dueño.
+Tú sobreviviste. Ellos, no.","Le soleil est revenu. Les rochers étaient déjà pris.
+Vous avez survécu. Eux, non.","Солнце вернулось. У камней уже были хозяева.
+Вы выжили. Они — нет.","太阳回来了。礁石已有了主人。
+你活了下来。他们没有。","عادت الشمس. الصخور كان لها أصحاب.
+أنت نجوت. هم، لا.","日は戻った。岩にはもう主がいた。
+あなたは生き延びた。彼らは違った。"
+Anotei todas as chamadas. Não bastou anotar.,Anotei todas as chamadas. Não bastou anotar.,I logged every call. Logging wasn't enough.,Anoté todas las llamadas. No bastó con anotar.,J'ai noté tous les appels. Noter n'a pas suffi.,Я записал все вызовы. Записать было мало.,我记下了每一通呼叫。光记下是不够的。,دونت كل النداءات. التدوين لم يكف.,呼び出しはすべて記した。記すだけでは足りなかった。
+"VIGIA %d
+
+O vigia %d morreu às %s. A última linha dele ainda estava fresca:
+«%s»","VIGIA %d
+
+O vigia %d morreu às %s. A última linha dele ainda estava fresca:
+«%s»","KEEPER %d
+
+Keeper %d died at %s. His last line was still fresh:
+«%s»","VIGÍA %d
+
+El vigía %d murió a las %s. Su última línea aún estaba fresca:
+«%s»","GARDIEN %d
+
+Le gardien %d est mort à %s. Sa dernière ligne était encore fraîche:
+«%s»","СМОТРИТЕЛЬ %d
+
+Смотритель %d умер в %s. Его последняя строка ещё не высохла:
+«%s»","第%d任守塔人
+
+第%d任守塔人死于%s。他最后一行字迹未干：
+「%s」","الحارس %d
+
+مات الحارس %d عند %s. سطره الأخير ما زال طريا:
+«%s»","守り手 %d
+
+守り手%dは%sに死んだ。最後の一行はまだ新しかった：
+«%s»"
+\u001f,\u001f,\u001f,\u001f,\u001f,\u001f,\u001f,\u001f,\u001f
+APAGADA,APAGADA,OUT,APAGADA,ÉTEINTE,ПОГАШЕНА,熄灭,مطفأ,消灯
+Sobrecarga: o gerador não aguenta mais um circuito.,Sobrecarga: o gerador não aguenta mais um circuito.,Overload: the generator can't take another circuit.,Sobrecarga: el generador no aguanta otro circuito.,Surcharge: le générateur ne tient pas un circuit de plus.,Перегрузка: генератор не потянет ещё одну цепь.,过载：发电机带不动更多电路。,حمل زائد: المولد لا يحتمل دائرة أخرى.,過負荷：発電機はもう一回路も持たない。
+"A maré: %d afogados abatidos, %d tiros gastos. A maré recuou.","A maré: %d afogados abatidos, %d tiros gastos. A maré recuou.","The tide: %d Drowned downed, %d shots spent. The tide receded.","La marea: %d ahogados abatidos, %d tiros gastados. La marea retrocedió.","La marée: %d noyés abattus, %d balles tirées. La marée a reculé.","Прилив: убито утопленников — %d, выстрелов — %d. Прилив отступил.",尸潮：击倒%d具溺尸，耗弹%d发。尸潮退去。,المد: سقط %d غريقا، وأنفقت %d طلقة. تراجع المد.,潮：溺死者%d体を倒し、弾%d発を使った。潮は引いた。
+"A maré: %d afogados abatidos, %d tiros gastos. Ela não recuou.","A maré: %d afogados abatidos, %d tiros gastos. Ela não recuou.","The tide: %d Drowned downed, %d shots spent. It didn't recede.","La marea: %d ahogados abatidos, %d tiros gastados. No retrocedió.","La marée: %d noyés abattus, %d balles tirées. Elle n'a pas reculé.","Прилив: убито утопленников — %d, выстрелов — %d. Он не отступил.",尸潮：击倒%d具溺尸，耗弹%d发。它没有退去。,المد: سقط %d غريقا، وأنفقت %d طلقة. لم يتراجع.,潮：溺死者%d体を倒し、弾%d発を使った。潮は引かなかった。
+A maré: %d afogados abatidos. A maré recuou.,A maré: %d afogados abatidos. A maré recuou.,The tide: %d Drowned downed. The tide receded.,La marea: %d ahogados abatidos. La marea retrocedió.,La marée: %d noyés abattus. La marée a reculé.,Прилив: убито утопленников — %d. Прилив отступил.,尸潮：击倒%d具溺尸。尸潮退去。,المد: سقط %d غريقا. تراجع المد.,潮：溺死者%d体を倒した。潮は引いた。
+A maré: %d afogados abatidos. Ela não recuou.,A maré: %d afogados abatidos. Ela não recuou.,The tide: %d Drowned downed. It didn't recede.,La marea: %d ahogados abatidos. No retrocedió.,La marée: %d noyés abattus. Elle n'a pas reculé.,Прилив: убито утопленников — %d. Он не отступил.,尸潮：击倒%d具溺尸。它没有退去。,المد: سقط %d غريقا. لم يتراجع.,潮：溺死者%d体を倒した。潮は引かなかった。
+"Cadeado do porão, somando as pistas: OITO vigias, LOTE 3, CAPACIDADE 5. O código deve ser 8 - 3 - 5.","Cadeado do porão, somando as pistas: OITO vigias, LOTE 3, CAPACIDADE 5. O código deve ser 8 - 3 - 5.","Cellar lock, adding up the clues: EIGHT keepers, LOT 3, CAPACITY 5. The code must be 8 - 3 - 5.","Candado del sótano, sumando las pistas: OCHO vigías, LOTE 3, CAPACIDAD 5. El código debe ser 8 - 3 - 5.","Cadenas de la cave, avec les indices: HUIT gardiens, LOT 3, CAPACITÉ 5. Le code doit être 8 - 3 - 5.","Замок подвала, по подсказкам: ВОСЕМЬ смотрителей, ПАРТИЯ 3, ЁМКОСТЬ 5. Код, видимо, 8 - 3 - 5.",地窖锁，线索合起来：八位守塔人、批次3、容量5。密码应是8 - 3 - 5。,قفل القبو، بجمع الأدلة: ثمانية حراس، الدفعة 3، السعة 5. الرمز يجب أن يكون 8 - 3 - 5.,地下室の錠。手がかりをまとめると：守り手「八」人、ロット3、容量5。番号は8 - 3 - 5のはずだ。
+Anotado no livro: o código do cadeado do porão (8 - 3 - 5).,Anotado no livro: o código do cadeado do porão (8 - 3 - 5).,Noted in the book: the cellar lock code (8 - 3 - 5).,Anotado en el libro: el código del candado del sótano (8 - 3 - 5).,Noté dans le journal: le code du cadenas de la cave (8 - 3 - 5).,Записано в журнал: код замка подвала (8 - 3 - 5).,已记入日志：地窖锁密码（8 - 3 - 5）。,دون في السجل: رمز قفل القبو (8 - 3 - 5).,記録簿に記入：地下室の錠の番号 (8 - 3 - 5)。
+Um farol gigante acena no horizonte a nordeste: varra-o com o feixe da lâmpada (%d/%d).,Um farol gigante acena no horizonte a nordeste: varra-o com o feixe da lâmpada (%d/%d).,A giant lighthouse signals on the NE horizon: sweep it with the lamp's beam (%d/%d).,Un faro gigante hace señas en el horizonte al noreste: bárrelo con el haz de la lámpara (%d/%d).,Un phare géant fait signe au nord-est: balayez-le du faisceau de la lampe (%d/%d).,Гигантский маяк машет на северо-востоке: проведите по нему лучом лампы (%d/%d).,东北海平线上，一座巨塔在挥手：用灯的光束扫过它（%d/%d）。,منارة عملاقة تلوح في الأفق شمالا شرقا: امسحها بشعاع المصباح (%d/%d).,北東の水平線で巨大な灯台が手を振る：ランプの光線で照らせ (%d/%d)。
+Abra o baú aqui no píer e pegue os suprimentos.,Abra o baú aqui no píer e pegue os suprimentos.,Open the chest here on the pier and take the supplies.,Abre el baúl aquí en el muelle y toma los suministros.,Ouvrez le coffre ici sur le ponton et prenez les provisions.,Откройте сундук на причале и возьмите припасы.,打开码头上的箱子，拿上物资。,افتح الصندوق هنا على الرصيف وخذ المؤن.,桟橋の箱を開けて物資を取れ。
+"Siga a trilha até a casa do vigia, a leste. Na mesa do rádio, leia o livro de registros (E).","Siga a trilha até a casa do vigia, a leste. Na mesa do rádio, leia o livro de registros (E).","Follow the trail east to the keeper's house. At the radio desk, read the logbook (E).","Sigue el sendero hasta la casa del vigía, al este. En la mesa de la radio, lee el libro de registros (E).","Suivez le sentier jusqu'à la maison du gardien, à l'est. Sur la table radio, lisez le journal de bord (E).","Идите по тропе к дому смотрителя, на восток. На столе с радио прочтите журнал (E).",沿小路去东边的守塔人小屋。在无线电桌上阅读日志（E）。,اتبع الممر إلى بيت الحارس شرقا. على طاولة الراديو، اقرأ السجل (E).,東の道を守り手の家へ。無線机で記録簿を読め (E)。
+"Ligue o gerador no galpão, a oeste. A partida está escrita a giz na parede.","Ligue o gerador no galpão, a oeste. A partida está escrita a giz na parede.","Start the generator in the shed, to the west. The startup is chalked on the wall.","Enciende el generador en el galpón, al oeste. El arranque está escrito con tiza en la pared.","Démarrez le générateur dans le hangar, à l'ouest. La procédure est écrite à la craie au mur.","Запустите генератор в сарае, на западе. Порядок запуска — мелом на стене.",启动西边棚屋里的发电机。启动步骤用粉笔写在墙上。,شغل المولد في السقيفة غربا. طريقة التشغيل مكتوبة بالطباشير على الجدار.,西の小屋で発電機を始動せよ。手順は壁にチョークで書いてある。
+Ligue os disjuntores no quadro de força da casa. Leia a plaqueta embaixo dele.,Ligue os disjuntores no quadro de força da casa. Leia a plaqueta embaixo dele.,Switch on the breakers at the house fuse box. Read the plate below it.,Activa los disyuntores en el tablero de la casa. Lee la placa debajo de él.,Enclenchez les disjoncteurs au tableau électrique de la maison. Lisez la plaque dessous.,Включите автоматы на щитке в доме. Прочтите табличку под ним.,合上小屋配电箱的电路。读一读下方的小铭牌。,شغل القواطع في لوحة الكهرباء بالبيت. اقرأ اللافتة الصغيرة تحتها.,家の配電盤でブレーカーを入れろ。下の札を読め。
+Sem óleo! O tambor fica no ilhéu a leste. A régua na praia mostra a maré.,Sem óleo! O tambor fica no ilhéu a leste. A régua na praia mostra a maré.,No oil! The drum is on the islet to the east. The beach gauge shows the tide.,¡Sin aceite! El tambor está en el islote al este. La escala de la playa marca la marea.,Plus d'huile! Le fût est sur l'îlot à l'est. L'échelle sur la plage indique la marée.,Нет масла! Бочка на островке к востоку. Рейка на берегу показывает воду.,没有灯油！油桶在东边小岛。海滩上的潮位尺显示潮水。,لا زيت! البرميل في الجزيرة الصغيرة شرقا. مقياس الشاطئ يبين المد.,油がない！ドラム缶は東の小島だ。浜の潮位計が潮を示す。
+"Suba o farol, ao norte, e acenda a lâmpada. A placa ao lado do console ensina.","Suba o farol, ao norte, e acenda a lâmpada. A placa ao lado do console ensina.","Climb the lighthouse, to the north, and light the lamp. The plate by the console explains.","Sube al faro, al norte, y enciende la lámpara. La placa junto a la consola lo explica.","Montez au phare, au nord, et allumez la lampe. La plaque près de la console explique.","Поднимитесь на маяк, на севере, и зажгите лампу. Табличка у пульта подскажет.",登上北边的灯塔，点亮灯。控制台旁的牌子有说明。,اصعد المنارة شمالا وأشعل المصباح. اللافتة بجانب لوحة التحكم تشرح.,北の灯台に上り、ランプを灯せ。操作盤の横の札に手順がある。
+Lâmpada acesa! Atenda o rádio na casa. O cartão na parede da mesa ensina.,Lâmpada acesa! Atenda o rádio na casa. O cartão na parede da mesa ensina.,Lamp lit! Answer the radio in the house. The card on the desk wall explains.,¡Lámpara encendida! Atiende la radio en la casa. La tarjeta en la pared de la mesa lo explica.,Lampe allumée! Répondez à la radio dans la maison. La carte au mur de la table explique.,Лампа горит! Отвечайте по радио в доме. Карточка над столом подскажет.,灯亮了！去小屋接听无线电。桌边墙上的卡片有说明。,المصباح مضاء! أجب الراديو في البيت. البطاقة على جدار الطاولة تشرح.,ランプ点灯！家で無線に出ろ。机の壁のカードに手順がある。
+Mantenha a luz acesa e atenda o rádio até as 06:00.,Mantenha a luz acesa e atenda o rádio até as 06:00.,Keep the light on and answer the radio until 06:00.,Mantén la luz encendida y atiende la radio hasta las 06:00.,Gardez la lumière allumée et répondez à la radio jusqu'à 06:00.,Держите свет и отвечайте по радио до 06:00.,保持灯亮，接听无线电，直到06:00。,أبق الضوء مشتعلا وأجب الراديو حتى 06:00.,06:00まで灯を保ち、無線に応じろ。
+"Sem óleo na mochila: o tambor fica no ilhéu a leste, na maré baixa.","Sem óleo na mochila: o tambor fica no ilhéu a leste, na maré baixa.","No oil in your pack: the drum is on the east islet, at low tide.","Sin aceite en la mochila: el tambor está en el islote al este, con marea baja.","Pas d'huile dans le sac: le fût est sur l'îlot à l'est, à marée basse.","В рюкзаке нет масла: бочка на островке к востоку, в отлив.",背包里没有灯油：油桶在东边小岛，退潮时可达。,لا زيت في الحقيبة: البرميل في الجزيرة الصغيرة شرقا، عند الجزر.,鞄に油がない：ドラム缶は東の小島、干潮時に行ける。
+Gerador parado: há combustível nos barris atrás do galpão.,Gerador parado: há combustível nos barris atrás do galpão.,Generator stopped: there's fuel in the barrels behind the shed.,Generador detenido: hay combustible en los barriles detrás del galpón.,Générateur à l'arrêt: il y a du carburant dans les fûts derrière le hangar.,Генератор стоит: топливо в бочках за сараем.,发电机停了：棚屋后的桶里有燃料。,المولد متوقف: هناك وقود في البراميل خلف السقيفة.,発電機停止：小屋の裏の樽に燃料がある。
+"Dica: as fábricas, perto do galpão, viram lenha, gordura e algas em óleo, e lenha, carvão e restos em combustível.","Dica: as fábricas, perto do galpão, viram lenha, gordura e algas em óleo, e lenha, carvão e restos em combustível.","Tip: the factories near the shed turn wood, fat and seaweed into oil, and wood, coal and scrap into fuel.","Consejo: las fábricas, cerca del galpón, convierten leña, grasa y algas en aceite, y leña, carbón y restos en combustible.","Astuce: les usines, près du hangar, changent bois, graisse et algues en huile, et bois, charbon et débris en carburant.","Совет: фабрики у сарая делают масло из дров, жира и водорослей, а топливо — из дров, угля и обломков.",提示：棚屋旁的工厂把木柴、油脂、海藻制成灯油，把木柴、煤、残骸制成燃料。,تلميح: المصانع قرب السقيفة تحول الحطب والشحم والطحالب إلى زيت، والحطب والفحم والخردة إلى وقود.,ヒント：小屋そばの工場は、薪・脂・海藻を油に、薪・石炭・残骸を燃料に変える。
+ACESA,ACESA,LIT,ENCENDIDA,ALLUMÉE,ГОРИТ,点亮,مضاء,点灯
+Tela nativa,Tela nativa,Native screen,Pantalla nativa,Écran natif,Нативный,原生分辨率,الشاشة الأصلية,ネイティブ画面
+Lanterna,Lanterna,Flashlight,Linterna,Torche,Фонарь,手电筒,كشاف,ライト
+"Lanterna de mão. Na mão (barra de atalhos), F / R1 liga e desliga; F a traz para a mão.","Lanterna de mão. Na mão (barra de atalhos), F / R1 liga e desliga; F a traz para a mão.","Handheld flashlight. In hand (hotbar), F / R1 turns it on and off; F brings it to hand.","Linterna de mano. En la mano (barra rápida), F / R1 la enciende y apaga; F la trae a la mano.","Torche. En main (barre rapide), F / R1 l'allume et l'éteint; F la met en main.",Ручной фонарь. В руке (панель слотов) F / R1 вкл./выкл.; F берёт его в руку.,手电筒。手持时（快捷栏）按F / R1开关；按F拿到手上。,كشاف يدوي. في اليد (شريط الاختصارات)، F / R1 للتشغيل والإطفاء؛ F يضعه في اليد.,手持ちライト。手に持てば (ショートカットバー) F / R1 で点灯・消灯。F で手に取る。
+Pilha,Pilha,Battery,Pila,Pile,Батарея,电池,بطارية,電池
+Pilha grande. Usar recarrega a lanterna em +50%. Ela gasta enquanto acesa.,Pilha grande. Usar recarrega a lanterna em +50%. Ela gasta enquanto acesa.,Large battery. Using it recharges the flashlight by +50%. It drains while lit.,Pila grande. Usarla recarga la linterna +50%. Se gasta mientras está encendida.,Grosse pile. Recharge la torche de +50%. Elle s'use tant qu'elle est allumée.,"Большая батарея. Заряжает фонарь на +50%. Садится, пока он горит.",大号电池。使用后手电筒电量+50%。开着会耗电。,بطارية كبيرة. استخدامها يشحن الكشاف +50%. تنفد ما دام مضاء.,大型電池。使うとライトが+50%回復。点灯中は減る。
+Limpador de lente,Limpador de lente,Lens cleaner,Limpiador de lente,Nettoyant optique,Очиститель линзы,镜片清洁剂,منظف العدسة,レンズクリーナー
+"Pano e álcool. Usar limpa a lente: luz 1,5x mais forte e mais longa por cerca de 90 s, ou até a pilha acabar.","Pano e álcool. Usar limpa a lente: luz 1,5x mais forte e mais longa por cerca de 90 s, ou até a pilha acabar.","Cloth and alcohol. Using it cleans the lens: light 1.5x stronger and longer for about 90 s, or until the battery dies.","Paño y alcohol. Usarlo limpia la lente: luz 1,5x más fuerte y larga por unos 90 s, o hasta que se acabe la pila.","Chiffon et alcool. Nettoie la lentille: lumière 1,5x plus forte et plus longue pendant 90 s environ, ou jusqu'à la fin de la pile.","Тряпка и спирт. Чистит линзу: свет в 1,5x ярче и дальше примерно на 90 с или пока не сядет батарея.",布和酒精。使用后擦净镜片：约90秒内光照强1.5倍、更远，或直到电池耗尽。,قماش وكحول. استخدامه ينظف العدسة: ضوء أقوى وأبعد 1.5x لنحو 90 ث، أو حتى تنفد البطارية.,布とアルコール。使うとレンズを磨く：約90秒か電池切れまで、光が1.5倍強く遠くなる。
+Rádio portátil,Rádio portátil,Portable radio,Radio portátil,Radio portative,Рация,便携电台,راديو محمول,携帯無線機
+"Retransmite o rádio da casa. Usar abre a tela (R / direcional para cima). Recarrega na base, junto do rádio.","Retransmite o rádio da casa. Usar abre a tela (R / direcional para cima). Recarrega na base, junto do rádio.","Relays the house radio. Using it opens the screen (R / D-pad up). Recharges on the base, by the radio.","Retransmite la radio de la casa. Usarla abre la pantalla (R / cruceta arriba). Se recarga en la base, junto a la radio.","Relaie la radio de la maison. Ouvre l'écran (R / croix haut). Se recharge sur la base, près de la radio.",Ретранслирует радио из дома. Открывает экран (R / крестовина вверх). Заряжается на базе у радио.,转播小屋的无线电。使用打开界面（R / 方向键上）。在无线电旁的底座充电。,ينقل راديو البيت. استخدامه يفتح الشاشة (R / الاتجاه للأعلى). يشحن في القاعدة بجانب الراديو.,家の無線を中継する。使うと画面を開く (R / 十字キー上)。無線機の横の台で充電。
+Lata de óleo,Lata de óleo,Oil can,Lata de aceite,Bidon d'huile,Банка масла,灯油罐,علبة زيت,油缶
+Óleo de lamparina. Gasta no console da lâmpada (ABASTECER).,Óleo de lamparina. Gasta no console da lâmpada (ABASTECER).,Lamp oil. Spent at the lamp console (FILL).,Aceite de lámpara. Se gasta en la consola de la lámpara (LLENAR).,Huile de lampe. Se verse à la console de la lampe (REMPLIR).,Лампадное масло. Расходуется на пульте лампы (ЗАПРАВИТЬ).,灯油。在灯控制台使用（加油）。,زيت قناديل. يستهلك في لوحة المصباح (تزويد).,ランプ油。ランプ操作盤で使う (給油)。
+"Use no console da lâmpada, no topo do farol.","Use no console da lâmpada, no topo do farol.","Use at the lamp console, atop the lighthouse.","Úsala en la consola de la lámpara, en lo alto del faro.","À verser à la console de la lampe, en haut du phare.","Используйте на пульте лампы, наверху маяка.",在灯塔顶的灯控制台使用。,استخدمه في لوحة المصباح، أعلى المنارة.,灯台の頂上、ランプ操作盤で使う。
+Lata de combustível,Lata de combustível,Fuel can,Lata de combustible,Bidon de carburant,Канистра топлива,燃料罐,علبة وقود,燃料缶
+Diesel para o gerador do galpão.,Diesel para o gerador do galpão.,Diesel for the shed generator.,Diésel para el generador del galpón.,Gazole pour le générateur du hangar.,Дизель для генератора в сарае.,棚屋发电机用的柴油。,ديزل لمولد السقيفة.,小屋の発電機用の軽油。
+"Use no tanque do gerador, no galpão.","Use no tanque do gerador, no galpão.","Use in the generator tank, in the shed.","Úsala en el tanque del generador, en el galpón.","À verser dans le réservoir du générateur, au hangar.","Залейте в бак генератора, в сарае.",在棚屋发电机的油箱使用。,استخدمه في خزان المولد، في السقيفة.,小屋の発電機タンクで使う。
+Garrafa d'água,Garrafa d'água,Water bottle,Botella de agua,Bouteille d'eau,Бутылка воды,水瓶,زجاجة ماء,水筒
+Água da cisterna. Sede +35.,Água da cisterna. Sede +35.,Cistern water. Thirst +35.,Agua de la cisterna. Sed +35.,Eau de la citerne. Soif +35.,Вода из цистерны. Жажда +35.,蓄水池的水。口渴+35。,ماء الصهريج. العطش +35.,貯水槽の水。渇き +35。
+Lata de conserva,Lata de conserva,Tinned food,Lata de conserva,Conserve,Консервы,罐头,علبة معلبات,缶詰
+"Sardinha em conserva, salgada. Fome +40, sede −5.","Sardinha em conserva, salgada. Fome +40, sede −5.","Salty tinned sardines. Hunger +40, thirst −5.","Sardinas en conserva, saladas. Hambre +40, sed −5.","Sardines en boîte, salées. Faim +40, soif −5.","Солёные сардины. Голод +40, жажда −5.",咸沙丁鱼罐头。饥饿+40，口渴−5。,سردين معلب مالح. الجوع +40، العطش −5.,塩辛いイワシの缶詰。空腹 +40、渇き −5。
+Bolacha,Bolacha,Cracker,Galleta,Biscuit,Галеты,饼干,بسكويت,クラッカー
+"Bolacha de água e sal, meio mole. Fome +15.","Bolacha de água e sal, meio mole. Fome +15.","Saltine cracker, a bit soft. Hunger +15.","Galleta de agua y sal, medio blanda. Hambre +15.","Biscuit salé, un peu mou. Faim +15.","Солёные галеты, отсыревшие. Голод +15.",苏打饼干，有点受潮。饥饿+15。,بسكويت ماء وملح، طري قليلا. الجوع +15.,湿りかけの塩クラッカー。空腹 +15。
+Curativo,Curativo,Bandage,Vendaje,Pansement,Бинт,绷带,ضماد,包帯
+"Gaze e iodo. Vida +40, leva 4 s para aplicar.","Gaze e iodo. Vida +40, leva 4 s para aplicar.","Gauze and iodine. Health +40, takes 4 s to apply.","Gasa y yodo. Vida +40, tarda 4 s en aplicarse.","Gaze et iode. Vie +40, 4 s pour l'appliquer.","Марля и йод. Здоровье +40, наложить — 4 с.",纱布和碘酒。生命+40，需4秒包扎。,شاش ويود. الصحة +40، يستغرق 4 ث للوضع.,ガーゼとヨード。体力 +40、手当てに4秒。
+Machado,Machado,Axe,Hacha,Hache,Топор,斧头,فأس,斧
+"Machado de lenha. Corpo a corpo e quase silencioso: 25 de dano. Na barra de atalhos, selecionar (1-8 / roda do mouse / direcional ← →) equipa.","Machado de lenha. Corpo a corpo e quase silencioso: 25 de dano. Na barra de atalhos, selecionar (1-8 / roda do mouse / direcional ← →) equipa.","Wood axe. Melee and nearly silent: 25 damage. On the hotbar, selecting it (1-8 / mouse wheel / D-pad ← →) equips it.","Hacha de leña. Cuerpo a cuerpo y casi silenciosa: 25 de daño. En la barra rápida, seleccionarla (1-8 / rueda del mouse / cruceta ← →) la equipa.","Hache à bois. Corps à corps, presque silencieuse: 25 de dégâts. Dans la barre rapide, la sélectionner (1-8 / molette / croix ← →) l'équipe.","Колун. Ближний бой, почти бесшумно: 25 урона. Выбор на панели (1-8 / колесо мыши / крестовина ← →) экипирует.",劈柴斧。近战，几乎无声：伤害25。在快捷栏选中即装备（1-8 / 鼠标滚轮 / 方向键← →）。,فأس حطب. قتال قريب وشبه صامت: ضرر 25. في شريط الاختصارات، الاختيار (1-8 / عجلة الفأرة / الاتجاه ← →) يجهزه.,薪割り斧。近接、ほぼ無音：ダメージ25。ショートカットバーで選ぶ (1-8 / マウスホイール / 十字キー ← →) と装備。
+Pistola P38,Pistola P38,P38 Pistol,Pistola P38,Pistolet P38,Пистолет P38,P38手枪,مسدس P38,拳銃 P38
+"Pistola velha do vigia anterior. Pente de 6, 35 de dano, estampido alto. Selecionar na barra equipa. Recarrega com T / L2.","Pistola velha do vigia anterior. Pente de 6, 35 de dano, estampido alto. Selecionar na barra equipa. Recarrega com T / L2.","The previous keeper's old pistol. 6-round mag, 35 damage, loud bang. Select on the hotbar to equip. Reload with T / L2.","Pistola vieja del vigía anterior. Cargador de 6, 35 de daño, estampido fuerte. Seleccionarla en la barra la equipa. Recarga con T / L2.","Vieux pistolet du gardien précédent. Chargeur de 6, 35 de dégâts, détonation forte. Le sélectionner dans la barre l'équipe. Recharger: T / L2.","Старый пистолет прежнего смотрителя. Магазин на 6, 35 урона, громкий выстрел. Выбор на панели экипирует. Перезарядка: T / L2.",前任守塔人的旧手枪。弹匣6发，伤害35，枪声响亮。在快捷栏选中即装备。T / L2装弹。,مسدس قديم للحارس السابق. مخزن 6، ضرر 35، دوي عال. اختره من الشريط لتجهيزه. إعادة التعبئة بـ T / L2.,前任の守り手の古い拳銃。弾倉6発、ダメージ35、銃声は大きい。バーで選ぶと装備。T / L2 で装填。
+Espingarda,Espingarda,Shotgun,Escopeta,Fusil de chasse,Дробовик,霰弹枪,بندقية صيد,散弾銃
+"Cano duplo, 2 tiros. De perto derruba qualquer um (80 de dano), de longe quase nada. O barulho vai longe. Selecionar na barra equipa.","Cano duplo, 2 tiros. De perto derruba qualquer um (80 de dano), de longe quase nada. O barulho vai longe. Selecionar na barra equipa.","Double barrel, 2 shots. Up close it drops anyone (80 damage), from afar almost nothing. The noise carries. Select on the hotbar to equip.","Doble cañón, 2 tiros. De cerca derriba a cualquiera (80 de daño), de lejos casi nada. El ruido llega lejos. Seleccionarla en la barra la equipa.","Double canon, 2 coups. De près, il abat n'importe qui (80 de dégâts), de loin presque rien. Le bruit porte loin. Le sélectionner dans la barre l'équipe.","Двустволка, 2 выстрела. Вблизи валит любого (80 урона), издали почти без толку. Грохот слышно далеко. Выбор на панели экипирует.",双管，2发。近距离谁都能放倒（伤害80），远了几乎无用。声音传得很远。在快捷栏选中即装备。,ماسورتان، طلقتان 2. من قرب تسقط أي أحد (ضرر 80)، ومن بعيد شبه لا شيء. الضجة تصل بعيدا. اخترها من الشريط لتجهيزها.,二連式、2発。至近なら誰でも倒す (ダメージ80)、遠いとほぼ無力。音は遠くまで響く。バーで選ぶと装備。
+Portinho,Portinho,Portinho,Portinho,Portinho,Portinho,Portinho,Portinho,Portinho
+"Bonequinho de lata: um farol com chapéu azul, polegar para cima. Usar pede uma dica sobre o que está perto.","Bonequinho de lata: um farol com chapéu azul, polegar para cima. Usar pede uma dica sobre o que está perto.","Little tin figure: a lighthouse in a blue hat, thumbs up. Using it asks for a hint about what's nearby.","Muñequito de lata: un faro con sombrero azul, pulgar arriba. Usarlo pide una pista sobre lo que hay cerca.","Figurine en fer-blanc: un phare au chapeau bleu, pouce levé. L'utiliser demande un indice sur ce qui est proche.","Жестяная фигурка: маяк в синей шляпе, большой палец вверх. Даёт подсказку о том, что рядом.",铁皮小人：戴蓝帽子的灯塔，竖着大拇指。使用可获得附近事物的提示。,دمية صفيح: منارة بقبعة زرقاء، إبهام للأعلى. استخدامها يطلب تلميحا عما هو قريب.,ブリキの人形：青い帽子の灯台が親指を立てている。使うと近くのものについてヒントをくれる。
+Lenha,Lenha,Firewood,Leña,Bois,Дрова,木柴,حطب,薪
+Toras secas. Entram nas fábricas de óleo e de combustível.,Toras secas. Entram nas fábricas de óleo e de combustível.,Dry logs. Go into the oil and fuel factories.,Troncos secos. Van a las fábricas de aceite y de combustible.,Bûches sèches. Pour les usines d'huile et de carburant.,Сухие поленья. Для фабрик масла и топлива.,干木柴。可投入灯油厂和燃料厂。,جذوع جافة. تدخل مصنعي الزيت والوقود.,乾いた丸太。油工場と燃料工場で使う。
+Algas,Algas,Seaweed,Algas,Algues,Водоросли,海藻,طحالب,海藻
+Algas oleosas da costa norte. Entram na fábrica de óleo.,Algas oleosas da costa norte. Entram na fábrica de óleo.,Oily seaweed from the north shore. Goes into the oil factory.,Algas aceitosas de la costa norte. Van a la fábrica de aceite.,Algues huileuses de la côte nord. Pour l'usine d'huile.,Жирные водоросли с северного берега. Для фабрики масла.,北岸的油性海藻。可投入灯油厂。,طحالب زيتية من الساحل الشمالي. تدخل مصنع الزيت.,北岸の油を含む海藻。油工場で使う。
+Gordura,Gordura,Fat,Grasa,Graisse,Жир,油脂,شحم,脂
+Gordura animal rançosa. Entra na fábrica de óleo.,Gordura animal rançosa. Entra na fábrica de óleo.,Rancid animal fat. Goes into the oil factory.,Grasa animal rancia. Va a la fábrica de aceite.,Graisse animale rance. Pour l'usine d'huile.,Прогорклый животный жир. Для фабрики масла.,发臭的动物油脂。可投入灯油厂。,شحم حيواني زنخ. يدخل مصنع الزيت.,腐りかけた獣脂。油工場で使う。
+Carvão,Carvão,Coal,Carbón,Charbon,Уголь,煤,فحم,石炭
+Pedras de carvão da gruta. Entram na fábrica de combustível.,Pedras de carvão da gruta. Entram na fábrica de combustível.,Lumps of coal from the cave. Go into the fuel factory.,Piedras de carbón de la gruta. Van a la fábrica de combustible.,Morceaux de charbon de la grotte. Pour l'usine de carburant.,Куски угля из грота. Для фабрики топлива.,洞穴里的煤块。可投入燃料厂。,حجارة فحم من المغارة. تدخل مصنع الوقود.,洞窟の石炭。燃料工場で使う。
+Restos,Restos,Scrap,Restos,Débris,Обломки,残骸,خردة,残骸
+Sucata de naufrágio. Entra na fábrica de combustível.,Sucata de naufrágio. Entra na fábrica de combustível.,Shipwreck scrap. Goes into the fuel factory.,Chatarra de naufragio. Va a la fábrica de combustible.,Ferraille de naufrage. Pour l'usine de carburant.,Хлам с затонувших судов. Для фабрики топлива.,沉船废料。可投入燃料厂。,خردة من حطام سفينة. تدخل مصنع الوقود.,難破船のくず鉄。燃料工場で使う。
+Peixe,Peixe,Fish,Pescado,Poisson,Рыба,鱼,سمك,魚
+"Peixe pescado, assado no fogão. Fome +30, sede +5.","Peixe pescado, assado no fogão. Fome +30, sede +5.","Caught fish, roasted on the stove. Hunger +30, thirst +5.","Pescado del mar, asado en la estufa. Hambre +30, sed +5.","Poisson pêché, grillé sur le poêle. Faim +30, soif +5.","Пойманная рыба, запечённая на плите. Голод +30, жажда +5.",灶上烤熟的鱼。饥饿+30，口渴+5。,سمك مصطاد مشوي على الموقد. الجوع +30، العطش +5.,釣った魚をかまどで焼いたもの。空腹 +30、渇き +5。
+Munição 9 mm,Munição 9 mm,9 mm Ammo,Munición 9 mm,Munitions 9 mm,Патроны 9 мм,9mm子弹,ذخيرة 9 مم,9 mm弾
+Cartuchos soltos para a pistola. Escassos: conte cada um.,Cartuchos soltos para a pistola. Escassos: conte cada um.,Loose rounds for the pistol. Scarce: count every one.,Balas sueltas para la pistola. Escasas: cuenta cada una.,Balles en vrac pour le pistolet. Rares: comptez chacune.,Россыпь патронов к пистолету. Их мало: считайте каждый.,手枪用的散装子弹。稀缺：每发都要算。,طلقات مفردة للمسدس. نادرة: عد كل واحدة.,拳銃用のばら弾。乏しい：一発ずつ数えろ。
+Cartucho calibre 12,Cartucho calibre 12,12-gauge Shell,Cartucho calibre 12,Cartouche cal. 12,Патрон 12 калибра,12号霰弹,خرطوشة عيار 12,12番散弾
+Cartuchos de espingarda. Só os do porão.,Cartuchos de espingarda. Só os do porão.,Shotgun shells. Only the ones in the cellar.,Cartuchos de escopeta. Solo los del sótano.,Cartouches de fusil. Seulement celles de la cave.,"Патроны для дробовика. Только те, что в подвале.",霰弹枪弹药。只有地窖里那些。,خراطيش البندقية. فقط ما في القبو.,散弾銃の弾。地下室にあるだけ。
+Inventário cheio.,Inventário cheio.,Inventory full.,Inventario lleno.,Inventaire plein.,Инвентарь полон.,背包已满。,المخزون ممتلئ.,持ち物がいっぱい。
+%s (%d na mochila),%s (%d na mochila),%s (%d in pack),%s (%d en la mochila),%s (%d dans le sac),%s (в рюкзаке: %d),%s（背包%d）,%s (%d في الحقيبة),%s (鞄に%d)
+%s x%d (%d na mochila),%s x%d (%d na mochila),%s x%d (%d in pack),%s x%d (%d en la mochila),%s x%d (%d dans le sac),%s x%d (в рюкзаке: %d),%s x%d（背包%d）,%s x%d (%d في الحقيبة),%s x%d (鞄に%d)
+%s. Inventário cheio: ficou %d no chão.,%s. Inventário cheio: ficou %d no chão.,%s. Inventory full: %d left on the ground.,%s. Inventario lleno: quedaron %d en el suelo.,%s. Inventaire plein: %d reste au sol.,%s. Инвентарь полон: на земле — %d.,%s。背包已满：%d个留在地上。,%s. المخزون ممتلئ: بقي %d على الأرض.,%s。持ち物がいっぱい：%d個は地面に残った。
+Pegar %s,Pegar %s,Take %s,Tomar %s,Prendre %s,Взять: %s,拾取%s,التقط %s,%sを拾う
+Pegar %s (x%d),Pegar %s (x%d),Take %s (x%d),Tomar %s (x%d),Prendre %s (x%d),Взять: %s (x%d),拾取%s（x%d）,التقط %s (x%d),%sを拾う (x%d)
+Pistola,Pistola,Pistol,Pistola,Pistolet,Пистолет,手枪,مسدس,拳銃
+Console da lâmpada,Console da lâmpada,Lamp console,Consola de la lámpara,Console de la lampe,Пульт лампы,灯控制台,لوحة المصباح,ランプ操作盤
+AFOGADA %ds,AFOGADA %ds,FLOODED %ds,AHOGADA %ds,NOYÉE %ds,ЗАЛИТА %d с,淹熄 %d秒,مغمور %d ث,油かぶり %ds
+SEM CHAMA · válvula aberta,SEM CHAMA · válvula aberta,NO FLAME · valve open,SIN LLAMA · válvula abierta,SANS FLAMME · vanne ouverte,НЕТ ПЛАМЕНИ · клапан открыт,无火焰 · 阀门开着,بلا لهب · الصمام مفتوح,火なし · バルブ開
+ACESA · alcance %d%%,ACESA · alcance %d%%,LIT · range %d%%,ENCENDIDA · alcance %d%%,ALLUMÉE · portée %d%%,ГОРИТ · дальность %d%%,点亮 · 射程%d%%,مضاء · المدى %d%%,点灯 · 到達 %d%%
+FIXA,FIXA,FIXED,FIJA,FIXE,БЕЗ ВРАЩЕНИЯ,固定,ثابت,固定
+nenhuma lata na mochila,nenhuma lata na mochila,no cans in pack,ninguna lata en la mochila,aucun bidon dans le sac,в рюкзаке нет банок,背包里没有油罐,لا علب في الحقيبة,鞄に缶なし
+resta 1 lata,resta 1 lata,1 can left,queda 1 lata,reste 1 bidon,осталась 1 банка,剩1罐,بقيت علبة واحدة,残り1缶
+restam %d latas,restam %d latas,%d cans left,quedan %d latas,%d bidons restants,банок осталось: %d,剩%d罐,بقيت %d علب,残り%d缶
+A lâmpada apagou: o óleo acabou.,A lâmpada apagou: o óleo acabou.,The lamp went out: no oil left.,La lámpara se apagó: se acabó el aceite.,La lampe s'est éteinte: plus d'huile.,Лампа погасла: кончилось масло.,灯熄了：灯油耗尽。,انطفأ المصباح: نفد الزيت.,ランプが消えた：油切れだ。
+O queimador esfriou e a válvula fechou. Aqueça de novo.,O queimador esfriou e a válvula fechou. Aqueça de novo.,The burner cooled and the valve closed. Heat it again.,El quemador se enfrió y la válvula se cerró. Calienta de nuevo.,Le brûleur a refroidi et la vanne s'est fermée. Réchauffez-le.,"Горелка остыла, клапан закрылся. Прогрейте снова.",燃烧器冷了，阀门已关。重新预热。,برد الحارق وأغلق الصمام. سخنه من جديد.,バーナーが冷えてバルブが閉じた。再び加熱しろ。
+O tanque de óleo está cheio (%d%%). Guarde a lata para depois.,O tanque de óleo está cheio (%d%%). Guarde a lata para depois.,The oil tank is full (%d%%). Save the can for later.,El tanque de aceite está lleno (%d%%). Guarda la lata para después.,Le réservoir d'huile est plein (%d%%). Gardez le bidon pour plus tard.,Бак масла полон (%d%%). Приберегите банку.,油箱已满（%d%%）。油罐留着以后用。,خزان الزيت ممتلئ (%d%%). احتفظ بالعلبة لاحقا.,油タンクは満タン (%d%%)。缶は後に取っておけ。
+"Sem óleo. Combustível é do gerador; a lâmpada queima óleo (tambor no ilhéu, na maré baixa).","Sem óleo. Combustível é do gerador; a lâmpada queima óleo (tambor no ilhéu, na maré baixa).","No oil. Fuel is for the generator; the lamp burns oil (drum on the islet, at low tide).","Sin aceite. El combustible es del generador; la lámpara quema aceite (tambor en el islote, con marea baja).","Pas d'huile. Le carburant est pour le générateur; la lampe brûle de l'huile (fût sur l'îlot, à marée basse).","Нет масла. Топливо — для генератора; лампа жжёт масло (бочка на островке, в отлив).",没有灯油。燃料是发电机用的；灯烧灯油（油桶在小岛，退潮时去）。,لا زيت. الوقود للمولد؛ المصباح يحرق الزيت (البرميل في الجزيرة الصغيرة، عند الجزر).,油がない。燃料は発電機用、ランプは油を燃やす (ドラム缶は小島、干潮時)。
+"Sem óleo. O tambor está no ilhéu, e só dá para chegar na maré baixa.","Sem óleo. O tambor está no ilhéu, e só dá para chegar na maré baixa.","No oil. The drum is on the islet, reachable only at low tide.","Sin aceite. El tambor está en el islote, y solo se llega con marea baja.","Pas d'huile. Le fût est sur l'îlot, accessible seulement à marée basse.","Нет масла. Бочка на островке, дойти можно только в отлив.",没有灯油。油桶在小岛上，只有退潮才能过去。,لا زيت. البرميل في الجزيرة الصغيرة، ولا يمكن بلوغه إلا عند الجزر.,油がない。ドラム缶は小島にあり、干潮時しか行けない。
+Óleo +%d%% (tanque %d%%) · %s.,Óleo +%d%% (tanque %d%%) · %s.,Oil +%d%% (tank %d%%) · %s.,Aceite +%d%% (tanque %d%%) · %s.,Huile +%d%% (réservoir %d%%) · %s.,Масло +%d%% (бак %d%%) · %s.,灯油+%d%%（油箱%d%%）· %s。,الزيت +%d%% (الخزان %d%%) · %s.,油 +%d%% (タンク %d%%) · %s。
+A válvula de segurança chia e despeja a pressão.,A válvula de segurança chia e despeja a pressão.,The safety valve hisses and dumps the pressure.,La válvula de seguridad silba y libera la presión.,La soupape de sûreté siffle et relâche la pression.,Предохранительный клапан шипит и стравливает давление.,安全阀嘶鸣，泄掉了压力。,صمام الأمان يصفر ويفرغ الضغط.,安全弁が鳴り、圧力を逃がす。
+A válvula está travada de fuligem (%ds).,A válvula está travada de fuligem (%ds).,The valve is jammed with soot (%ds).,La válvula está trabada de hollín (%ds).,La vanne est bloquée par la suie (%ds).,Клапан забит сажей (%d с).,阀门被煤烟卡住（%d秒）。,الصمام عالق بالسخام (%d ث).,バルブが煤で詰まっている (%ds)。
+O tanque está seco. Abasteça antes.,O tanque está seco. Abasteça antes.,The tank is dry. Fill it first.,El tanque está seco. Llénalo antes.,Le réservoir est sec. Remplissez d'abord.,Бак сухой. Сначала заправьте.,油箱是干的。先加油。,الخزان جاف. زوده أولا.,タンクは空だ。先に給油しろ。
+Pfft. Pressão baixa: o óleo escorre sem chama.,Pfft. Pressão baixa: o óleo escorre sem chama.,Pfft. Low pressure: the oil drips without a flame.,Pfft. Presión baja: el aceite gotea sin llama.,Pfft. Pression basse: l'huile coule sans flamme.,Пфф. Давление низкое: масло течёт без пламени.,噗。压力太低：灯油流出却没起火。,Pfft. ضغط منخفض: الزيت يسيل بلا لهب.,プシュ。圧力不足：油が燃えずに垂れる。
+"Labareda! A chama pega, mas a lente enegrece.","Labareda! A chama pega, mas a lente enegrece.","Flare-up! The flame catches, but the lens blackens.","¡Llamarada! La llama prende, pero la lente se ennegrece.","Flambée! La flamme prend, mais la lentille noircit.","Вспышка! Пламя есть, но линза чернеет.",火舌窜起！火着了，但镜片熏黑了。,لهيب! اللهب يشتعل، لكن العدسة تسود.,火柱！火はついたが、レンズが黒ずむ。
+A catraca escapou! Acompanhe o pulso.,A catraca escapou! Acompanhe o pulso.,The ratchet slipped! Follow the beat.,¡El trinquete se soltó! Sigue el pulso.,Le cliquet a sauté! Suivez le rythme.,Храповик сорвался! Следите за ритмом.,棘轮滑脱了！跟上节拍。,أفلتت السقاطة! تابع النبض.,歯止めが外れた！拍に合わせろ。
+A lâmpada afogou: óleo frio não vaporiza. Aqueça até o verde antes de abrir.,A lâmpada afogou: óleo frio não vaporiza. Aqueça até o verde antes de abrir.,The lamp flooded: cold oil won't vaporize. Heat to green before opening.,La lámpara se ahogó: el aceite frío no se vaporiza. Calienta hasta el verde antes de abrir.,La lampe s'est noyée: l'huile froide ne vaporise pas. Chauffez jusqu'au vert avant d'ouvrir.,"Лампу залило: холодное масло не испаряется. Прогрейте до зелёного, потом открывайте.",灯淹熄了：冷油不会汽化。先预热到绿区再开阀。,غمر المصباح: الزيت البارد لا يتبخر. سخن حتى الأخضر قبل الفتح.,ランプが油をかぶった：冷えた油は気化しない。開く前に緑まで加熱しろ。
+"A chama apagou: pressão baixa. Bombeie já, enquanto o queimador está quente.","A chama apagou: pressão baixa. Bombeie já, enquanto o queimador está quente.","The flame died: low pressure. Pump now, while the burner is hot.","La llama se apagó: presión baja. Bombea ya, mientras el quemador está caliente.","La flamme s'est éteinte: pression basse. Pompez vite, tant que le brûleur est chaud.","Пламя погасло: давление низкое. Качайте сейчас, пока горелка горячая.",火灭了：压力太低。趁燃烧器还热，马上打气。,انطفأ اللهب: ضغط منخفض. اضخ الآن، ما دام الحارق ساخنا.,火が消えた：圧力不足。バーナーが熱いうちに今すぐポンプを押せ。
+Console da lâmpada · óleo %d%%,Console da lâmpada · óleo %d%%,Lamp console · oil %d%%,Consola de la lámpara · aceite %d%%,Console de la lampe · huile %d%%,Пульт лампы · масло %d%%,灯控制台 · 灯油%d%%,لوحة المصباح · زيت %d%%,ランプ操作盤 · 油 %d%%
+"Diário do Vigia 6: a luz chama mais perto a cada noite. O mar devolve coisas que não são navios. Se eu não voltar, não acenda o fogo da cabana.","Diário do Vigia 6: a luz chama mais perto a cada noite. O mar devolve coisas que não são navios. Se eu não voltar, não acenda o fogo da cabana.","Keeper 6's diary: the light calls closer every night. The sea gives back things that aren't ships. If I don't return, don't light the cabin fire.","Diario del Vigía 6: la luz llama más cerca cada noche. El mar devuelve cosas que no son barcos. Si no vuelvo, no enciendas el fuego de la cabaña.","Journal du Gardien 6: la lumière appelle plus près chaque nuit. La mer rend des choses qui ne sont pas des navires. Si je ne reviens pas, n'allumez pas le feu de la cabane.","Дневник смотрителя 6: каждую ночь свет зовёт ближе. Море возвращает то, что не корабли. Если я не вернусь, не разжигай огонь в хижине.",第6任守塔人日记：灯光每晚都把东西招得更近。大海送回来的不是船。如果我没回来，别点木屋的火。,يوميات الحارس 6: الضوء ينادي أقرب كل ليلة. البحر يعيد أشياء ليست سفنا. إن لم أعد، لا تشعل نار الكوخ.,守り手6の日誌：光は夜ごとに近くを呼ぶ。海は船ではないものを返してくる。私が戻らなければ、小屋の火は灯すな。
+Ler o diário,Ler o diário,Read the diary,Leer el diario,Lire le journal,Читать дневник,阅读日记,اقرأ اليوميات,日誌を読む
+Puxar a armadilha de pesca,Puxar a armadilha de pesca,Pull the fish trap,Tirar de la trampa de pesca,Relever la nasse,Вытянуть ловушку,拉起渔笼,اسحب فخ الصيد,仕掛けを引き上げる
+Oficina,Oficina,Workshop,Taller,Atelier,Мастерская,工坊,الورشة,作業場
+Colher da horta e da cisterna,Colher da horta e da cisterna,Harvest the garden and cistern,Cosechar del huerto y la cisterna,Récolter au potager et à la citerne,Собрать с огорода и цистерны,采摘菜园、取蓄水池水,اجمع من البستان والصهريج,菜園と貯水槽から採る
+Reforçar a cerca,Reforçar a cerca,Reinforce the fence,Reforzar la cerca,Renforcer la clôture,Укрепить забор,加固围栏,دعم السياج,柵を補強する
+Olhar pelo binóculo,Olhar pelo binóculo,Look through the binoculars,Mirar por los binoculares,Regarder aux jumelles,Посмотреть в бинокль,用望远镜观察,انظر بالمنظار,双眼鏡を覗く
+Onda %d vencida. Recarregue.,Onda %d vencida. Recarregue.,Wave %d beaten. Reload.,Oleada %d superada. Recarga.,Vague %d repoussée. Rechargez.,Волна %d отбита. Перезарядитесь.,第%d波已击退。装弹。,الموجة %d انتهت. أعد التعبئة.,第%d波を退けた。装填しろ。
+"02:30. O mar devolveu algo: os afogados saem da praia sul, aos montes. Atire neles; o barulho os chama.","02:30. O mar devolveu algo: os afogados saem da praia sul, aos montes. Atire neles; o barulho os chama.",02:30. The sea gave something back: the Drowned pour out of the south beach. Shoot them; the noise draws them.,"02:30. El mar devolvió algo: los ahogados salen de la playa sur, en masa. Dispárales; el ruido los atrae.","02:30. La mer a rendu quelque chose: les noyés sortent de la plage sud, en masse. Tirez; le bruit les attire.",02:30. Море что-то вернуло: утопленники толпой выходят на южный пляж. Стреляйте; шум их манит.,02:30。大海送回了些东西：溺尸成群爬上南滩。开枪打它们；枪声会引来更多。,02:30. البحر أعاد شيئا: الغرقى يخرجون من الشاطئ الجنوبي جماعات. أطلق عليهم؛ الضجيج يجذبهم.,02:30。海が何かを返した：南の浜から溺死者が群れで上がってくる。撃て。音は奴らを呼ぶ。
+O mar devolveu algo. Há munição na casa do vigia.,O mar devolveu algo. Há munição na casa do vigia.,The sea gave something back. There's ammo in the keeper's house.,El mar devolvió algo. Hay munición en la casa del vigía.,La mer a rendu quelque chose. Il y a des munitions chez le gardien.,Море что-то вернуло. В доме смотрителя есть патроны.,大海送回了些东西。守塔人小屋里有弹药。,البحر أعاد شيئا. هناك ذخيرة في بيت الحارس.,海が何かを返した。守り手の家に弾がある。
+O mar devolveu algo.,O mar devolveu algo.,The sea gave something back.,El mar devolvió algo.,La mer a rendu quelque chose.,Море что-то вернуло.,大海送回了些东西。,البحر أعاد شيئا.,海が何かを返した。
+Onda %d de %d. Eles vêm da praia.,Onda %d de %d. Eles vêm da praia.,Wave %d of %d. They come from the beach.,Oleada %d de %d. Vienen de la playa.,Vague %d sur %d. Ils viennent de la plage.,Волна %d из %d. Они идут с пляжа.,第%d波，共%d波。它们从海滩来。,الموجة %d من %d. يأتون من الشاطئ.,第%d波 (全%d)。浜から来る。
+A maré recuou.,A maré recuou.,The tide receded.,La marea retrocedió.,La marée a reculé.,Прилив отступил.,尸潮退去了。,تراجع المد.,潮が引いた。
+A maré recuou. %d afogados caíram. Os outros voltaram para a água.,A maré recuou. %d afogados caíram. Os outros voltaram para a água.,The tide receded. %d Drowned fell. The rest went back to the water.,La marea retrocedió. Cayeron %d ahogados. Los demás volvieron al agua.,La marée a reculé. %d noyés sont tombés. Les autres sont retournés à l'eau.,Прилив отступил. Утопленников пало: %d. Остальные ушли в воду.,尸潮退去了。%d具溺尸倒下。其余回到了水里。,تراجع المد. سقط %d غريقا. عاد الآخرون إلى الماء.,潮が引いた。溺死者%d体が倒れた。残りは水へ帰った。
+A maré recuou. %d afogados caíram até o amanhecer. Os outros voltaram para a água.,A maré recuou. %d afogados caíram até o amanhecer. Os outros voltaram para a água.,The tide receded. %d Drowned fell by dawn. The rest went back to the water.,La marea retrocedió. Cayeron %d ahogados hasta el amanecer. Los demás volvieron al agua.,La marée a reculé. %d noyés sont tombés avant l'aube. Les autres sont retournés à l'eau.,Прилив отступил. До рассвета пало утопленников: %d. Остальные ушли в воду.,尸潮退去了。天亮前倒下了%d具溺尸。其余回到了水里。,تراجع المد. سقط %d غريقا حتى الفجر. عاد الآخرون إلى الماء.,潮が引いた。夜明けまでに溺死者%d体が倒れた。残りは水へ帰った。
+Fábrica de combustível,Fábrica de combustível,Fuel factory,Fábrica de combustible,Usine de carburant,Фабрика топлива,燃料厂,مصنع الوقود,燃料工場
+Inscrição: OITO vigias descansam aqui. O nono ainda vigia.,Inscrição: OITO vigias descansam aqui. O nono ainda vigia.,Inscription: EIGHT keepers rest here. The ninth still keeps watch.,Inscripción: OCHO vigías descansan aquí. El noveno aún vigila.,Inscription: HUIT gardiens reposent ici. Le neuvième veille encore.,Надпись: здесь покоятся ВОСЕМЬ смотрителей. Девятый ещё на посту.,碑文：八位守塔人长眠于此。第九位仍在守望。,نقش: ثمانية حراس يرقدون هنا. التاسع ما زال يحرس.,碑文：「八」人の守り手ここに眠る。九人目はまだ見張っている。
+Ler a inscrição,Ler a inscrição,Read the inscription,Leer la inscripción,Lire l'inscription,Прочесть надпись,阅读碑文,اقرأ النقش,碑文を読む
+"Etiqueta do caixote: LOTE 3, ÓLEO DE LAMPARINA.","Etiqueta do caixote: LOTE 3, ÓLEO DE LAMPARINA.","Crate label: LOT 3, LAMP OIL.","Etiqueta del cajón: LOTE 3, ACEITE DE LÁMPARA.","Étiquette de la caisse: LOT 3, HUILE DE LAMPE.","Ярлык ящика: ПАРТИЯ 3, ЛАМПАДНОЕ МАСЛО.",木箱标签：批次3，灯油。,ملصق الصندوق: الدفعة 3، زيت قناديل.,木箱の札：ロット3、ランプ油。
+Ler a etiqueta,Ler a etiqueta,Read the label,Leer la etiqueta,Lire l'étiquette,Прочесть ярлык,阅读标签,اقرأ الملصق,札を読む
+Placa do tanque: CAPACIDADE 5 LATAS.,Placa do tanque: CAPACIDADE 5 LATAS.,Tank plate: CAPACITY 5 CANS.,Placa del tanque: CAPACIDAD 5 LATAS.,Plaque du réservoir: CAPACITÉ 5 BIDONS.,Табличка бака: ЁМКОСТЬ 5 БАНОК.,油箱铭牌：容量5罐。,لوحة الخزان: السعة 5 علب.,タンクの銘板：容量5缶。
+Ler a placa,Ler a placa,Read the plate,Leer la placa,Lire la plaque,Прочесть табличку,阅读铭牌,اقرأ اللوحة,銘板を読む
+Ler o giz na parede,Ler o giz na parede,Read the chalk on the wall,Leer la tiza en la pared,Lire la craie au mur,Прочесть мел на стене,阅读墙上的粉笔字,اقرأ الطباشير على الجدار,壁のチョークを読む
+"MÁX. 2 CIRCUITOS
+LIGUE O GERADOR ANTES","MÁX. 2 CIRCUITOS
+LIGUE O GERADOR ANTES","MAX. 2 CIRCUITS
+START GENERATOR FIRST","MÁX. 2 CIRCUITOS
+ENCIENDE EL GENERADOR ANTES","MAX. 2 CIRCUITS
+GÉNÉRATEUR D'ABORD","МАКС. 2 ЦЕПИ
+СНАЧАЛА ГЕНЕРАТОР","最多2路电路
+先启动发电机","الحد 2 دائرة
+شغل المولد أولا","最大2回路
+先に発電機を始動"
+"Plaqueta do quadro: ""O gerador aguenta DOIS circuitos: rádio, luz da casa, motor da lanterna. O terceiro não entra; desligue um para trocar. Luz âmbar: circuito ligado, gerador parado.""","Plaqueta do quadro: ""O gerador aguenta DOIS circuitos: rádio, luz da casa, motor da lanterna. O terceiro não entra; desligue um para trocar. Luz âmbar: circuito ligado, gerador parado.""","Fuse box plate: ""The generator takes TWO circuits: radio, house light, lantern motor. The third won't go in; switch one off to swap. Amber light: circuit on, generator stopped.""","Placa del tablero: ""El generador aguanta DOS circuitos: radio, luz de la casa, motor de la linterna. El tercero no entra; apaga uno para cambiar. Luz ámbar: circuito activo, generador detenido.""","Plaque du tableau: ""Le générateur tient DEUX circuits: radio, lumière de la maison, moteur de la lanterne. Le troisième ne passe pas; coupez-en un pour changer. Voyant ambre: circuit enclenché, générateur à l'arrêt.""","Табличка щитка: «Генератор держит ДВЕ цепи: радио, свет в доме, мотор фонаря. Третья не войдёт; выключите одну, чтобы сменить. Янтарный огонёк: цепь включена, генератор стоит.»",配电箱铭牌：“发电机只带得动两路：无线电、小屋照明、转灯马达。第三路合不上；要换先断一路。琥珀灯：电路已合，发电机未运转。”,لافتة اللوحة: «المولد يحتمل دائرتين: الراديو، ضوء البيت، محرك الفانوس. الثالثة لا تدخل؛ أطفئ واحدة لتبدل. ضوء كهرماني: دائرة موصولة، والمولد متوقف.»,配電盤の札：「発電機は二回路まで：無線、家の灯り、灯器モーター。三つ目は入らない。替えるなら一つ切れ。琥珀灯：回路入、発電機停止。」
+Ler a plaqueta do quadro,Ler a plaqueta do quadro,Read the fuse box plate,Leer la placa del tablero,Lire la plaque du tableau,Прочесть табличку щитка,阅读配电箱铭牌,اقرأ لافتة اللوحة,配電盤の札を読む
+"CHAMADA
+1 SINTONIZE ATÉ LIMPAR
+2 OUÇA A CARGA
+3 CONFIRA NO LIVRO (J)
+IGUAL: AUTORIZE
+DIFERENTE: RECUSE","CHAMADA
+1 SINTONIZE ATÉ LIMPAR
+2 OUÇA A CARGA
+3 CONFIRA NO LIVRO (J)
+IGUAL: AUTORIZE
+DIFERENTE: RECUSE","CALL
+1 TUNE UNTIL CLEAR
+2 HEAR THE CARGO
+3 CHECK THE BOOK (J)
+MATCH: AUTHORIZE
+MISMATCH: REFUSE","LLAMADA
+1 SINTONIZA HASTA ACLARAR
+2 ESCUCHA LA CARGA
+3 REVISA EL LIBRO (J)
+IGUAL: AUTORIZA
+DISTINTA: RECHAZA","APPEL
+1 RÉGLEZ JUSQU'AU CLAIR
+2 ÉCOUTEZ LA CARGAISON
+3 VÉRIFIEZ AU JOURNAL (J)
+IDENTIQUE: AUTORISEZ
+DIFFÉRENT: REFUSEZ","ВЫЗОВ
+1 НАСТРОЙТЕ ДО ЧИСТОТЫ
+2 УСЛЫШЬТЕ ГРУЗ
+3 СВЕРЬТЕ С ЖУРНАЛОМ (J)
+СОВПАЛО: РАЗРЕШИТЬ
+НЕТ: ОТКАЗАТЬ","呼叫
+1 调频至清晰
+2 听货物
+3 对照日志（J）
+相同：批准
+不同：拒绝","نداء
+1 اضبط حتى يصفو
+2 استمع للحمولة
+3 قارن بالسجل (J)
+مطابق: اسمح
+مختلف: ارفض","呼び出し
+1 澄むまで同調
+2 積荷を聞く
+3 記録簿で確認 (J)
+一致：許可
+不一致：拒否"
+"Cartão da rotina, letra da vigia 3: ""Gire a sintonia até a voz limpar. Ouça a carga e confira no registro do livro. Igual, autorize. Diferente, recuse: nem toda voz diz a verdade. Farol apagado, ninguém atraca. Encalha.""","Cartão da rotina, letra da vigia 3: ""Gire a sintonia até a voz limpar. Ouça a carga e confira no registro do livro. Igual, autorize. Diferente, recuse: nem toda voz diz a verdade. Farol apagado, ninguém atraca. Encalha.""","Routine card, in Keeper 3's hand: ""Turn the dial until the voice clears. Hear the cargo and check it in the book's log. Match, authorize. Mismatch, refuse: not every voice tells the truth. Lighthouse dark, no one docks. They run aground.""","Tarjeta de rutina, letra de la vigía 3: ""Gira el dial hasta que la voz se aclare. Escucha la carga y compárala con el registro del libro. Igual, autoriza. Distinta, rechaza: no toda voz dice la verdad. Faro apagado, nadie atraca. Encalla.""","Carte de routine, écriture de la gardienne 3: ""Tournez le réglage jusqu'à ce que la voix soit claire. Écoutez la cargaison et vérifiez au registre du journal. Identique, autorisez. Différente, refusez: toute voix ne dit pas la vérité. Phare éteint, personne n'accoste. On s'échoue.""","Карточка порядка, почерк смотрительницы 3: «Крутите настройку, пока голос не очистится. Выслушайте груз и сверьте с журналом. Совпало — разрешайте. Нет — отказывайте: не всякий голос говорит правду. Маяк погас — никто не причалит. Сядет на мель.»",值班卡，第3任守塔人的笔迹：“转动调频，直到声音清晰。听清货物，对照日志里的登记。相同，批准。不同，拒绝：不是每个声音都说真话。灯塔熄灭，谁也靠不了港。只会搁浅。”,بطاقة الروتين، بخط الحارسة 3: «أدر الموالفة حتى يصفو الصوت. استمع للحمولة وقارنها بقيد السجل. مطابق، اسمح. مختلف، ارفض: ليس كل صوت يقول الحقيقة. منارة مطفأة، لا أحد يرسو. يجنح.»,手順カード、守り手3の筆跡：「声が澄むまで同調を回せ。積荷を聞き、記録簿と照らせ。一致なら許可。違えば拒否：すべての声が真実とは限らない。灯台が消えれば誰も着岸できない。座礁する。」
+Ler o cartão da rotina,Ler o cartão da rotina,Read the routine card,Leer la tarjeta de rutina,Lire la carte de routine,Прочесть карточку,阅读值班卡,اقرأ بطاقة الروتين,手順カードを読む
+"PORÃO · 3 DISCOS
+MORTOS · CAIS · TANQUE","PORÃO · 3 DISCOS
+MORTOS · CAIS · TANQUE","CELLAR · 3 DIALS
+DEAD · PIER · TANK","SÓTANO · 3 DISCOS
+MUERTOS · MUELLE · TANQUE","CAVE · 3 DISQUES
+MORTS · QUAI · RÉSERVOIR","ПОДВАЛ · 3 ДИСКА
+МЁРТВЫЕ · ПРИЧАЛ · БАК","地窖 · 3个转盘
+死者 · 码头 · 油箱","القبو · 3 أقراص
+الموتى · الرصيف · الخزان","地下室 · ダイヤル3
+死者 · 桟橋 · タンク"
+"Giz na parede, letra do vigia 9: ""Porão. Primeiro disco: quantos vigias descansam no cemitério. Segundo: o lote do caixote no píer. Terceiro: quantas latas cabem no tanque de reserva, no pátio do galpão. A.Q.""","Giz na parede, letra do vigia 9: ""Porão. Primeiro disco: quantos vigias descansam no cemitério. Segundo: o lote do caixote no píer. Terceiro: quantas latas cabem no tanque de reserva, no pátio do galpão. A.Q.""","Chalk on the wall, in Keeper 9's hand: ""Cellar. First dial: how many keepers rest in the graveyard. Second: the lot of the crate on the pier. Third: how many cans fit in the reserve tank, in the shed yard. A.Q.""","Tiza en la pared, letra del vigía 9: ""Sótano. Primer disco: cuántos vigías descansan en el cementerio. Segundo: el lote del cajón del muelle. Tercero: cuántas latas caben en el tanque de reserva, en el patio del galpón. A.Q.""","Craie au mur, écriture du gardien 9: ""Cave. Premier disque: combien de gardiens reposent au cimetière. Deuxième: le lot de la caisse sur le ponton. Troisième: combien de bidons tient le réservoir de réserve, dans la cour du hangar. A.Q.""","Мел на стене, почерк смотрителя 9: «Подвал. Первый диск: сколько смотрителей покоится на кладбище. Второй: партия ящика на причале. Третий: сколько банок влезает в запасной бак во дворе сарая. A.Q.»",墙上的粉笔字，第9任守塔人的笔迹：“地窖。第一个转盘：墓地里葬着几位守塔人。第二个：码头木箱的批次。第三个：棚屋院子里备用油箱能装几罐。A.Q.”,طباشير على الجدار، بخط الحارس 9: «القبو. القرص الأول: كم حارسا يرقد في المقبرة. الثاني: دفعة الصندوق على الرصيف. الثالث: كم علبة يسع خزان الاحتياط، في فناء السقيفة. A.Q.»,壁のチョーク、守り手9の筆跡：「地下室。一つ目のダイヤル：墓地に眠る守り手の数。二つ目：桟橋の木箱のロット。三つ目：小屋の中庭、予備タンクに入る缶の数。A.Q.」
+Ler a régua de maré,Ler a régua de maré,Read the tide gauge,Leer la escala de marea,Lire l'échelle de marée,Прочесть приливную рейку,阅读潮位尺,اقرأ مقياس المد,潮位計を読む
+"PARA ACENDER
+1 ABASTECER
+2 AQUECER E BOMBEAR
+   ATÉ O VERDE
+3 SÓ ENTÃO A VÁLVULA
+4 CORDA NO PULSO","PARA ACENDER
+1 ABASTECER
+2 AQUECER E BOMBEAR
+   ATÉ O VERDE
+3 SÓ ENTÃO A VÁLVULA
+4 CORDA NO PULSO","TO LIGHT
+1 FILL
+2 HEAT AND PUMP
+   TO GREEN
+3 ONLY THEN THE VALVE
+4 WIND ON THE BEAT","PARA ENCENDER
+1 LLENAR
+2 CALENTAR Y BOMBEAR
+   HASTA EL VERDE
+3 SOLO ENTONCES LA VÁLVULA
+4 CUERDA AL PULSO","POUR ALLUMER
+1 REMPLIR
+2 CHAUFFER ET POMPER
+   JUSQU'AU VERT
+3 PAS AVANT: LA VANNE
+4 REMONTER EN RYTHME","ЧТОБЫ ЗАЖЕЧЬ
+1 ЗАПРАВИТЬ
+2 ГРЕТЬ И КАЧАТЬ
+   ДО ЗЕЛЁНОГО
+3 ЛИШЬ ПОТОМ КЛАПАН
+4 ЗАВОД В РИТМ","点灯步骤
+1 加油
+2 预热并打气
+   直到绿区
+3 然后才开阀门
+4 按节拍上发条","للإشعال
+1 تزويد
+2 تسخين وضخ
+   حتى الأخضر
+3 بعدها فقط الصمام
+4 لف مع النبض","点灯手順
+1 給油
+2 加熱とポンプ
+   緑になるまで
+3 それからバルブ
+4 拍に合わせ巻く"
+"Placa da Companhia: ""Abasteça o óleo. Segure AQUECER e bombeie até temperatura e pressão no verde. Só então abra a VÁLVULA: aberta fria, afoga e trava. Acesa, dê CORDA quando a catraca bater. Lente suja, luz curta.""","Placa da Companhia: ""Abasteça o óleo. Segure AQUECER e bombeie até temperatura e pressão no verde. Só então abra a VÁLVULA: aberta fria, afoga e trava. Acesa, dê CORDA quando a catraca bater. Lente suja, luz curta.""","Company plate: ""Fill the oil. Hold HEAT and pump until temperature and pressure are green. Only then open the VALVE: opened cold, it floods and jams. Once lit, WIND when the ratchet ticks. Dirty lens, short light.""","Placa de la Compañía: ""Llena el aceite. Mantén CALENTAR y bombea hasta temperatura y presión en verde. Solo entonces abre la VÁLVULA: abierta en frío, se ahoga y se traba. Encendida, da CUERDA cuando golpee el trinquete. Lente sucia, luz corta.""","Plaque de la Compagnie: ""Mettez l'huile. Maintenez CHAUFFER et pompez jusqu'à température et pression au vert. Alors seulement, ouvrez la VANNE: ouverte à froid, elle noie et se bloque. Allumée, REMONTEZ quand le cliquet bat. Lentille sale, lumière courte.""","Табличка Компании: «Залейте масло. Держите ГРЕТЬ и качайте до зелёного по температуре и давлению. Лишь тогда откройте КЛАПАН: открытый холодным — зальёт и заклинит. Горит — давайте ЗАВОД, когда бьёт храповик. Грязная линза — короткий свет.»",公司铭牌：“加灯油。按住预热并打气，直到温度和压力都在绿区。然后才开阀门：冷时打开，会淹熄并卡死。点亮后，棘轮一响就上发条。镜片脏，光就短。”,لافتة الشركة: «زود الزيت. اضغط تسخين باستمرار واضخ حتى تصير الحرارة والضغط في الأخضر. بعدها فقط افتح الصمام: مفتوحا باردا، يغمر ويعلق. مضاء، اضغط لف حين تدق السقاطة. عدسة متسخة، ضوء قصير.»,会社の札：「油を入れよ。加熱を押し続け、温度と圧力が緑になるまでポンプ。それからバルブを開け：冷えたまま開けば油をかぶり、詰まる。点灯後は歯止めが鳴ったら巻け。レンズが汚れれば光は短い。」
+Ler a placa da lâmpada,Ler a placa da lâmpada,Read the lamp plate,Leer la placa de la lámpara,Lire la plaque de la lampe,Прочесть табличку лампы,阅读灯的铭牌,اقرأ لافتة المصباح,ランプの札を読む
+O afogado tombou.,O afogado tombou.,The Drowned one fell.,El ahogado cayó.,Le noyé s'est effondré.,Утопленник рухнул.,溺尸倒下了。,سقط الغريق.,溺死者が倒れた。
+Um afogado,Um afogado,A Drowned one,Un ahogado,Un noyé,Утопленник,一具溺尸,غريق,溺死者
+Levar o Portinho,Levar o Portinho,Take Portinho,Llevar a Portinho,Emporter le Portinho,Взять Portinho,带走Portinho,خذ Portinho,Portinhoを持っていく
+Você guarda o Portinho no bolso. O polegar continua para cima.,Você guarda o Portinho no bolso. O polegar continua para cima.,You pocket Portinho. The thumb stays up.,Guardas a Portinho en el bolsillo. El pulgar sigue arriba.,Vous glissez le Portinho dans votre poche. Le pouce reste levé.,Вы кладёте Portinho в карман. Палец по-прежнему вверх.,你把Portinho揣进口袋。大拇指依旧竖着。,تضع Portinho في جيبك. ما زال الإبهام للأعلى.,Portinhoをポケットにしまう。親指は立ったままだ。
+Coletar %s,Coletar %s,Gather %s,Recoger %s,Récolter %s,Собрать: %s,采集%s,اجمع %s,%sを集める
+Você coleta %d %s.,Você coleta %d %s.,You gather %d %s.,Recoges %d %s.,Vous récoltez %d %s.,Собрано %d: %s.,你采集了%d个%s。,تجمع %d %s.,%d個の%sを集めた。
+Sem espaço: %s ficou no chão.,Sem espaço: %s ficou no chão.,No room: %s left on the ground.,Sin espacio: %s quedó en el suelo.,Plus de place: %s reste au sol.,Нет места: %s на земле.,没地方了：%s留在地上。,لا مكان: بقي %s على الأرض.,空きがない：%sは地面に残った。
+Descer,Descer,Go down,Bajar,Descendre,Спуститься,下去,انزل,降りる
+Beber da cisterna,Beber da cisterna,Drink from the cistern,Beber de la cisterna,Boire à la citerne,Пить из цистерны,喝蓄水池的水,اشرب من الصهريج,貯水槽の水を飲む
+Água fria da cisterna. A sede passa.,Água fria da cisterna. A sede passa.,Cold cistern water. The thirst fades.,Agua fría de la cisterna. Se te pasa la sed.,Eau froide de la citerne. La soif passe.,Холодная вода из цистерны. Жажда проходит.,蓄水池的凉水。不渴了。,ماء بارد من الصهريج. يزول العطش.,貯水槽の冷たい水。渇きが癒える。
+Interagir,Interagir,Interact,Interactuar,Interagir,Действие,互动,تفاعل,調べる
+Cadeado do porão,Cadeado do porão,Cellar lock,Candado del sótano,Cadenas de la cave,Замок подвала,地窖锁,قفل القبو,地下室の錠
+Porão da casa: cadeado de 3 discos. Os números estão escritos pela ilha; o giz na parede da casa diz onde.,Porão da casa: cadeado de 3 discos. Os números estão escritos pela ilha; o giz na parede da casa diz onde.,House cellar: 3-dial lock. The numbers are written around the island; the chalk on the house wall says where.,Sótano de la casa: candado de 3 discos. Los números están escritos por la isla; la tiza en la pared de la casa dice dónde.,Cave de la maison: cadenas à 3 disques. Les chiffres sont écrits sur l'île; la craie au mur de la maison dit où.,Подвал дома: замок с 3 дисками. Цифры написаны по острову; мел на стене дома подскажет где.,小屋地窖：3转盘密码锁。数字写在岛上各处；小屋墙上的粉笔字说明在哪。,قبو البيت: قفل من 3 أقراص. الأرقام مكتوبة في أنحاء الجزيرة؛ الطباشير على جدار البيت يقول أين.,家の地下室：3ダイヤルの錠。数字は島中に書かれている。家の壁のチョークが場所を示す。
+Cadeado de 3 dígitos (%d-%d-%d): girar os discos,Cadeado de 3 dígitos (%d-%d-%d): girar os discos,3-digit lock (%d-%d-%d): turn the dials,Candado de 3 dígitos (%d-%d-%d): girar los discos,Cadenas à 3 chiffres (%d-%d-%d): tourner les disques,Кодовый замок (%d-%d-%d): крутить диски,3位密码锁（%d-%d-%d）：转动转盘,قفل من 3 أرقام (%d-%d-%d): أدر الأقراص,3桁の錠 (%d-%d-%d)：ダイヤルを回す
+"O porão guardava reservas: 2 de óleo, 1 de combustível, 3 conservas, 2 águas, 1 curativo, 2 pilhas, 1 limpador de lente e a espingarda do vigia 9 com 4 cartuchos.","O porão guardava reservas: 2 de óleo, 1 de combustível, 3 conservas, 2 águas, 1 curativo, 2 pilhas, 1 limpador de lente e a espingarda do vigia 9 com 4 cartuchos.","The cellar held reserves: 2 oil, 1 fuel, 3 tins, 2 waters, 1 bandage, 2 batteries, 1 lens cleaner and Keeper 9's shotgun with 4 shells.","El sótano guardaba reservas: 2 de aceite, 1 de combustible, 3 conservas, 2 aguas, 1 vendaje, 2 pilas, 1 limpiador de lente y la escopeta del vigía 9 con 4 cartuchos.","La cave gardait des réserves: 2 d'huile, 1 de carburant, 3 conserves, 2 eaux, 1 pansement, 2 piles, 1 nettoyant optique et le fusil du gardien 9 avec 4 cartouches.","В подвале был запас: 2 масла, 1 топливо, 3 консервы, 2 воды, 1 бинт, 2 батареи, 1 очиститель линзы и дробовик смотрителя 9 с 4 патронами.",地窖里存着物资：灯油2、燃料1、罐头3、水2、绷带1、电池2、镜片清洁剂1，还有第9任守塔人的霰弹枪和4发弹药。,كان القبو يحفظ مؤنا: 2 زيت، 1 وقود، 3 معلبات، 2 ماء، 1 ضماد، 2 بطارية، 1 منظف عدسة، وبندقية الحارس 9 مع 4 خراطيش.,地下室の備蓄：油2、燃料1、缶詰3、水2、包帯1、電池2、レンズクリーナー1、そして守り手9の散弾銃と弾4発。
+Abrir o baú,Abrir o baú,Open the chest,Abrir el baúl,Ouvrir le coffre,Открыть сундук,打开箱子,افتح الصندوق,箱を開ける
+"No baú: lanterna, rádio portátil, óleo, combustível, pilhas e um machado. [Tab] inventário, [F] lanterna, [R] rádio, [1] machado.","No baú: lanterna, rádio portátil, óleo, combustível, pilhas e um machado. [Tab] inventário, [F] lanterna, [R] rádio, [1] machado.","In the chest: flashlight, portable radio, oil, fuel, batteries and an axe. [Tab] inventory, [F] flashlight, [R] radio, [1] axe.","En el baúl: linterna, radio portátil, aceite, combustible, pilas y un hacha. [Tab] inventario, [F] linterna, [R] radio, [1] hacha.","Dans le coffre: torche, radio portative, huile, carburant, piles et une hache. [Tab] inventaire, [F] torche, [R] radio, [1] hache.","В сундуке: фонарь, рация, масло, топливо, батареи и топор. [Tab] инвентарь, [F] фонарь, [R] рация, [1] топор.",箱子里：手电筒、便携电台、灯油、燃料、电池和一把斧头。[Tab] 背包，[F] 手电筒，[R] 电台，[1] 斧头。,في الصندوق: كشاف، راديو محمول، زيت، وقود، بطاريات وفأس. [Tab] المخزون، [F] الكشاف، [R] الراديو، [1] الفأس.,箱の中：ライト、携帯無線機、油、燃料、電池、斧。[Tab] 持ち物、[F] ライト、[R] 無線、[1] 斧。
+Fábrica de óleo,Fábrica de óleo,Oil factory,Fábrica de aceite,Usine d'huile,Фабрика масла,灯油厂,مصنع الزيت,油工場
+%s (%d pronta),%s (%d pronta),%s (%d ready),%s (%d lista),%s (%d prêt),%s (готово: %d),%s（%d份就绪）,%s (%d جاهزة),%s (完成%d)
+%s (%d prontas),%s (%d prontas),%s (%d ready),%s (%d listas),%s (%d prêts),%s (готово: %d),%s（%d份就绪）,%s (%d جاهزة),%s (完成%d)
+Cerca e porta reforçadas,Cerca e porta reforçadas,Fence and door reinforced,Cerca y puerta reforzadas,Clôture et porte renforcées,Забор и дверь укреплены,围栏和门已加固,السياج والباب مدعمان,柵と扉は補強済み
+Reforçar a cerca (madeira x%d),Reforçar a cerca (madeira x%d),Reinforce the fence (wood x%d),Reforzar la cerca (madera x%d),Renforcer la clôture (bois x%d),Укрепить забор (дерево x%d),加固围栏（木材x%d）,دعم السياج (خشب x%d),柵を補強 (木材 x%d)
+Reforçar a porta (madeira x%d),Reforçar a porta (madeira x%d),Reinforce the door (wood x%d),Reforzar la puerta (madera x%d),Renforcer la porte (bois x%d),Укрепить дверь (дерево x%d),加固门（木材x%d）,دعم الباب (خشب x%d),扉を補強 (木材 x%d)
+Faltam tábuas: são %d de madeira.,Faltam tábuas: são %d de madeira.,Not enough planks: it takes %d wood.,Faltan tablas: son %d de madera.,Pas assez de planches: il faut %d de bois.,Мало досок: нужно %d дерева.,木板不够：需要%d木材。,تنقص ألواح: تحتاج %d خشب.,板が足りない：木材が%d必要。
+Reforçada a cerca.,Reforçada a cerca.,Fence reinforced.,Cerca reforzada.,Clôture renforcée.,Забор укреплён.,围栏已加固。,تم دعم السياج.,柵を補強した。
+A porta da casa agora aguenta.,A porta da casa agora aguenta.,The house door will hold now.,La puerta de la casa ahora aguanta.,La porte de la maison tient bon maintenant.,Дверь дома теперь выдержит.,小屋的门现在顶得住了。,باب البيت يصمد الآن.,家の扉はもう持ちこたえる。
+A armadilha traz %d peixe e uma garrafa d'água.,A armadilha traz %d peixe e uma garrafa d'água.,The trap brings up %d fish and a water bottle.,La trampa trae %d pescado y una botella de agua.,La nasse ramène %d poisson et une bouteille d'eau.,Улов: рыба x%d и бутылка воды.,渔笼里有%d条鱼和一瓶水。,الفخ يجلب %d سمكة وزجاجة ماء.,仕掛けに魚%d匹と水筒一本。
+A armadilha traz %d peixe.,A armadilha traz %d peixe.,The trap brings up %d fish.,La trampa trae %d pescado.,La nasse ramène %d poisson.,Улов: рыба x%d.,渔笼里有%d条鱼。,الفخ يجلب %d سمكة.,仕掛けに魚%d匹。
+A armadilha traz %d peixes e uma garrafa d'água.,A armadilha traz %d peixes e uma garrafa d'água.,The trap brings up %d fish and a water bottle.,La trampa trae %d pescados y una botella de agua.,La nasse ramène %d poissons et une bouteille d'eau.,Улов: рыба x%d и бутылка воды.,渔笼里有%d条鱼和一瓶水。,الفخ يجلب %d سمكات وزجاجة ماء.,仕掛けに魚%d匹と水筒一本。
+A armadilha traz %d peixes.,A armadilha traz %d peixes.,The trap brings up %d fish.,La trampa trae %d pescados.,La nasse ramène %d poissons.,Улов: рыба x%d.,渔笼里有%d条鱼。,الفخ يجلب %d سمكات.,仕掛けに魚%d匹。
+Quadro de força,Quadro de força,Fuse box,Tablero eléctrico,Tableau électrique,Щиток,配电箱,لوحة الكهرباء,配電盤
+Quadro de força (%d/%d ligados),Quadro de força (%d/%d ligados),Fuse box (%d/%d on),Tablero eléctrico (%d/%d activos),Tableau électrique (%d/%d enclenchés),Щиток (вкл. %d/%d),配电箱（已合%d/%d）,لوحة الكهرباء (%d/%d موصولة),配電盤 (%d/%d 入)
+QUADRO DE FORÇA,QUADRO DE FORÇA,FUSE BOX,TABLERO ELÉCTRICO,TABLEAU ÉLECTRIQUE,ЩИТОК,配电箱,لوحة الكهرباء,配電盤
+Você colhe %d bolachas e enche uma garrafa na cisterna.,Você colhe %d bolachas e enche uma garrafa na cisterna.,You harvest %d crackers and fill a bottle at the cistern.,Cosechas %d galletas y llenas una botella en la cisterna.,Vous récoltez %d biscuits et remplissez une bouteille à la citerne.,Собрано галет: %d; бутылка наполнена у цистерны.,你收获了%d块饼干，在蓄水池灌满一瓶水。,تجمع %d بسكويت وتملأ زجاجة من الصهريج.,クラッカーを%d枚採り、貯水槽で水筒を満たした。
+Pegar combustível,Pegar combustível,Take fuel,Tomar combustible,Prendre du carburant,Взять топливо,拿燃料,خذ وقودا,燃料を取る
+Abastecer o gerador (%d%%),Abastecer o gerador (%d%%),Fuel the generator (%d%%),Llenar el generador (%d%%),Remplir le générateur (%d%%),Заправить генератор (%d%%),给发电机加油（%d%%）,زود المولد (%d%%),発電機に給油 (%d%%)
+O gerador parou: acabou o combustível.,O gerador parou: acabou o combustível.,The generator stopped: out of fuel.,El generador se detuvo: se acabó el combustible.,Le générateur s'est arrêté: plus de carburant.,Генератор встал: кончилось топливо.,发电机停了：燃料耗尽。,توقف المولد: نفد الوقود.,発電機が止まった：燃料切れだ。
+"PARTIDA
+1. TANQUE CHEIO
+2. VÁLVULAS %s","PARTIDA
+1. TANQUE CHEIO
+2. VÁLVULAS %s","STARTUP
+1. FULL TANK
+2. VALVES %s","ARRANQUE
+1. TANQUE LLENO
+2. VÁLVULAS %s","DÉMARRAGE
+1. RÉSERVOIR PLEIN
+2. VANNES %s","ЗАПУСК
+1. ПОЛНЫЙ БАК
+2. КЛАПАНЫ %s","启动
+1. 加满油箱
+2. 阀门 %s","التشغيل
+1. خزان ممتلئ
+2. الصمامات %s","始動
+1. タンク満タン
+2. バルブ %s"
+"Giz na parede, letra do vigia 9: ""Partida: combustível no tanque primeiro (barris atrás do galpão). Depois as válvulas, nesta ordem: %s. Errou uma, a pressão cai e recomeça da primeira.""","Giz na parede, letra do vigia 9: ""Partida: combustível no tanque primeiro (barris atrás do galpão). Depois as válvulas, nesta ordem: %s. Errou uma, a pressão cai e recomeça da primeira.""","Chalk on the wall, in Keeper 9's hand: ""Startup: fuel in the tank first (barrels behind the shed). Then the valves, in this order: %s. Miss one, the pressure drops and you start over.""","Tiza en la pared, letra del vigía 9: ""Arranque: primero combustible en el tanque (barriles detrás del galpón). Luego las válvulas, en este orden: %s. Si fallas una, la presión cae y vuelves a la primera.""","Craie au mur, écriture du gardien 9: ""Démarrage: carburant dans le réservoir d'abord (fûts derrière le hangar). Puis les vannes, dans cet ordre: %s. Une erreur, la pression tombe et on reprend à la première.""","Мел на стене, почерк смотрителя 9: «Запуск: сначала топливо в бак (бочки за сараем). Потом клапаны, по порядку: %s. Ошибся — давление падает, начинай с первого.»",墙上的粉笔字，第9任守塔人的笔迹：“启动：先往油箱加燃料（棚屋后有桶）。再按此顺序开阀门：%s。错一个，压力就掉，从头再来。”,طباشير على الجدار، بخط الحارس 9: «التشغيل: الوقود في الخزان أولا (البراميل خلف السقيفة). ثم الصمامات بهذا الترتيب: %s. أخطأت في واحد، يهبط الضغط وتبدأ من الأول.»,壁のチョーク、守り手9の筆跡：「始動：まずタンクに燃料 (小屋の裏の樽)。次にバルブをこの順で：%s。一つ間違えば圧が落ち、最初からやり直し。」
+Válvula %s,Válvula %s,Valve %s,Válvula %s,Vanne %s,Клапан %s,阀门%s,الصمام %s,バルブ %s
+O gerador já está funcionando.,O gerador já está funcionando.,The generator is already running.,El generador ya está funcionando.,Le générateur tourne déjà.,Генератор уже работает.,发电机已在运转。,المولد يعمل بالفعل.,発電機はもう動いている。
+A pressão cai. Recomece as válvulas (a ordem está no giz da parede).,A pressão cai. Recomece as válvulas (a ordem está no giz da parede).,The pressure drops. Restart the valves (the order is chalked on the wall).,La presión cae. Reinicia las válvulas (el orden está en la tiza de la pared).,La pression tombe. Reprenez les vannes (l'ordre est à la craie au mur).,Давление падает. Клапаны заново (порядок — мелом на стене).,压力掉了。重新开阀门（顺序在墙上的粉笔字里）。,يهبط الضغط. أعد الصمامات (الترتيب في طباشير الجدار).,圧が落ちた。バルブをやり直せ (順番は壁のチョーク)。
+"As válvulas abrem, mas o tanque está vazio. Há barris atrás do galpão.","As válvulas abrem, mas o tanque está vazio. Há barris atrás do galpão.","The valves open, but the tank is empty. There are barrels behind the shed.","Las válvulas abren, pero el tanque está vacío. Hay barriles detrás del galpón.","Les vannes s'ouvrent, mais le réservoir est vide. Il y a des fûts derrière le hangar.","Клапаны открыты, но бак пуст. Бочки за сараем.",阀门开了，但油箱是空的。棚屋后有油桶。,تنفتح الصمامات، لكن الخزان فارغ. هناك براميل خلف السقيفة.,バルブは開くが、タンクが空だ。小屋の裏に樽がある。
+O gerador ronca e pega.,O gerador ronca e pega.,The generator roars and catches.,El generador ruge y arranca.,Le générateur tousse et démarre.,Генератор рычит и заводится.,发电机轰鸣着启动了。,يهدر المولد ويدور.,発電機が唸り、かかった。
+O tanque do gerador está cheio (%d%%). Guarde a lata.,O tanque do gerador está cheio (%d%%). Guarde a lata.,The generator tank is full (%d%%). Keep the can.,El tanque del generador está lleno (%d%%). Guarda la lata.,Le réservoir du générateur est plein (%d%%). Gardez le bidon.,Бак генератора полон (%d%%). Приберегите канистру.,发电机油箱已满（%d%%）。油罐留着。,خزان المولد ممتلئ (%d%%). احتفظ بالعلبة.,発電機のタンクは満タン (%d%%)。缶は取っておけ。
+Sem combustível. Óleo é da lâmpada; o gerador usa combustível (barris atrás do galpão).,Sem combustível. Óleo é da lâmpada; o gerador usa combustível (barris atrás do galpão).,No fuel. Oil is for the lamp; the generator uses fuel (barrels behind the shed).,Sin combustible. El aceite es de la lámpara; el generador usa combustible (barriles detrás del galpón).,Pas de carburant. L'huile est pour la lampe; le générateur prend du carburant (fûts derrière le hangar).,Нет топлива. Масло — для лампы; генератору нужно топливо (бочки за сараем).,没有燃料。灯油是给灯的；发电机烧燃料（棚屋后有桶）。,لا وقود. الزيت للمصباح؛ المولد يستخدم الوقود (البراميل خلف السقيفة).,燃料がない。油はランプ用、発電機は燃料を使う (小屋の裏の樽)。
+Sem lata de combustível. Os barris ficam atrás do galpão.,Sem lata de combustível. Os barris ficam atrás do galpão.,No fuel can. The barrels are behind the shed.,Sin lata de combustible. Los barriles están detrás del galpón.,Pas de bidon de carburant. Les fûts sont derrière le hangar.,Нет канистры. Бочки за сараем.,没有燃料罐。油桶在棚屋后面。,لا علبة وقود. البراميل خلف السقيفة.,燃料缶がない。樽は小屋の裏だ。
+Combustível +%d%% (tanque 100%%) · %s.,Combustível +%d%% (tanque 100%%) · %s.,Fuel +%d%% (tank 100%%) · %s.,Combustible +%d%% (tanque 100%%) · %s.,Carburant +%d%% (réservoir 100%%) · %s.,Топливо +%d%% (бак 100%%) · %s.,燃料+%d%%（油箱100%%）· %s。,الوقود +%d%% (الخزان 100%%) · %s.,燃料 +%d%% (タンク 100%%) · %s。
+Inventário cheio. Abra espaço para a lata.,Inventário cheio. Abra espaço para a lata.,Inventory full. Make room for the can.,Inventario lleno. Haz espacio para la lata.,Inventaire plein. Faites de la place pour le bidon.,Инвентарь полон. Освободите место для канистры.,背包已满。给油罐腾个位置。,المخزون ممتلئ. أفسح مكانا للعلبة.,持ち物がいっぱい。缶の空きを作れ。
+Lata de combustível (%d na mochila). Vai no tanque do gerador.,Lata de combustível (%d na mochila). Vai no tanque do gerador.,Fuel can (%d in pack). Goes in the generator tank.,Lata de combustible (%d en la mochila). Va al tanque del generador.,Bidon de carburant (%d dans le sac). Pour le réservoir du générateur.,Канистра топлива (в рюкзаке: %d). Для бака генератора.,燃料罐（背包%d）。加进发电机油箱。,علبة وقود (%d في الحقيبة). تذهب إلى خزان المولد.,燃料缶 (鞄に%d)。発電機のタンク用。
+Ler a plaqueta,Ler a plaqueta,Read the plate,Leer la placa,Lire la plaque,Прочесть табличку,阅读铭牌,اقرأ اللافتة,札を読む
+Pegar uma lata de óleo,Pegar uma lata de óleo,Take an oil can,Tomar una lata de aceite,Prendre un bidon d'huile,Взять банку масла,拿一罐灯油,خذ علبة زيت,油缶を取る
+Inventário cheio. A lata fica no tambor.,Inventário cheio. A lata fica no tambor.,Inventory full. The can stays in the drum.,Inventario lleno. La lata se queda en el tambor.,Inventaire plein. Le bidon reste dans le fût.,Инвентарь полон. Банка остаётся в бочке.,背包已满。油罐留在油桶旁。,المخزون ممتلئ. تبقى العلبة في البرميل.,持ち物がいっぱい。缶はドラム缶に残る。
+Lata de óleo (%d na mochila). Era a última do tambor.,Lata de óleo (%d na mochila). Era a última do tambor.,Oil can (%d in pack). It was the drum's last.,Lata de aceite (%d en la mochila). Era la última del tambor.,Bidon d'huile (%d dans le sac). C'était le dernier du fût.,Банка масла (в рюкзаке: %d). Последняя в бочке.,灯油罐（背包%d）。油桶里的最后一罐。,علبة زيت (%d في الحقيبة). كانت الأخيرة في البرميل.,油缶 (鞄に%d)。ドラム缶の最後の一つだった。
+Lata de óleo (%d na mochila). Restam %d no tambor.,Lata de óleo (%d na mochila). Restam %d no tambor.,Oil can (%d in pack). %d left in the drum.,Lata de aceite (%d en la mochila). Quedan %d en el tambor.,Bidon d'huile (%d dans le sac). Il en reste %d dans le fût.,Банка масла (в рюкзаке: %d). В бочке ещё: %d.,灯油罐（背包%d）。油桶里还剩%d罐。,علبة زيت (%d في الحقيبة). بقي %d في البرميل.,油缶 (鞄に%d)。ドラム缶に残り%d。
+"Óleo primeiro, chefe. Lâmpada seca só estala.","Óleo primeiro, chefe. Lâmpada seca só estala.","Oil first, boss. A dry lamp just crackles.","Aceite primero, jefe. Lámpara seca solo chasquea.","L'huile d'abord, chef. Lampe sèche ne fait que craquer.","Сначала масло, шеф. Сухая лампа только трещит.",先加油，老大。干灯只会噼啪响。,الزيت أولا يا رئيس. المصباح الجاف يطقطق فقط.,まず油だよ、ボス。乾いたランプはパチパチ鳴るだけ。
+"Aquece, bombeia, até o verde. Eu espero. Tenho ferrugem de sobra.","Aquece, bombeia, até o verde. Eu espero. Tenho ferrugem de sobra.","Heat, pump, up to green. I'll wait. I've got rust to spare.","Calienta, bombea, hasta el verde. Yo espero. Me sobra óxido.","Chauffe, pompe, jusqu'au vert. J'attends. De la rouille, j'en ai à revendre.","Грей, качай, до зелёного. Я подожду. Ржавчины у меня полно.",预热，打气，到绿区。我等着。锈我有的是。,سخن، اضخ، حتى الأخضر. أنا أنتظر. عندي صدأ يكفي.,加熱して、ポンプ、緑まで。待ってるよ。錆なら有り余ってる。
+Só no verde a válvula! Aberta fria ela afoga. Já vi. Rangi de pena.,Só no verde a válvula! Aberta fria ela afoga. Já vi. Rangi de pena.,"Valve only on green! Opened cold, it floods. I've seen it. I creaked with pity.",¡La válvula solo en verde! Abierta en frío se ahoga. Ya lo vi. Crují de pena.,"La vanne, seulement au vert! Ouverte à froid, elle se noie. Déjà vu. J'en ai grincé de peine.",Клапан — только на зелёном! Холодной её зальёт. Видел. Аж скрипнул от жалости.,绿区才开阀！冷着开会淹熄。我见过。心疼得直吱呀。,الصمام في الأخضر فقط! مفتوحا باردا يغمر. رأيت ذلك. صررت حزنا.,バルブは緑になってから！冷えたまま開けば油をかぶる。見たことある。気の毒で軋んだよ。
+"Acesa, dê corda no pulso da catraca. Eu não tenho corda, mas torço.","Acesa, dê corda no pulso da catraca. Eu não tenho corda, mas torço.","Once lit, wind on the ratchet's beat. I can't wind up, but I cheer.","Encendida, dale cuerda al pulso del trinquete. Yo no tengo cuerda, pero te animo.","Allumée, remonte au rythme du cliquet. Moi, je n'ai pas de ressort, mais je croise les doigts.","Горит — заводи в ритм храповика. Завода у меня нет, но я болею.",点亮后，跟着棘轮节拍上发条。我没发条，但我给你打气。,مضاء، لف مع نبض السقاطة. أنا بلا نابض، لكني أشجع.,点いたら歯止めの拍で巻いて。僕にゼンマイはないけど、応援してる。
+"Combustível no tanque, depois as válvulas. A, B, C, D.","Combustível no tanque, depois as válvulas. A, B, C, D.","Fuel in the tank, then the valves. A, B, C, D.","Combustible al tanque, luego las válvulas. A, B, C, D.","Carburant dans le réservoir, puis les vannes. A, B, C, D.","Топливо в бак, потом клапаны. A, B, C, D.",先往油箱加燃料，再开阀门。A、B、C、D。,الوقود في الخزان، ثم الصمامات. A، B، C، D.,"タンクに燃料、次にバルブ。A, B, C, D。"
+"A ordem está no giz da parede do galpão. Giz não mente, só desbota.","A ordem está no giz da parede do galpão. Giz não mente, só desbota.","The order is chalked on the shed wall. Chalk doesn't lie, it just fades.","El orden está en la tiza de la pared del galpón. La tiza no miente, solo se borra.","L'ordre est à la craie au mur du hangar. La craie ne ment pas, elle pâlit.","Порядок — мелом на стене сарая. Мел не врёт, только выцветает.",顺序在棚屋墙上的粉笔字里。粉笔不撒谎，只会褪色。,الترتيب في طباشير جدار السقيفة. الطباشير لا يكذب، يبهت فقط.,順番は小屋の壁のチョーク。チョークは嘘をつかない、色褪せるだけ。
+"Ouviu o motor pegar? Música enferrujada, a minha preferida.","Ouviu o motor pegar? Música enferrujada, a minha preferida.","Hear the engine catch? Rusty music, my favorite.","¿Oíste arrancar el motor? Música oxidada, mi favorita.","T'as entendu le moteur démarrer? Musique rouillée, ma préférée.","Слышал, мотор завёлся? Ржавая музыка, моя любимая.",听见马达响了吗？生锈的音乐，我的最爱。,سمعت المحرك يدور؟ موسيقى صدئة، المفضلة عندي.,エンジンがかかる音、聞いた？錆びた音楽、僕の好物。
+"Dois circuitos, no máximo. Tá na plaqueta, embaixo do quadro.","Dois circuitos, no máximo. Tá na plaqueta, embaixo do quadro.","Two circuits, tops. It's on the plate, under the box.","Dos circuitos, como máximo. Está en la placa, debajo del tablero.","Deux circuits, maximum. C'est sur la plaque, sous le tableau.","Две цепи, не больше. Написано на табличке под щитком.",最多两路电路。写在配电箱下面的铭牌上。,دائرتان على الأكثر. مكتوب في اللافتة تحت اللوحة.,回路は最大二つ。配電盤の下の札に書いてある。
+"Rádio, luz ou lanterna: escolha dois. Escolher faz bem às juntas.","Rádio, luz ou lanterna: escolha dois. Escolher faz bem às juntas.","Radio, light or lantern: pick two. Choosing is good for the joints.","Radio, luz o linterna: elige dos. Elegir le hace bien a las juntas.","Radio, lumière ou lanterne: choisis-en deux. Choisir, c'est bon pour les articulations.","Радио, свет или фонарь: выбери два. Выбор полезен для суставов.",无线电、照明、转灯：选两个。做选择对关节有好处。,الراديو أو الضوء أو الفانوس: اختر اثنين. الاختيار مفيد للمفاصل.,無線、灯り、灯器：二つ選んで。選ぶのは関節にいい。
+Quadro quente? Desliga um. Minhas dobradiças concordam.,Quadro quente? Desliga um. Minhas dobradiças concordam.,Box running hot? Switch one off. My hinges agree.,¿Tablero caliente? Apaga uno. Mis bisagras están de acuerdo.,Tableau chaud? Coupe-en un. Mes charnières sont d'accord.,Щиток греется? Выключи одну. Мои петли согласны.,配电箱发烫？断掉一路。我的合页也同意。,اللوحة ساخنة؟ أطفئ واحدة. مفصلاتي توافق.,配電盤が熱い？一つ切って。僕の蝶番も賛成。
+"Três insumos, uma lata. Madeira, gordura ou alga.","Três insumos, uma lata. Madeira, gordura ou alga.","Three inputs, one can. Wood, fat or seaweed.","Tres insumos, una lata. Madera, grasa o alga.","Trois matières, un bidon. Bois, graisse ou algue.","Три сырья — одна банка. Дерево, жир или водоросли.",三份原料，一罐。木材、油脂或海藻。,ثلاث مواد، علبة واحدة. خشب أو شحم أو طحالب.,材料三つで一缶。木材、脂、海藻。
+Ela demora. Passa lá depois e recolhe no console.,Ela demora. Passa lá depois e recolhe no console.,It takes a while. Swing by later and collect at the console.,Tarda. Pasa después y recoge en la consola.,Elle est lente. Repasse plus tard et récupère à la console.,Она не спешит. Зайди потом и забери у пульта.,它很慢。回头去控制台取。,يتأخر. مر لاحقا واجمع من اللوحة.,時間がかかるよ。後で操作盤で回収して。
+Óleo na lata é farol aceso amanhã. Isso eu entendo.,Óleo na lata é farol aceso amanhã. Isso eu entendo.,Oil in the can is a lit lighthouse tomorrow. That I get.,Aceite en la lata es faro encendido mañana. Eso lo entiendo.,"De l'huile en bidon, c'est le phare allumé demain. Ça, je comprends.",Масло в банке — маяк горит завтра. Это я понимаю.,罐里有油，明天灯塔就亮。这个我懂。,زيت في العلبة يعني منارة مضاءة غدا. هذا أفهمه.,缶の油は明日灯る灯台。それなら分かる。
+"Combustível é mais lento que óleo. O gerador não espera, eu sim.","Combustível é mais lento que óleo. O gerador não espera, eu sim.","Fuel is slower than oil. The generator won't wait, I will.","El combustible es más lento que el aceite. El generador no espera, yo sí.","Le carburant est plus lent que l'huile. Le générateur n'attend pas, moi si.","Топливо дольше масла. Генератор ждать не станет, я — да.",燃料比灯油慢。发电机不等人，我等。,الوقود أبطأ من الزيت. المولد لا ينتظر، أنا أنتظر.,燃料は油より遅い。発電機は待たない、僕は待つ。
+"Madeira, carvão ou restos. Sempre três por lata.","Madeira, carvão ou restos. Sempre três por lata.","Wood, coal or scrap. Always three per can.","Madera, carbón o restos. Siempre tres por lata.","Bois, charbon ou débris. Toujours trois par bidon.","Дерево, уголь или обломки. Всегда три на канистру.",木材、煤或残骸。每罐总是三份。,خشب أو فحم أو خردة. دائما ثلاثة لكل علبة.,木材、石炭、残骸。いつも一缶に三つ。
+"Recolhe no console quando acabar. Cheiro de lata nova, o melhor.","Recolhe no console quando acabar. Cheiro de lata nova, o melhor.","Collect at the console when done. New-can smell, the best.","Recoge en la consola cuando termine. Olor a lata nueva, el mejor.","Récupère à la console quand c'est fini. L'odeur d'un bidon neuf, la meilleure.","Забери у пульта, как будет готово. Запах новой канистры — лучший.",做好了去控制台取。新罐子的味道，最棒。,اجمع من اللوحة حين ينتهي. رائحة علبة جديدة، أطيب شيء.,できたら操作盤で回収。新しい缶の匂い、最高。
+Um navio em cada três mente. Confere a carga com o livro.,Um navio em cada três mente. Confere a carga com o livro.,One ship in three lies. Check the cargo against the book.,Uno de cada tres barcos miente. Compara la carga con el libro.,Un navire sur trois ment. Vérifie la cargaison dans le journal.,Каждый третий корабль врёт. Сверяй груз с журналом.,三艘船里有一艘撒谎。拿日志对照货物。,سفينة من كل ثلاث تكذب. قارن الحمولة بالسجل.,船の三隻に一隻は嘘をつく。積荷を記録簿と照らして。
+"Igual ao registro, autoriza. Diferente, recusa. Sem pena.","Igual ao registro, autoriza. Diferente, recusa. Sem pena.","Matches the log, authorize. Doesn't, refuse. No pity.","Igual al registro, autoriza. Distinta, rechaza. Sin pena.","Pareil que le registre, autorise. Différent, refuse. Sans pitié.",Совпало с записью — разрешай. Нет — отказывай. Без жалости.,和登记相同，批准。不同，拒绝。别心软。,مطابق للقيد، اسمح. مختلف، ارفض. بلا شفقة.,記録と同じなら許可。違えば拒否。情けは無用。
+Voz bonita não é prova. Já ouvi chiado mais honesto.,Voz bonita não é prova. Já ouvi chiado mais honesto.,A nice voice is no proof. I've heard more honest static.,Voz bonita no es prueba. He oído estática más honesta.,Une belle voix n'est pas une preuve. J'ai connu des grésillements plus honnêtes.,Красивый голос — не доказательство. Я слышал шипение честнее.,声音好听不算证据。我听过更老实的杂音。,الصوت الجميل ليس دليلا. سمعت تشويشا أصدق.,きれいな声は証拠じゃない。もっと正直な雑音を聞いたことがある。
+Gira a sintonia até limpar. Meus ouvidos de lata ajudam pouco.,Gira a sintonia até limpar. Meus ouvidos de lata ajudam pouco.,Turn the dial until it clears. My tin ears don't help much.,Gira el dial hasta aclarar. Mis oídos de lata ayudan poco.,Tourne le réglage jusqu'au clair. Mes oreilles en fer-blanc aident peu.,"Крути настройку, пока не очистится. Мои жестяные уши мало помогут.",转动调频直到清晰。我这铁皮耳朵帮不上什么忙。,أدر الموالفة حتى يصفو. أذناي الصفيحيتان لا تساعدان كثيرا.,澄むまで同調を回して。僕のブリキの耳じゃ役に立たない。
+A armadilha pesca duas vezes por noite. Segura até o peixe subir.,A armadilha pesca duas vezes por noite. Segura até o peixe subir.,The trap fishes twice a night. Hold until the fish comes up.,La trampa pesca dos veces por noche. Mantén hasta que suba el pez.,La nasse pêche deux fois par nuit. Tiens jusqu'à ce que le poisson monte.,"Ловушка ловит дважды за ночь. Держи, пока рыба не всплывёт.",渔笼每晚能收两次。按住直到鱼上来。,الفخ يصطاد مرتين كل ليلة. أمسك حتى يصعد السمك.,仕掛けは一晩に二回。魚が上がるまで押し続けて。
+Não encara a água muito tempo. Meu reflexo já me olhou torto.,Não encara a água muito tempo. Meu reflexo já me olhou torto.,Don't stare at the water too long. My reflection gave me a look once.,No mires el agua mucho tiempo. Mi reflejo ya me miró feo.,Ne fixe pas l'eau trop longtemps. Mon reflet m'a déjà regardé de travers.,Не смотри долго на воду. Моё отражение уже косилось на меня.,别盯着水看太久。我的倒影瞪过我。,لا تحدق في الماء طويلا. انعكاسي نظر إلي بشزر مرة.,水を長く見つめないで。水に映った僕が僕を睨んだことがある。
+Sucata e carvão viram munição. Também pilha e limpador de lente.,Sucata e carvão viram munição. Também pilha e limpador de lente.,Scrap and coal become ammo. Batteries and lens cleaner too.,Chatarra y carbón se vuelven munición. También pilas y limpiador de lente.,"Ferraille et charbon font des munitions. Et des piles, et du nettoyant optique.",Хлам и уголь становятся патронами. А ещё батареями и очистителем.,废料和煤能做成弹药。也能做电池和镜片清洁剂。,الخردة والفحم يصيران ذخيرة. وأيضا بطاريات ومنظف عدسة.,くず鉄と石炭は弾になる。電池とレンズクリーナーも。
+Cada bala custa algo. Gasta como quem tem pouco.,Cada bala custa algo. Gasta como quem tem pouco.,Every bullet costs something. Spend like you have little.,Cada bala cuesta algo. Gasta como quien tiene poco.,Chaque balle coûte quelque chose. Dépense comme si tu avais peu.,"Каждая пуля чего-то стоит. Трать, как тот, у кого мало.",每颗子弹都有代价。省着点用。,كل رصاصة لها ثمن. أنفق كمن يملك القليل.,弾一発にも代償がある。乏しい者らしく使って。
+"Sou feito de sucata, sabia? Não me leve a mal.","Sou feito de sucata, sabia? Não me leve a mal.","I'm made of scrap, you know? Don't take it wrong.","Estoy hecho de chatarra, ¿sabías? No te lo tomes a mal.","Je suis fait de ferraille, tu savais? Le prends pas mal.","Я сделан из хлама, знаешь? Не обижайся.",我是废铁做的，知道吧？别见怪。,أنا مصنوع من الخردة، أتعرف؟ لا تأخذها على محمل سيئ.,僕はくず鉄でできてるんだ。悪く思わないで。
+Uma colheita por noite. A terra não tem pressa.,Uma colheita por noite. A terra não tem pressa.,One harvest a night. The soil is in no hurry.,Una cosecha por noche. La tierra no tiene prisa.,Une récolte par nuit. La terre n'est pas pressée.,Один урожай за ночь. Земля не спешит.,每晚收一次。土地不着急。,حصاد واحد كل ليلة. الأرض لا تستعجل.,収穫は一晩に一度。土は急がない。
+Olha antes de morder. Até horta guarda segredo.,Olha antes de morder. Até horta guarda segredo.,Look before you bite. Even gardens keep secrets.,Mira antes de morder. Hasta el huerto guarda secretos.,Regarde avant de mordre. Même un potager a ses secrets.,"Смотри, прежде чем кусать. И у огорода есть тайны.",咬之前先看看。菜园也藏着秘密。,انظر قبل أن تعض. حتى البستان يخفي سرا.,かじる前に見て。菜園にも秘密はある。
+"O binóculo só funciona com o rádio ligado. Energia, chefe.","O binóculo só funciona com o rádio ligado. Energia, chefe.","The binoculars only work with the radio on. Power, boss.","Los binoculares solo funcionan con la radio encendida. Energía, jefe.","Les jumelles ne marchent qu'avec la radio allumée. Le courant, chef.","Бинокль работает только при включённом радио. Энергия, шеф.",望远镜要无线电通电才能用。电，老大。,المنظار يعمل فقط والراديو موصول. الطاقة يا رئيس.,双眼鏡は無線が入ってる時だけ。電気だよ、ボス。
+"Ver o navio cedo ajuda a decidir. Quem acena nem sempre é amigo. Eu aceno, mas sou.","Ver o navio cedo ajuda a decidir. Quem acena nem sempre é amigo. Eu aceno, mas sou.","Spotting the ship early helps you decide. Not everyone who waves is a friend. I wave, but I am.","Ver el barco temprano ayuda a decidir. Quien saluda no siempre es amigo. Yo saludo, pero lo soy.","Voir le navire tôt aide à décider. Qui fait signe n'est pas toujours un ami. Moi, je fais signe, mais j'en suis un.","Увидеть корабль заранее — проще решить. Кто машет, не всегда друг. Я машу, но я друг.",早点看到船，好做决定。挥手的不一定是朋友。我挥手，但我是。,رؤية السفينة مبكرا تساعد على القرار. من يلوح ليس دائما صديقا. أنا ألوح، لكني صديق.,船を早く見れば決めやすい。手を振る者が味方とは限らない。僕は振るけど、味方だよ。
+Madeira na cerca atrasa a invasão. Não impede.,Madeira na cerca atrasa a invasão. Não impede.,Wood on the fence delays the invasion. Doesn't stop it.,Madera en la cerca retrasa la invasión. No la impide.,Du bois sur la clôture retarde l'invasion. Sans l'empêcher.,Дерево в заборе задержит вторжение. Не остановит.,围栏上的木头能拖慢入侵。挡不住。,الخشب في السياج يؤخر الغزو. لا يمنعه.,柵の木材は襲撃を遅らせる。止めはしない。
+"Dois níveis. O primeiro é a porta da casa. Eu moro aqui, valorizo.","Dois níveis. O primeiro é a porta da casa. Eu moro aqui, valorizo.","Two levels. The first is the house door. I live here, I appreciate it.","Dos niveles. El primero es la puerta de la casa. Yo vivo aquí, lo valoro.","Deux niveaux. Le premier, c'est la porte de la maison. J'habite ici, j'apprécie.","Два уровня. Первый — дверь дома. Я тут живу, мне важно.",分两级。第一级是小屋的门。我住这儿，我在乎。,مستويان. الأول باب البيت. أنا أسكن هنا، أقدر ذلك.,二段階。最初は家の扉。僕はここに住んでるから大事。
+"Tudo quieto. Cuidado, chefe, é quando o mar pensa.","Tudo quieto. Cuidado, chefe, é quando o mar pensa.","All quiet. Careful, boss, that's when the sea thinks.","Todo tranquilo. Cuidado, jefe, es cuando el mar piensa.","Tout est calme. Méfie-toi, chef, c'est là que la mer réfléchit.","Всё тихо. Осторожно, шеф: так море думает.",一切安静。小心，老大，这时候大海在盘算。,كل شيء هادئ. احذر يا رئيس، هذا حين يفكر البحر.,静かだね。気をつけて、ボス。海が考えてる時だ。
+Eu só rangi. Foi o vento. Quase certeza.,Eu só rangi. Foi o vento. Quase certeza.,I just creaked. It was the wind. Almost sure.,Solo crují yo. Fue el viento. Casi seguro.,J'ai juste grincé. C'était le vent. Presque sûr.,Я просто скрипнул. Это ветер. Почти наверняка.,只是我吱呀了一下。是风。差不多确定。,أنا صررت فقط. كانت الريح. متأكد تقريبا.,軋んだのは僕だけ。風のせい。たぶん。
+"Se o feixe girar, a gente respira. Se parar, a gente reza.","Se o feixe girar, a gente respira. Se parar, a gente reza.","If the beam turns, we breathe. If it stops, we pray.","Si el haz gira, respiramos. Si se detiene, rezamos.","Si le faisceau tourne, on respire. S'il s'arrête, on prie.",Луч крутится — дышим. Встанет — молимся.,光束在转，我们就能喘口气。停了，我们就祈祷。,إن دار الشعاع، نتنفس. إن توقف، نصلي.,光が回れば息ができる。止まれば祈るだけ。
+Polegar pra cima. É o único truque que me sobrou.,Polegar pra cima. É o único truque que me sobrou.,Thumbs up. It's the only trick I have left.,Pulgar arriba. Es el único truco que me queda.,Pouce levé. C'est le seul tour qui me reste.,"Палец вверх. Единственный трюк, что у меня остался.",竖大拇指。我就剩这一招了。,إبهام للأعلى. الحيلة الوحيدة التي بقيت لي.,親指を立てる。残った芸はこれだけ。
+Ferrugem não dói. Só avisa.,Ferrugem não dói. Só avisa.,Rust doesn't hurt. It just warns.,El óxido no duele. Solo avisa.,La rouille ne fait pas mal. Elle prévient.,Ржавчина не болит. Только предупреждает.,锈不疼。只是提醒。,الصدأ لا يؤلم. ينبه فقط.,錆は痛くない。知らせるだけ。
+N,N,N,N,N,С,北,ش,北
+NE,NE,NE,NE,NE,СВ,东北,شق,北東
+L,L,E,E,E,В,东,ق,東
+SE,SE,SE,SE,SE,ЮВ,东南,جق,南東
+S,S,S,S,S,Ю,南,ج,南
+SO,SO,SW,SO,SO,ЮЗ,西南,جغ,南西
+O,O,W,O,O,З,西,غ,西
+NO,NO,NW,NO,NO,СЗ,西北,شغ,北西
+Autorizar atracação,Autorizar atracação,Authorize docking,Autorizar atraque,Autoriser l'accostage,Разрешить швартовку,批准靠港,اسمح بالرسو,着岸を許可
+Recusar a chamada,Recusar a chamada,Refuse the call,Rechazar la llamada,Refuser l'appel,Отклонить вызов,拒绝呼叫,ارفض النداء,呼び出しを拒否
+Ler o livro de registros,Ler o livro de registros,Read the logbook,Leer el libro de registros,Lire le journal de bord,Читать журнал,阅读日志,اقرأ السجل,記録簿を読む
+Pegar o rádio portátil (bateria %d%%),Pegar o rádio portátil (bateria %d%%),Take the portable radio (battery %d%%),Tomar la radio portátil (batería %d%%),Prendre la radio portative (batterie %d%%),Взять рацию (заряд %d%%),拿便携电台（电量%d%%）,خذ الراديو المحمول (البطارية %d%%),携帯無線機を取る (電池 %d%%)
+Deixar o portátil na base para carregar,Deixar o portátil na base para carregar,Leave the portable on the base to charge,Dejar la portátil en la base para cargar,Laisser la portative sur la base pour charger,Оставить рацию на зарядке,把便携电台放回底座充电,اترك المحمول في القاعدة ليشحن,携帯無線機を台に置いて充電
+Sintonizar (%.1f MHz),Sintonizar (%.1f MHz),Tune (%.1f MHz),Sintonizar (%.1f MHz),Régler (%.1f MHz),Настроить (%.1f МГц),调频（%.1f MHz）,اضبط الموجة (%.1f MHz),同調 (%.1f MHz)
+Rádio sem energia,Rádio sem energia,Radio has no power,Radio sin energía,Radio sans courant,Радио без питания,无线电没电,الراديو بلا طاقة,無線に電気がない
+A chamada se perdeu na estática.,A chamada se perdeu na estática.,The call was lost in the static.,La llamada se perdió en la estática.,L'appel s'est perdu dans les parasites.,Вызов утонул в помехах.,呼叫淹没在杂音里。,ضاع النداء في التشويش.,呼び出しは雑音に消えた。
+- %s: perdida,- %s: perdida,- %s: lost,- %s: perdida,- %s: perdu,- %s: потерян,- %s：错过,- %s: ضاع,- %s：消失
+Rádio: há uma chamada na linha. Sintonize.,Rádio: há uma chamada na linha. Sintonize.,Radio: there's a call on the line. Tune in.,Radio: hay una llamada en la línea. Sintoniza.,Radio: un appel en ligne. Réglez la fréquence.,Радио: на линии вызов. Настройтесь.,无线电：有呼叫进来。调频。,الراديو: هناك نداء على الخط. اضبط الموجة.,無線：呼び出しが来ている。同調しろ。
+O rádio está sem energia. Ligue o disjuntor.,O rádio está sem energia. Ligue o disjuntor.,The radio has no power. Switch on the breaker.,La radio no tiene energía. Activa el disyuntor.,La radio n'a pas de courant. Enclenchez le disjoncteur.,Радио без питания. Включите автомат.,无线电没电。合上电路。,الراديو بلا طاقة. شغل القاطع.,無線に電気がない。ブレーカーを入れろ。
+Estática em %.1f MHz.,Estática em %.1f MHz.,Static on %.1f MHz.,Estática en %.1f MHz.,Parasites sur %.1f MHz.,Помехи на %.1f МГц.,%.1f MHz上只有杂音。,تشويش على %.1f MHz.,%.1f MHzは雑音のみ。
+"""Aqui é o %s, pedimos atracação. Carga: %s.""","""Aqui é o %s, pedimos atracação. Carga: %s.""","""This is the %s, requesting docking. Cargo: %s.""","""Aquí el %s, pedimos atraque. Carga: %s.""","""Ici le %s, nous demandons à accoster. Cargaison: %s.""","«Говорит %s, просим швартовку. Груз: %s.»",“这里是%s，请求靠港。货物：%s。”,«هنا %s، نطلب الرسو. الحمولة: %s.»,「こちら%s、着岸を求む。積荷：%s。」
+Sem a luz do farol o %s não achou o canal e encalhou.,Sem a luz do farol o %s não achou o canal e encalhou.,"Without the lighthouse, the %s missed the channel and ran aground.","Sin la luz del faro, el %s no halló el canal y encalló.","Sans la lumière du phare, le %s n'a pas trouvé le chenal et s'est échoué.",Без света маяка «%s» не нашёл фарватер и сел на мель.,没有灯塔的光，%s找不到航道，搁浅了。,دون ضوء المنارة لم يجد %s القناة فجنح.,灯台の光がなく、%sは水路を見失い座礁した。
+- %s: encalhou no escuro,- %s: encalhou no escuro,- %s: aground in the dark,- %s: encalló a oscuras,- %s: échoué dans le noir,- %s: на мели в темноте,- %s：黑暗中搁浅,- %s: جنح في الظلام,- %s：闇で座礁
+O farol estava fraco ou parado e o %s não o reconheceu. Encalhou nas pedras.,O farol estava fraco ou parado e o %s não o reconheceu. Encalhou nas pedras.,The light was weak or still and the %s didn't recognize it. It ran onto the rocks.,El faro estaba débil o detenido y el %s no lo reconoció. Encalló en las rocas.,Le phare était faible ou arrêté et le %s ne l'a pas reconnu. Échoué sur les rochers.,"Маяк был слаб или стоял, и «%s» его не узнал. Сел на камни.",灯塔太暗或没转，%s没认出来。撞上礁石搁浅了。,كانت المنارة ضعيفة أو متوقفة ولم يتعرف عليها %s. جنح على الصخور.,灯台の光が弱いか止まっていて、%sは気づかなかった。岩に座礁した。
+- %s: farol falhando,- %s: farol falhando,- %s: lighthouse failing,- %s: faro fallando,- %s: phare défaillant,- %s: маяк подвёл,- %s：灯塔失灵,- %s: المنارة تتعطل,- %s：灯台の不調
+"O %s atracou. O registro dizia outra carga, e a tripulação nunca desceu.","O %s atracou. O registro dizia outra carga, e a tripulação nunca desceu.","The %s docked. The log listed other cargo, and the crew never came ashore.","El %s atracó. El registro decía otra carga, y la tripulación nunca bajó.","Le %s a accosté. Le registre indiquait une autre cargaison, et l'équipage n'est jamais descendu.","«%s» причалил. В журнале значился другой груз, и экипаж так и не сошёл.",%s靠港了。登记的是别的货物，船员始终没下船。,رسا %s. القيد ذكر حمولة أخرى، والطاقم لم ينزل أبدا.,%sが着岸した。記録の積荷は違った。乗組員は誰も降りてこなかった。
+- %s: carga falsa,- %s: carga falsa,- %s: false cargo,- %s: carga falsa,- %s: fausse cargaison,- %s: ложный груз,- %s：虚假货物,- %s: حمولة مزيفة,- %s：偽の積荷
+O %s atracou em segurança.,O %s atracou em segurança.,The %s docked safely.,El %s atracó a salvo.,Le %s a accosté sans encombre.,«%s» благополучно причалил.,%s安全靠港。,رسا %s بأمان.,%sは無事に着岸した。
++ %s: atracou,+ %s: atracou,+ %s: docked,+ %s: atracó,+ %s: a accosté,+ %s: причалил,+ %s：已靠港,+ %s: رسا,+ %s：着岸
+Você recusou o %s. A voz no rádio se calou.,Você recusou o %s. A voz no rádio se calou.,You refused the %s. The voice on the radio went quiet.,Rechazaste al %s. La voz en la radio se calló.,Vous avez refusé le %s. La voix à la radio s'est tue.,Вы отказали «%s». Голос в эфире умолк.,你拒绝了%s。无线电里的声音沉默了。,رفضت %s. سكت الصوت في الراديو.,%sを拒否した。無線の声は黙った。
++ %s: recusado,+ %s: recusado,+ %s: refused,+ %s: rechazado,+ %s: refusé,+ %s: отказ,+ %s：已拒绝,+ %s: مرفوض,+ %s：拒否
+O %s seguiu viagem sem ajuda.,O %s seguiu viagem sem ajuda.,The %s sailed on without help.,El %s siguió viaje sin ayuda.,Le %s a poursuivi sa route sans aide.,«%s» ушёл дальше без помощи.,%s无人引导，继续航行。,واصل %s رحلته بلا مساعدة.,%sは助けなしで航海を続けた。
+- %s: recusado sem motivo,- %s: recusado sem motivo,- %s: refused for no reason,- %s: rechazado sin motivo,- %s: refusé sans raison,- %s: отказ без причины,- %s：无故拒绝,- %s: رفض بلا سبب,- %s：理由なき拒否
+Atenda a chamada antes de autorizar.,Atenda a chamada antes de autorizar.,Answer the call before authorizing.,Atiende la llamada antes de autorizar.,Répondez à l'appel avant d'autoriser.,Сначала ответьте на вызов.,先接听呼叫再批准。,أجب النداء قبل السماح.,許可の前に呼び出しに応じろ。
+Você pega o portátil. Bateria %d%%.,Você pega o portátil. Bateria %d%%.,You take the portable. Battery %d%%.,Tomas la portátil. Batería %d%%.,Vous prenez la portative. Batterie %d%%.,Вы берёте рацию. Заряд %d%%.,你拿起便携电台。电量%d%%。,تأخذ المحمول. البطارية %d%%.,携帯無線機を取った。電池 %d%%。
+"O portátil fica na base, carregando.","O portátil fica na base, carregando.","The portable stays on the base, charging.","La portátil queda en la base, cargando.","La portative reste sur la base, en charge.",Рация остаётся на зарядке.,便携电台留在底座上充电。,يبقى المحمول في القاعدة يشحن.,携帯無線機は台で充電中。
+Estação,Estação,Station,Estación,Station,Станция,站点,محطة,施設
+"MARÉ BAIXA
+PASSE","MARÉ BAIXA
+PASSE","LOW TIDE
+CROSS","MAREA BAJA
+PASA","MARÉE BASSE
+PASSEZ","ОТЛИВ
+ИДИТЕ","退潮
+可通行","جزر
+اعبر","干潮
+渡れ"
+"MARÉ ALTA
+ESPERE","MARÉ ALTA
+ESPERE","HIGH TIDE
+WAIT","MAREA ALTA
+ESPERA","MARÉE HAUTE
+ATTENDEZ","ПРИЛИВ
+ЖДИТЕ","涨潮
+请等待","مد
+انتظر","満潮
+待て"
+Maré baixa: as pedras seguram por mais uns %d s.,Maré baixa: as pedras seguram por mais uns %d s.,Low tide: the rocks hold for about %d s more.,Marea baja: las piedras aguantan unos %d s más.,Marée basse: les rochers tiennent encore %d s environ.,Отлив: камни продержатся ещё ~%d с.,退潮：礁石还能露出约%d秒。,جزر: الصخور تصمد نحو %d ث أخرى.,干潮：岩はあと約%d秒もつ。
+Maré alta: as pedras voltam em uns %d s.,Maré alta: as pedras voltam em uns %d s.,High tide: the rocks return in about %d s.,Marea alta: las piedras vuelven en unos %d s.,Marée haute: les rochers reviennent dans %d s environ.,Прилив: камни покажутся через ~%d с.,涨潮：礁石约%d秒后露出。,مد: الصخور تعود بعد نحو %d ث.,満潮：岩は約%d秒で現れる。
+"Régua de maré, marcada pelo vigia 4: ""Pedra seca, passe. Ouviu a água, volte. Ninguém espera no meio.""","Régua de maré, marcada pelo vigia 4: ""Pedra seca, passe. Ouviu a água, volte. Ninguém espera no meio.""","Tide gauge, marked by Keeper 4: ""Dry stone, cross. Hear the water, turn back. No one waits halfway.""","Escala de marea, marcada por el vigía 4: ""Piedra seca, pasa. Si oyes el agua, vuelve. Nadie espera en medio.""","Échelle de marée, marquée par le gardien 4: ""Rocher sec, passez. L'eau gronde, revenez. Personne n'attend au milieu.""","Приливная рейка, отметки смотрителя 4: «Камень сухой — иди. Услышал воду — назад. Посередине никто не ждёт.»",潮位尺，第4任守塔人刻的：“石头干了，就过。听见水声，就回。谁也别在中间等。”,مقياس المد، علمه الحارس 4: «صخرة جافة، اعبر. سمعت الماء، ارجع. لا أحد ينتظر في المنتصف.»,潮位計、守り手4の印：「岩が乾いていれば渡れ。水音がしたら戻れ。途中で待つ者はいない。」
+A maré baixou. A passagem para o ilhéu está aberta.,A maré baixou. A passagem para o ilhéu está aberta.,The tide is out. The path to the islet is open.,La marea bajó. El paso al islote está abierto.,La marée a baissé. Le passage vers l'îlot est ouvert.,Отлив. Проход на островок открыт.,潮水退了。通往小岛的路露出来了。,انحسر المد. الممر إلى الجزيرة الصغيرة مفتوح.,潮が引いた。小島への道が開いた。
+A maré subiu e cobriu as pedras.,A maré subiu e cobriu as pedras.,The tide rose and covered the rocks.,La marea subió y cubrió las piedras.,La marée est montée et a couvert les rochers.,Прилив накрыл камни.,潮水涨起，淹没了礁石。,ارتفع المد وغطى الصخور.,潮が満ち、岩を覆った。
+A água começa a subir.,A água começa a subir.,The water starts to rise.,El agua empieza a subir.,L'eau commence à monter.,Вода начинает подниматься.,水开始涨了。,بدأ الماء يرتفع.,水が上がり始めた。
+"Binóculo: o mar está vazio. Sem rádio, ninguém avisa o que vem.","Binóculo: o mar está vazio. Sem rádio, ninguém avisa o que vem.","Binoculars: the sea is empty. Without radio, no one warns what's coming.","Binoculares: el mar está vacío. Sin radio, nadie avisa lo que viene.","Jumelles: la mer est vide. Sans radio, personne ne dit ce qui vient.","Бинокль: море пусто. Без радио никто не скажет, что идёт.",望远镜：海上空无一物。没有无线电，没人告诉你会来什么。,المنظار: البحر خال. بلا راديو، لا أحد ينذر بما يأتي.,双眼鏡：海には何もない。無線なしでは、何が来るか誰も知らせない。
+"Binóculo: %s já está na linha, rumo %s.","Binóculo: %s já está na linha, rumo %s.","Binoculars: %s is already on the line, bearing %s.","Binoculares: %s ya está en la línea, rumbo %s.","Jumelles: %s est déjà en ligne, cap %s.","Бинокль: «%s» уже на связи, курс %s.",望远镜：%s已在呼叫，方位%s。,المنظار: %s على الخط بالفعل، الاتجاه %s.,双眼鏡：%sは既に呼び出し中、方位%s。
+"Binóculo: %s vem pelo %s, em cerca de %d min.","Binóculo: %s vem pelo %s, em cerca de %d min.","Binoculars: %s coming from the %s, in about %d min.","Binoculares: %s viene por el %s, en unos %d min.","Jumelles: %s arrive par le %s, dans %d min environ.","Бинокль: «%s» идёт с %s, примерно через %d мин.",望远镜：%s从%s驶来，约%d分钟后到。,المنظار: %s يأتي من %s، بعد نحو %d د.,双眼鏡：%sが%sから接近、約%d分。
+(cont.),(cont.),(cont.),(cont.),(suite),(прод.),（续）,(يتبع),(続き)
+Farol 7 · Noite 1,Farol 7 · Noite 1,Lighthouse 7 · Night 1,Faro 7 · Noche 1,Phare 7 · Nuit 1,Маяк 7 · Ночь 1,7号灯塔 · 第1夜,المنارة 7 · الليلة 1,第7灯台 · 第1夜
+FÁBRICA,FÁBRICA,FACTORY,FÁBRICA,USINE,ФАБРИКА,工厂,مصنع,工場
+COLETAR,COLETAR,COLLECT,RECOGER,RÉCOLTER,ЗАБРАТЬ,收取,جمع,回収
+Você recolhe %d %s.,Você recolhe %d %s.,You collect %d %s.,Recoges %d %s.,Vous récupérez %d %s.,Забрано %d: %s.,你收取了%d个%s。,تجمع %d %s.,%d個の%sを回収した。
+Nada pronto ainda.,Nada pronto ainda.,Nothing ready yet.,Nada listo aún.,Rien de prêt pour l'instant.,Ещё ничего не готово.,还没有做好的。,لا شيء جاهز بعد.,まだ何もできていない。
+Você não tem %s.,Você não tem %s.,You have no %s.,No tienes %s.,Vous n'avez pas de %s.,У вас нет: %s.,你没有%s。,ليس لديك %s.,%sがない。
+A máquina está cheia.,A máquina está cheia.,The machine is full.,La máquina está llena.,La machine est pleine.,Машина загружена.,机器已满。,الآلة ممتلئة.,機械は満杯だ。
+COLETAR x%d,COLETAR x%d,COLLECT x%d,RECOGER x%d,RÉCOLTER x%d,ЗАБРАТЬ x%d,收取 x%d,جمع x%d,回収 x%d
+FUNCIONANDO,FUNCIONANDO,RUNNING,FUNCIONANDO,EN MARCHE,РАБОТАЕТ,运转中,يعمل,稼働中
+PRONTO,PRONTO,READY,LISTO,PRÊT,ГОТОВО,完成,جاهز,完成
+PARADA,PARADA,STOPPED,DETENIDA,À L'ARRÊT,СТОИТ,停止,متوقف,停止
+Carga %d/%d · %d %s prontas · %d insumos por unidade,Carga %d/%d · %d %s prontas · %d insumos por unidade,Load %d/%d · %d %s ready · %d inputs per unit,Carga %d/%d · %d %s listas · %d insumos por unidad,Charge %d/%d · %d %s prêts · %d matières par unité,Загрузка %d/%d · готово %d: %s · %d сырья на ед.,装载%d/%d · %d %s就绪 · 每份%d原料,الحمولة %d/%d · %d %s جاهزة · %d مواد لكل وحدة,投入 %d/%d · %d %s 完成 · 1個に材料%d
+coletar,coletar,collect,recoger,récolter,забрать,收取,جمع,回収
+depositar %s,depositar %s,deposit %s,depositar %s,déposer %s,загрузить: %s,投入%s,إيداع %s,%sを投入
+RÁDIO,RÁDIO,RADIO,RADIO,RADIO,РАДИО,无线电,الراديو,無線
+LUZ DA CASA,LUZ DA CASA,HOUSE LIGHT,LUZ DE LA CASA,LUMIÈRE MAISON,СВЕТ В ДОМЕ,小屋照明,ضوء البيت,家の灯り
+MOTOR LANTERNA,MOTOR LANTERNA,LANTERN MOTOR,MOTOR LINTERNA,MOTEUR LANTERNE,МОТОР ФОНАРЯ,转灯马达,محرك الفانوس,灯器モーター
+MÁXIMO 2 CIRCUITOS · DESLIGUE UM PARA LIGAR OUTRO,MÁXIMO 2 CIRCUITOS · DESLIGUE UM PARA LIGAR OUTRO,MAX 2 CIRCUITS · TURN ONE OFF TO TURN ANOTHER ON,MÁXIMO 2 CIRCUITOS · APAGA UNO PARA ENCENDER OTRO,MAX 2 CIRCUITS · COUPEZ-EN UN POUR EN ALLUMER UN AUTRE,"МАКС. 2 ЦЕПИ · ВЫКЛЮЧИТЕ ОДНУ, ЧТОБЫ ВКЛЮЧИТЬ ДРУГУЮ",最多2路电路 · 断一路才能合另一路,الحد 2 دائرة · أطفئ واحدة لتشغيل أخرى,最大2回路 · 入れるには一つ切れ
+CARGA DO GERADOR,CARGA DO GERADOR,GENERATOR LOAD,CARGA DEL GENERADOR,CHARGE DU GÉNÉRATEUR,НАГРУЗКА ГЕНЕРАТОРА,发电机负载,حمل المولد,発電機の負荷
+GERADOR LIGADO,GERADOR LIGADO,GENERATOR ON,GENERADOR ENCENDIDO,GÉNÉRATEUR EN MARCHE,ГЕНЕРАТОР РАБОТАЕТ,发电机运转中,المولد يعمل,発電機 稼働
+GERADOR PARADO,GERADOR PARADO,GENERATOR STOPPED,GENERADOR DETENIDO,GÉNÉRATEUR À L'ARRÊT,ГЕНЕРАТОР СТОИТ,发电机已停,المولد متوقف,発電機 停止
+SOBRECARGA! O gerador só aguenta %d circuitos.,SOBRECARGA! O gerador só aguenta %d circuitos.,OVERLOAD! The generator only takes %d circuits.,¡SOBRECARGA! El generador solo aguanta %d circuitos.,SURCHARGE! Le générateur ne tient que %d circuits.,ПЕРЕГРУЗКА! Генератор держит цепей: %d.,过载！发电机只带得动%d路电路。,حمل زائد! المولد يحتمل %d دوائر فقط.,過負荷！発電機は%d回路まで。
+Gerador parado: nenhum circuito tem energia.,Gerador parado: nenhum circuito tem energia.,Generator stopped: no circuit has power.,Generador detenido: ningún circuito tiene energía.,Générateur à l'arrêt: aucun circuit n'a de courant.,Генератор стоит: ни одна цепь не запитана.,发电机已停：所有电路都没电。,المولد متوقف: لا دائرة فيها طاقة.,発電機停止：どの回路にも電気がない。
+Carga máxima. Desligue um circuito para ligar outro.,Carga máxima. Desligue um circuito para ligar outro.,Max load. Switch one circuit off to turn another on.,Carga máxima. Apaga un circuito para encender otro.,Charge maximale. Coupez un circuit pour en allumer un autre.,"Макс. нагрузка. Выключите цепь, чтобы включить другую.",负载已满。断开一路才能合另一路。,حمل أقصى. أطفئ دائرة لتشغيل أخرى.,負荷最大。別の回路を入れるには一つ切れ。
+desligar,desligar,turn off,apagar,couper,выключить,断开,إطفاء,切る
+ligar,ligar,turn on,encender,allumer,включить,合上,تشغيل,入れる
+Mãos vazias,Mãos vazias,Empty hands,Manos vacías,Mains vides,Пустые руки,空手,يدان فارغتان,素手
+Onda %d/3 · restam %d,Onda %d/3 · restam %d,Wave %d/3 · %d left,Oleada %d/3 · quedan %d,Vague %d/3 · reste %d,Волна %d/3 · осталось %d,第%d/3波 · 剩%d,الموجة %d/3 · بقي %d,第%d波/3 · 残り%d
+Quadrado,Quadrado,Square,Cuadrado,Carré,Квадрат,方块,المربع,□
+Pilha %d%%,Pilha %d%%,Battery %d%%,Pila %d%%,Pile %d%%,Батарея %d%%,电池%d%%,بطارية %d%%,電池 %d%%
+recarregando...,recarregando...,reloading...,recargando...,recharge...,перезарядка...,装弹中……,إعادة التعبئة...,装填中...
+Óleo %d  Comb. %d  Navios %d/%d,Óleo %d  Comb. %d  Navios %d/%d,Oil %d  Fuel %d  Ships %d/%d,Aceite %d  Comb. %d  Barcos %d/%d,Huile %d  Carb. %d  Navires %d/%d,Масло %d  Топл. %d  Суда %d/%d,灯油%d  燃料%d  船只%d/%d,زيت %d  وقود %d  سفن %d/%d,油 %d  燃料 %d  船 %d/%d
+[gerador],[gerador],[generator],[generador],[générateur],[генератор],[发电机],[المولد],[発電機]
+[Triângulo] Inventário  [↑] Rádio  [L1] Livro  [R1] Lanterna,[Triângulo] Inventário  [↑] Rádio  [L1] Livro  [R1] Lanterna,[Triangle] Inventory  [↑] Radio  [L1] Book  [R1] Flashlight,[Triángulo] Inventario  [↑] Radio  [L1] Libro  [R1] Linterna,[Triangle] Inventaire  [↑] Radio  [L1] Journal  [R1] Torche,[Треугольник] Инвентарь  [↑] Рация  [L1] Журнал  [R1] Фонарь,[三角] 背包  [↑] 电台  [L1] 日志  [R1] 手电筒,[المثلث] المخزون  [↑] الراديو  [L1] السجل  [R1] الكشاف,[△] 持ち物  [↑] 無線  [L1] 記録簿  [R1] ライト
+[Tab] Inventário  [R] Rádio  [J] Livro  [F] Lanterna  [Esc] Pausa,[Tab] Inventário  [R] Rádio  [J] Livro  [F] Lanterna  [Esc] Pausa,[Tab] Inventory  [R] Radio  [J] Book  [F] Flashlight  [Esc] Pause,[Tab] Inventario  [R] Radio  [J] Libro  [F] Linterna  [Esc] Pausa,[Tab] Inventaire  [R] Radio  [J] Journal  [F] Torche  [Esc] Pause,[Tab] Инвентарь  [R] Рация  [J] Журнал  [F] Фонарь  [Esc] Пауза,[Tab] 背包  [R] 电台  [J] 日志  [F] 手电筒  [Esc] 暂停,[Tab] المخزون  [R] الراديو  [J] السجل  [F] الكشاف  [Esc] إيقاف,[Tab] 持ち物  [R] 無線  [J] 記録簿  [F] ライト  [Esc] 一時停止
+Rumo %s,Rumo %s,Bearing %s,Rumbo %s,Cap %s,Курс %s,方位%s,الاتجاه %s,方位 %s
+à frente,à frente,ahead,al frente,devant,впереди,前方,أمامك,前方
+"à frente, direita","à frente, direita","ahead, right","al frente, derecha","devant, droite","впереди, справа",右前方,أمامك، يمينا,右前方
+à direita,à direita,right,a la derecha,à droite,справа,右侧,يمينك,右
+"atrás, direita","atrás, direita","behind, right","atrás, derecha","derrière, droite","сзади, справа",右后方,خلفك، يمينا,右後方
+atrás,atrás,behind,atrás,derrière,сзади,后方,خلفك,後方
+"atrás, esquerda","atrás, esquerda","behind, left","atrás, izquierda","derrière, gauche","сзади, слева",左后方,خلفك، يسارا,左後方
+à esquerda,à esquerda,left,a la izquierda,à gauche,слева,左侧,يسارك,左
+"à frente, esquerda","à frente, esquerda","ahead, left","al frente, izquierda","devant, gauche","впереди, слева",左前方,أمامك، يسارا,左前方
+"%d m, %s · rumo %s","%d m, %s · rumo %s","%d m, %s · bearing %s","%d m, %s · rumbo %s","%d m, %s · cap %s","%d м, %s · курс %s",%d米，%s · 方位%s,%d م، %s · الاتجاه %s,%d m、%s · 方位 %s
+[E] Interagir,[E] Interagir,[E] Interact,[E] Interactuar,[E] Interagir,[E] Действие,[E] 互动,[E] تفاعل,[E] 調べる
+[Tab] Inventário  [J] Livro  [F] Lanterna  [Esc] Pausa,[Tab] Inventário  [J] Livro  [F] Lanterna  [Esc] Pausa,[Tab] Inventory  [J] Book  [F] Flashlight  [Esc] Pause,[Tab] Inventario  [J] Libro  [F] Linterna  [Esc] Pausa,[Tab] Inventaire  [J] Journal  [F] Torche  [Esc] Pause,[Tab] Инвентарь  [J] Журнал  [F] Фонарь  [Esc] Пауза,[Tab] 背包  [J] 日志  [F] 手电筒  [Esc] 暂停,[Tab] المخزون  [J] السجل  [F] الكشاف  [Esc] إيقاف,[Tab] 持ち物  [J] 記録簿  [F] ライト  [Esc] 一時停止
+UMA PRODUÇÃO DE,UMA PRODUÇÃO DE,A PRODUCTION BY,UNA PRODUCCIÓN DE,UNE PRODUCTION,ПРОИЗВОДСТВО,出品,إنتاج,制作
+UM OFERECIMENTO,UM OFERECIMENTO,BROUGHT TO YOU BY,PRESENTADO POR,PRÉSENTÉ PAR,ПРИ ПОДДЕРЖКЕ,赞助,برعاية,提供
+Clique pega · Dir. divide · Shift usa · Q larga · Tab fecha,Clique pega · Dir. divide · Shift usa · Q larga · Tab fecha,Click takes · R-click splits · Shift uses · Q drops · Tab closes,Clic toma · Der. divide · Shift usa · Q suelta · Tab cierra,Clic prend · Droit divise · Shift utilise · Q lâche · Tab ferme,ЛКМ берёт · ПКМ делит · Shift исп. · Q бросает · Tab закрывает,左键拿取 · 右键拆分 · Shift使用 · Q丢弃 · Tab关闭,نقرة تلتقط · يمين يقسم · Shift يستخدم · Q يرمي · Tab يغلق,クリック:取る · 右:分割 · Shift:使う · Q:捨てる · Tab:閉じる
+X pega · R1 divide · Quadrado usa · Círculo larga · Triângulo fecha,X pega · R1 divide · Quadrado usa · Círculo larga · Triângulo fecha,X takes · R1 splits · Square uses · Circle drops · Triangle closes,X toma · R1 divide · Cuadrado usa · Círculo suelta · Triángulo cierra,X prend · R1 divise · Carré utilise · Rond lâche · Triangle ferme,X берёт · R1 делит · Квадрат исп. · Круг бросает · Треугольник закрывает,X拿取 · R1拆分 · 方块使用 · 圆圈丢弃 · 三角关闭,X يلتقط · R1 يقسم · المربع يستخدم · الدائرة يرمي · المثلث يغلق,X:取る · R1:分割 · □:使う · ○:捨てる · △:閉じる
+INVENTÁRIO,INVENTÁRIO,INVENTORY,INVENTARIO,INVENTAIRE,ИНВЕНТАРЬ,背包,المخزون,持ち物
+USAR,USAR,USE,USAR,UTILISER,ПРИМЕНИТЬ,使用,استخدام,使う
+LARGAR,LARGAR,DROP,SOLTAR,LÂCHER,БРОСИТЬ,丢弃,رمي,捨てる
+PESADO: sem corrida,PESADO: sem corrida,HEAVY: no sprinting,PESADO: sin correr,LOURD: pas de course,ТЯЖЕЛО: без бега,负重：无法奔跑,ثقيل: لا جري,重量超過：走れない
+"barra %d, na mão","barra %d, na mão","slot %d, in hand","barra %d, en la mano","barre %d, en main","слот %d, в руке",快捷栏%d，手持,الشريط %d، في اليد,バー%d、手に持つ
+barra %d,barra %d,slot %d,barra %d,barre %d,слот %d,快捷栏%d,الشريط %d,バー%d
+ABASTECER,ABASTECER,FILL,LLENAR,REMPLIR,ЗАПРАВИТЬ,加油,تزويد,給油
+"segure 1,5 s · gasta 1 lata","segure 1,5 s · gasta 1 lata",hold 1.5 s · uses 1 can,"mantén 1,5 s · gasta 1 lata","maintenir 1,5 s · 1 bidon","держите 1,5 с · 1 банка",按住1.5秒 · 耗1罐,اضغط 1.5 ث · يستهلك 1 علبة,1.5秒押す · 1缶使う
+AQUECER,AQUECER,HEAT,CALENTAR,CHAUFFER,ГРЕТЬ,预热,تسخين,加熱
+segure · vaporizador +20/s,segure · vaporizador +20/s,hold · vaporizer +20/s,mantén · vaporizador +20/s,maintenir · vaporisateur +20/s,держите · испаритель +20/с,按住 · 汽化器+20/秒,اضغط باستمرار · المبخر +20/ث,押し続ける · 気化器 +20/s
+BOMBEAR,BOMBEAR,PUMP,BOMBEAR,POMPER,КАЧАТЬ,打气,ضخ,ポンプ
+toque · pressão +8,toque · pressão +8,tap · pressure +8,toca · presión +8,appui · pression +8,нажатие · давление +8,点按 · 压力+8,نقرة · الضغط +8,押す · 圧力 +8
+VÁLVULA,VÁLVULA,VALVE,VÁLVULA,VANNE,КЛАПАН,阀门,صمام,バルブ
+toque · abre/fecha o queimador,toque · abre/fecha o queimador,tap · opens/closes the burner,toca · abre/cierra el quemador,appui · ouvre/ferme le brûleur,нажатие · откр./закр. горелку,点按 · 开/关燃烧器,نقرة · يفتح/يغلق الحارق,押す · バーナー開閉
+CORDA,CORDA,WIND,CUERDA,REMONTER,ЗАВОД,发条,لف,巻く
+toque no pulso da catraca,toque no pulso da catraca,tap on the ratchet's beat,toca al pulso del trinquete,appui au rythme du cliquet,жмите в ритм храповика,按棘轮节拍点按,انقر مع نبض السقاطة,歯止めの拍で押す
+LENTE,LENTE,LENS,LENTE,LENTILLE,ЛИНЗА,镜片,عدسة,レンズ
+segure 3 s · limpa a fuligem,segure 3 s · limpa a fuligem,hold 3 s · clears the soot,mantén 3 s · limpia el hollín,maintenir 3 s · enlève la suie,держите 3 с · счистить сажу,按住3秒 · 擦去煤烟,اضغط 3 ث · يزيل السخام,3秒押す · 煤を拭く
+AQUEÇA ATÉ O VERDE · PRESSÃO NO VERDE · ABRA A VÁLVULA,AQUEÇA ATÉ O VERDE · PRESSÃO NO VERDE · ABRA A VÁLVULA,HEAT TO GREEN · PRESSURE TO GREEN · OPEN THE VALVE,CALIENTA HASTA EL VERDE · PRESIÓN EN VERDE · ABRE LA VÁLVULA,CHAUFFEZ JUSQU'AU VERT · PRESSION AU VERT · OUVREZ LA VANNE,ГРЕЙТЕ ДО ЗЕЛЁНОГО · ДАВЛЕНИЕ В ЗЕЛЁНОМ · ОТКРОЙТЕ КЛАПАН,预热到绿区 · 压力到绿区 · 开阀门,سخن حتى الأخضر · الضغط في الأخضر · افتح الصمام,緑まで加熱 · 圧力を緑に · バルブを開く
+CONSOLE DA LÂMPADA,CONSOLE DA LÂMPADA,LAMP CONSOLE,CONSOLA DE LA LÁMPARA,CONSOLE DE LA LAMPE,ПУЛЬТ ЛАМПЫ,灯控制台,لوحة المصباح,ランプ操作盤
+ÓLEO,ÓLEO,OIL,ACEITE,HUILE,МАСЛО,灯油,زيت,油
+TEMP,TEMP,TEMP,TEMP,TEMP,ТЕМП,温度,حرارة,温度
+PRESSÃO,PRESSÃO,PRESSURE,PRESIÓN,PRESSION,ДАВЛЕНИЕ,压力,ضغط,圧力
+tanque cheio (%d%%) · guarde a lata,tanque cheio (%d%%) · guarde a lata,tank full (%d%%) · keep the can,tanque lleno (%d%%) · guarda la lata,réservoir plein (%d%%) · gardez le bidon,бак полон (%d%%) · приберегите банку,油箱已满（%d%%）· 油罐留着,الخزان ممتلئ (%d%%) · احتفظ بالعلبة,タンク満タン (%d%%) · 缶は取っておけ
+sem lata de óleo na mochila,sem lata de óleo na mochila,no oil can in pack,sin lata de aceite en la mochila,pas de bidon d'huile dans le sac,в рюкзаке нет масла,背包里没有灯油罐,لا علبة زيت في الحقيبة,鞄に油缶なし
+"segure 1,5 s · +%d%% · %d na mochila","segure 1,5 s · +%d%% · %d na mochila",hold 1.5 s · +%d%% · %d in pack,"mantén 1,5 s · +%d%% · %d en la mochila","maintenir 1,5 s · +%d%% · %d dans le sac","держите 1,5 с · +%d%% · в рюкзаке %d",按住1.5秒 · +%d%% · 背包%d,اضغط 1.5 ث · +%d%% · %d في الحقيبة,1.5秒押す · +%d%% · 鞄に%d
+←/→ ESCOLHE O DÍGITO · ↑/↓ GIRA · E CONFIRMA · ESC SAI,←/→ ESCOLHE O DÍGITO · ↑/↓ GIRA · E CONFIRMA · ESC SAI,←/→ PICK DIGIT · ↑/↓ TURN · E CONFIRMS · ESC EXITS,←/→ ELIGE EL DÍGITO · ↑/↓ GIRA · E CONFIRMA · ESC SALE,←/→ CHOISIT LE CHIFFRE · ↑/↓ TOURNE · E VALIDE · ESC QUITTE,←/→ ЦИФРА · ↑/↓ КРУТИТЬ · E ОК · ESC ВЫХОД,←/→ 选位 · ↑/↓ 转动 · E 确认 · ESC 退出,←/→ اختر الرقم · ↑/↓ أدر · E تأكيد · ESC خروج,←/→ 桁選択 · ↑/↓ 回す · E 決定 · ESC 終了
+CADEADO DO PORÃO,CADEADO DO PORÃO,CELLAR LOCK,CANDADO DEL SÓTANO,CADENAS DE LA CAVE,ЗАМОК ПОДВАЛА,地窖锁,قفل القبو,地下室の錠
+CONFIRMAR,CONFIRMAR,CONFIRM,CONFIRMAR,VALIDER,ПОДТВЕРДИТЬ,确认,تأكيد,決定
+[A/D ←/→] dígito  [W/S ↑/↓] girar  [E] confirmar  [Esc] sair,[A/D ←/→] dígito  [W/S ↑/↓] girar  [E] confirmar  [Esc] sair,[A/D ←/→] digit  [W/S ↑/↓] turn  [E] confirm  [Esc] exit,[A/D ←/→] dígito  [W/S ↑/↓] girar  [E] confirmar  [Esc] salir,[A/D ←/→] chiffre  [W/S ↑/↓] tourner  [E] valider  [Esc] quitter,[A/D ←/→] цифра  [W/S ↑/↓] крутить  [E] ОК  [Esc] выход,[A/D ←/→] 选位  [W/S ↑/↓] 转动  [E] 确认  [Esc] 退出,[A/D ←/→] الرقم  [W/S ↑/↓] أدر  [E] تأكيد  [Esc] خروج,[A/D ←/→] 桁  [W/S ↑/↓] 回す  [E] 決定  [Esc] 終了
+O cadeado não abre. Os números estão escritos pela ilha.,O cadeado não abre. Os números estão escritos pela ilha.,The lock won't open. The numbers are written around the island.,El candado no abre. Los números están escritos por la isla.,Le cadenas ne s'ouvre pas. Les chiffres sont écrits sur l'île.,Замок не открывается. Цифры написаны по острову.,锁打不开。数字写在岛上各处。,القفل لا ينفتح. الأرقام مكتوبة في أنحاء الجزيرة.,錠は開かない。数字は島中に書かれている。
+ABERTO,ABERTO,OPEN,ABIERTO,OUVERT,ОТКРЫТО,已开,مفتوح,解錠
+Clique. O trinco cede.,Clique. O trinco cede.,Click. The latch gives.,Clic. El pestillo cede.,Clic. Le loquet cède.,Щелчок. Засов поддаётся.,咔嗒。锁舌松开了。,طق. يرتخي المزلاج.,カチリ。掛け金が外れた。
+TRAVADO,TRAVADO,LOCKED,TRABADO,BLOQUÉ,ЗАПЕРТО,锁着,مقفل,施錠
+Não abre. Combinação errada.,Não abre. Combinação errada.,It won't open. Wrong combination.,No abre. Combinación incorrecta.,Rien. Mauvaise combinaison.,Не открывается. Неверный код.,打不开。密码不对。,لا ينفتح. التركيبة خاطئة.,開かない。番号が違う。
+Dígito %d de 3 selecionado,Dígito %d de 3 selecionado,Digit %d of 3 selected,Dígito %d de 3 seleccionado,Chiffre %d sur 3 sélectionné,Выбрана цифра %d из 3,已选第%d位（共3位）,الرقم %d من 3 محدد,%d桁目 (全3) を選択中
+Novo jogo,Novo jogo,New game,Nueva partida,Nouvelle partie,Новая игра,新游戏,لعبة جديدة,ニューゲーム
+Continuar,Continuar,Continue,Continuar,Continuer,Продолжить,继续,متابعة,つづきから
+Opções,Opções,Options,Opciones,Options,Настройки,选项,خيارات,設定
+Sair,Sair,Quit,Salir,Quitter,Выход,退出,خروج,終了
+pré-alpha  ·  Farol 7,pré-alpha  ·  Farol 7,pre-alpha  ·  Lighthouse 7,pre-alfa  ·  Faro 7,pré-alpha  ·  Phare 7,пре-альфа  ·  Маяк 7,Pre-Alpha  ·  7号灯塔,ما قبل ألفا  ·  المنارة 7,プレアルファ  ·  第7灯台
+Apoie a gente no Catarse!,Apoie a gente no Catarse!,Back us on Catarse!,¡Apóyanos en Catarse!,Soutenez-nous sur Catarse!,Поддержите нас на Catarse!,来Catarse支持我们！,ادعمنا على Catarse!,Catarseで支援を！
+Apoiar,Apoiar,Support,Apoyar,Soutenir,Поддержать,支持,ادعم,支援する
+A/Cross: confirmar · B/Circle: voltar,A/Cross: confirmar · B/Circle: voltar,A/Cross: confirm · B/Circle: back,A/Cross: confirmar · B/Circle: volver,A/Cross: valider · B/Circle: retour,A/Крест: ОК · B/Круг: назад,A/Cross：确认 · B/Circle：返回,A/Cross: تأكيد · B/Circle: رجوع,A/Cross：決定 · B/Circle：戻る
+"PONTO 7
+Lacrado há trinta anos.","PONTO 7
+Lacrado há trinta anos.","POST 7
+Sealed for thirty years.","PUNTO 7
+Sellado hace treinta años.","POSTE 7
+Scellé depuis trente ans.","ПОСТ 7
+Запечатан тридцать лет назад.","7号站
+封闭了三十年。","النقطة 7
+مختومة منذ ثلاثين عاما.","第7地点
+三十年前から封鎖。"
+Ponto 7. Ninguém pede o Sete.,Ponto 7. Ninguém pede o Sete.,Post 7. Nobody asks for Seven.,Punto 7. Nadie pide el Siete.,Poste 7. Personne ne demande le Sept.,Пост 7. Седьмой никто не просит.,7号站。没人申请七号。,النقطة 7. لا أحد يطلب السابعة.,第7地点。7番を志願する者はいない。
+O senhor pediu.,O senhor pediu.,You asked for it.,Usted lo pidió.,Vous l'avez demandé.,Вы попросили.,您申请了。,أنت طلبتها.,あなたは志願した。
+— Pedi.,— Pedi.,— I did.,— Lo pedí.,— Oui.,— Попросил.,——我申请了。,— طلبتها.,— 志願した。
+O farol é seu. Lacrado há trinta anos.,O farol é seu. Lacrado há trinta anos.,The lighthouse is yours. Sealed for thirty years.,El faro es suyo. Sellado hace treinta años.,Le phare est à vous. Scellé depuis trente ans.,Маяк ваш. Запечатан тридцать лет назад.,灯塔归您了。封闭了三十年。,المنارة لك. مختومة منذ ثلاثين عاما.,灯台はあなたのものだ。三十年封鎖されていた。
+Agora reabriram. Ninguém me disse por quê.,Agora reabriram. Ninguém me disse por quê.,Now they've reopened it. No one told me why.,Ahora lo reabrieron. Nadie me dijo por qué.,On l'a rouvert. Personne ne m'a dit pourquoi.,Теперь открыли. Мне не сказали почему.,现在又开了。没人告诉我为什么。,والآن أعادوا فتحها. لم يقل لي أحد لماذا.,今になって再開した。理由は誰も言わない。
+"Dez vigias, contando o senhor.","Dez vigias, contando o senhor.","Ten keepers, counting you.","Diez vigías, contándolo a usted.","Dix gardiens, vous compris.","Десять смотрителей, считая вас.",十个守塔人，算上您。,عشرة حراس، وأنت منهم.,あなたを含めて、守り手は十人。
+Oito estão enterrados atrás do farol.,Oito estão enterrados atrás do farol.,Eight are buried behind the lighthouse.,Ocho están enterrados detrás del faro.,Huit sont enterrés derrière le phare.,Восемь похоронены за маяком.,八个埋在灯塔后面。,ثمانية مدفونون خلف المنارة.,八人は灯台の裏に眠っている。
+— E o nono?,— E o nono?,— And the ninth?,— ¿Y el noveno?,— Et le neuvième?,— А девятый?,——第九个呢？,— والتاسع؟,— 九人目は？
+Sumiu na noite do Santa Aurora.,Sumiu na noite do Santa Aurora.,Vanished the night of the Santa Aurora.,Desapareció la noche del Santa Aurora.,Disparu la nuit du Santa Aurora.,Пропал в ночь «Santa Aurora».,在Santa Aurora那一夜失踪了。,اختفى ليلة Santa Aurora.,Santa Auroraの夜に消えた。
+Volto às seis. Se a luz estiver acesa.,Volto às seis. Se a luz estiver acesa.,I'll be back at six. If the light is on.,Vuelvo a las seis. Si la luz está encendida.,Je reviens à six heures. Si la lumière est allumée.,Вернусь в шесть. Если свет будет гореть.,我六点回来。如果灯还亮着。,أعود في السادسة. إن كان الضوء مضاء.,六時に戻る。灯が点いていればな。
+"Teclado: WASD andar, Shift correr, Espaço pular, E interagir, F lanterna, R rádio, Tab inventário, J livro, Esc pausa.
+Controle PS4: analógico esquerdo anda, direito olha, L3 corre, X pula, Quadrado interage, R1 lanterna, direcional para cima rádio, Triângulo inventário, L1 livro, Options pausa.","Teclado: WASD andar, Shift correr, Espaço pular, E interagir, F lanterna, R rádio, Tab inventário, J livro, Esc pausa.
+Controle PS4: analógico esquerdo anda, direito olha, L3 corre, X pula, Quadrado interage, R1 lanterna, direcional para cima rádio, Triângulo inventário, L1 livro, Options pausa.","Keyboard: WASD move, Shift sprint, Space jump, E interact, F flashlight, R radio, Tab inventory, J book, Esc pause.
+PS4 controller: left stick moves, right looks, L3 sprints, X jumps, Square interacts, R1 flashlight, D-pad up radio, Triangle inventory, L1 book, Options pause.","Teclado: WASD caminar, Shift correr, Espacio saltar, E interactuar, F linterna, R radio, Tab inventario, J libro, Esc pausa.
+Control PS4: stick izquierdo camina, derecho mira, L3 corre, X salta, Cuadrado interactúa, R1 linterna, cruceta arriba radio, Triángulo inventario, L1 libro, Options pausa.","Clavier: WASD marcher, Shift courir, Espace sauter, E interagir, F torche, R radio, Tab inventaire, J journal, Esc pause.
+Manette PS4: stick gauche marcher, droit regarder, L3 courir, X sauter, Carré interagir, R1 torche, croix haut radio, Triangle inventaire, L1 journal, Options pause.","Клавиатура: WASD ходьба, Shift бег, Пробел прыжок, E действие, F фонарь, R рация, Tab инвентарь, J журнал, Esc пауза.
+Геймпад PS4: левый стик — ходьба, правый — обзор, L3 бег, X прыжок, Квадрат действие, R1 фонарь, крестовина вверх — рация, Треугольник инвентарь, L1 журнал, Options пауза.","键盘：WASD移动，Shift奔跑，空格跳跃，E互动，F手电筒，R电台，Tab背包，J日志，Esc暂停。
+PS4手柄：左摇杆移动，右摇杆视角，L3奔跑，X跳跃，方块互动，R1手电筒，方向键上电台，三角背包，L1日志，Options暂停。","لوحة المفاتيح: WASD للمشي، Shift للجري، Space للقفز، E للتفاعل، F الكشاف، R الراديو، Tab المخزون، J السجل، Esc إيقاف.
+يد PS4: العصا اليسرى للمشي، اليمنى للنظر، L3 للجري، X للقفز، المربع للتفاعل، R1 الكشاف، الاتجاه للأعلى الراديو، المثلث المخزون، L1 السجل، Options إيقاف.","キーボード：WASD 移動、Shift 走る、Space ジャンプ、E 調べる、F ライト、R 無線、Tab 持ち物、J 記録簿、Esc 一時停止。
+PS4コントローラー：左スティック 移動、右スティック 視点、L3 走る、X ジャンプ、□ 調べる、R1 ライト、十字キー上 無線、△ 持ち物、L1 記録簿、OPTIONS 一時停止。"
+Você ainda não tem uma lanterna.,Você ainda não tem uma lanterna.,You don't have a flashlight yet.,Aún no tienes una linterna.,Vous n'avez pas encore de torche.,У вас ещё нет фонаря.,你还没有手电筒。,لا تملك كشافا بعد.,まだライトを持っていない。
+"A lanterna está sem pilha. Procure pilhas na casa, no galpão e no porão.","A lanterna está sem pilha. Procure pilhas na casa, no galpão e no porão.","The flashlight is dead. Look for batteries in the house, shed and cellar.","La linterna no tiene pila. Busca pilas en la casa, el galpón y el sótano.","La torche n'a plus de pile. Cherchez des piles dans la maison, le hangar et la cave.","Фонарь разряжен. Ищите батареи в доме, сарае и подвале.",手电筒没电了。去小屋、棚屋和地窖找电池。,بطارية الكشاف فارغة. ابحث عن بطاريات في البيت والسقيفة والقبو.,ライトの電池切れ。家、小屋、地下室で電池を探せ。
+A pilha da lanterna acabou.,A pilha da lanterna acabou.,The flashlight battery died.,La pila de la linterna se acabó.,La pile de la torche est vide.,Батарея фонаря села.,手电筒电池耗尽了。,نفدت بطارية الكشاف.,ライトの電池が切れた。
+"O portátil está na base, carregando. Pegue-o no rádio da casa.","O portátil está na base, carregando. Pegue-o no rádio da casa.","The portable is on the base, charging. Get it at the house radio.","La portátil está en la base, cargando. Tómala en la radio de la casa.","La portative est sur la base, en charge. Prenez-la à la radio de la maison.",Рация на зарядке. Возьмите её у радио в доме.,便携电台在底座上充电。去小屋的无线电那里拿。,المحمول في القاعدة يشحن. خذه من راديو البيت.,携帯無線機は台で充電中。家の無線機の所で取れ。
+Você não tem um rádio portátil.,Você não tem um rádio portátil.,You don't have a portable radio.,No tienes una radio portátil.,Vous n'avez pas de radio portative.,У вас нет рации.,你没有便携电台。,لا تملك راديو محمولا.,携帯無線機を持っていない。
+PAUSADO,PAUSADO,PAUSED,EN PAUSA,PAUSE,ПАУЗА,已暂停,متوقف مؤقتا,一時停止
+Controles,Controles,Controls,Controles,Commandes,Управление,操作,التحكم,操作方法
+Menu principal,Menu principal,Main menu,Menú principal,Menu principal,Главное меню,主菜单,القائمة الرئيسية,メインメニュー
+Sair do jogo,Sair do jogo,Quit game,Salir del juego,Quitter le jeu,Выйти из игры,退出游戏,الخروج من اللعبة,ゲーム終了
+< Anterior,< Anterior,< Previous,< Anterior,< Précédente,< Назад,< 上一页,< السابق,< 前へ
+Próxima >,Próxima >,Next >,Siguiente >,Suivante >,Далее >,下一页 >,التالي >,次へ >
+Fechar,Fechar,Close,Cerrar,Fermer,Закрыть,关闭,إغلاق,閉じる
+"Nada anotado ainda. Leia placas, etiquetas e inscrições pela ilha.","Nada anotado ainda. Leia placas, etiquetas e inscrições pela ilha.","Nothing noted yet. Read plates, labels and inscriptions around the island.","Nada anotado aún. Lee placas, etiquetas e inscripciones por la isla.","Rien de noté pour l'instant. Lisez plaques, étiquettes et inscriptions sur l'île.","Пока пусто. Читайте таблички, ярлыки и надписи на острове.",还没有记录。去读岛上的铭牌、标签和碑文。,لم يدون شيء بعد. اقرأ اللافتات والملصقات والنقوش في أنحاء الجزيرة.,まだ記録はない。島の札、ラベル、碑文を読め。
+ROTINA DO VIGIA,ROTINA DO VIGIA,KEEPER'S ROUTINE,RUTINA DEL VIGÍA,ROUTINE DU GARDIEN,ПОРЯДОК СМОТРИТЕЛЯ,守塔人职责,روتين الحارس,守り手の務め
+Das 17:30 às 06:00,Das 17:30 às 06:00,From 17:30 to 06:00,De 17:30 a 06:00,De 17:30 à 06:00,С 17:30 до 06:00,17:30至06:00,من 17:30 حتى 06:00,17:30から06:00まで
+"Manter a luz acesa, atender o rádio e manter o gerador vivo.
+
+Sem energia não há rádio. Sem luz os navios encalham.","Manter a luz acesa, atender o rádio e manter o gerador vivo.
+
+Sem energia não há rádio. Sem luz os navios encalham.","Keep the light on, answer the radio and keep the generator alive.
+
+No power, no radio. No light, the ships run aground.","Mantener la luz encendida, atender la radio y mantener vivo el generador.
+
+Sin energía no hay radio. Sin luz los barcos encallan.","Garder la lumière allumée, répondre à la radio et garder le générateur en vie.
+
+Sans courant, pas de radio. Sans lumière, les navires s'échouent.","Держать свет, отвечать по радио, не дать генератору заглохнуть.
+
+Без энергии нет радио. Без света суда садятся на мель.","保持灯亮，接听无线电，让发电机运转。
+
+没电就没有无线电。没灯船就会搁浅。","أبق الضوء مشتعلا، أجب الراديو، وأبق المولد حيا.
+
+بلا طاقة لا راديو. بلا ضوء تجنح السفن.","灯を保ち、無線に応じ、発電機を止めないこと。
+
+電気がなければ無線はない。灯がなければ船は座礁する。"
+MAPA DA ILHA,MAPA DA ILHA,ISLAND MAP,MAPA DE LA ISLA,CARTE DE L'ÎLE,КАРТА ОСТРОВА,岛屿地图,خريطة الجزيرة,島の地図
+Farol 7,Farol 7,Lighthouse 7,Faro 7,Phare 7,Маяк 7,7号灯塔,المنارة 7,第7灯台
+"Norte: farol, lâmpada no topo.
+Leste: esta casa, rádio e fusíveis.
+Oeste: galpão do gerador.
+Sul: píer e baú.
+Ilhéu a leste: tambor de óleo.","Norte: farol, lâmpada no topo.
+Leste: esta casa, rádio e fusíveis.
+Oeste: galpão do gerador.
+Sul: píer e baú.
+Ilhéu a leste: tambor de óleo.","North: lighthouse, lamp at the top.
+East: this house, radio and fuses.
+West: generator shed.
+South: pier and chest.
+East islet: oil drum.","Norte: faro, lámpara en lo alto.
+Este: esta casa, radio y fusibles.
+Oeste: galpón del generador.
+Sur: muelle y baúl.
+Islote al este: tambor de aceite.","Nord: phare, lampe au sommet.
+Est: cette maison, radio et fusibles.
+Ouest: hangar du générateur.
+Sud: ponton et coffre.
+Îlot à l'est: fût d'huile.","Север: маяк, лампа наверху.
+Восток: этот дом, радио и щиток.
+Запад: сарай с генератором.
+Юг: причал и сундук.
+Островок на востоке: бочка масла.","北：灯塔，灯在顶上。
+东：本小屋，无线电和保险丝。
+西：发电机棚屋。
+南：码头和箱子。
+东边小岛：灯油桶。","الشمال: المنارة، المصباح في القمة.
+الشرق: هذا البيت، الراديو والقواطع.
+الغرب: سقيفة المولد.
+الجنوب: الرصيف والصندوق.
+جزيرة صغيرة شرقا: برميل الزيت.","北：灯台、頂上にランプ。
+東：この家、無線とヒューズ。
+西：発電機の小屋。
+南：桟橋と箱。
+東の小島：油のドラム缶。"
+A LÂMPADA,A LÂMPADA,THE LAMP,LA LÁMPARA,LA LAMPE,ЛАМПА,灯,المصباح,ランプ
+Queimador de vapor,Queimador de vapor,Vapor burner,Quemador de vapor,Brûleur à vapeur,Паровая горелка,蒸汽燃烧器,حارق البخار,蒸気バーナー
+"O óleo só pega com o vaporizador quente e o tanque sob pressão.
+Aqueça até o verde, pressão no verde, abra a válvula.
+Abrir frio afoga e trava a válvula.
+
+Dê corda no ritmo da catraca. Limpe a lente.","O óleo só pega com o vaporizador quente e o tanque sob pressão.
+Aqueça até o verde, pressão no verde, abra a válvula.
+Abrir frio afoga e trava a válvula.
+
+Dê corda no ritmo da catraca. Limpe a lente.","Oil only catches with a hot vaporizer and a pressurized tank.
+Heat to green, pressure to green, open the valve.
+Opening it cold floods it and jams the valve.
+
+Wind to the ratchet's rhythm. Clean the lens.","El aceite solo prende con el vaporizador caliente y el tanque a presión.
+Calienta hasta el verde, presión en verde, abre la válvula.
+Abrir en frío ahoga y traba la válvula.
+
+Da cuerda al ritmo del trinquete. Limpia la lente.","L'huile ne prend qu'avec le vaporisateur chaud et le réservoir sous pression.
+Chauffez jusqu'au vert, pression au vert, ouvrez la vanne.
+Ouvrir à froid noie et bloque la vanne.
+
+Remontez au rythme du cliquet. Nettoyez la lentille.","Масло горит лишь при горячем испарителе и баке под давлением.
+Грейте до зелёного, давление в зелёном, откройте клапан.
+Открыть холодным — зальёт и заклинит клапан.
+
+Заводите в ритм храповика. Чистите линзу.","汽化器热了、油箱有压，灯油才会燃。
+预热到绿区，压力到绿区，再开阀门。
+冷时打开会淹熄并卡住阀门。
+
+跟着棘轮节奏上发条。擦净镜片。","الزيت لا يشتعل إلا والمبخر ساخن والخزان تحت الضغط.
+سخن حتى الأخضر، الضغط في الأخضر، افتح الصمام.
+الفتح باردا يغمره ويعلق الصمام.
+
+لف مع إيقاع السقاطة. نظف العدسة.","油は気化器が熱く、タンクに圧があって初めて燃える。
+緑まで加熱、圧力を緑に、バルブを開く。
+冷えたまま開けば油をかぶり、バルブが詰まる。
+
+歯止めの拍に合わせて巻け。レンズを拭け。"
+ONDE PEGAR ÓLEO,ONDE PEGAR ÓLEO,WHERE TO GET OIL,DÓNDE HALLAR ACEITE,OÙ TROUVER DE L'HUILE,ГДЕ ВЗЯТЬ МАСЛО,灯油在哪,أين تجد الزيت,油の在りか
+Reservas,Reservas,Reserves,Reservas,Réserves,Запасы,储备,الاحتياط,備蓄
+"O tambor está no ilhéu a leste, depois da praia. Só se cruza pelas pedras na maré baixa. Há 3 latas.
+
+Na casa, o porão tem reservas e a despensa (cadeado de 3 números).
+
+Água: cisterna junto do rádio.","O tambor está no ilhéu a leste, depois da praia. Só se cruza pelas pedras na maré baixa. Há 3 latas.
+
+Na casa, o porão tem reservas e a despensa (cadeado de 3 números).
+
+Água: cisterna junto do rádio.","The drum is on the east islet, past the beach. The rocks can only be crossed at low tide. It holds 3 cans.
+
+In the house, the cellar has reserves and the pantry (3-number lock).
+
+Water: cistern by the radio.","El tambor está en el islote al este, pasando la playa. Solo se cruza por las piedras con marea baja. Hay 3 latas.
+
+En la casa, el sótano tiene reservas y la despensa (candado de 3 números).
+
+Agua: cisterna junto a la radio.","Le fût est sur l'îlot à l'est, après la plage. On ne traverse les rochers qu'à marée basse. Il y a 3 bidons.
+
+Dans la maison, la cave a des réserves et le garde-manger (cadenas à 3 chiffres).
+
+Eau: citerne près de la radio.","Бочка на островке к востоку, за пляжем. Пройти по камням можно только в отлив. Там 3 банки.
+
+В доме: запасы в подвале и кладовая (замок на 3 цифры).
+
+Вода: цистерна у радио.","油桶在东边小岛，海滩另一头。只有退潮时能踩礁石过去。有3罐。
+
+小屋地窖里有储备和储藏室（3位密码锁）。
+
+水：无线电旁的蓄水池。","البرميل في الجزيرة الصغيرة شرقا، بعد الشاطئ. لا يعبر إليها إلا على الصخور عند الجزر. فيه 3 علب.
+
+في البيت، القبو فيه احتياط والمخزن (قفل من 3 أرقام).
+
+الماء: الصهريج بجانب الراديو.","ドラム缶は浜の先、東の小島。干潮時に岩を渡るしかない。3缶ある。
+
+家の地下室に備蓄と食料庫 (3桁の錠)。
+
+水：無線のそばの貯水槽。"
+GERADOR E ENERGIA,GERADOR E ENERGIA,GENERATOR AND POWER,GENERADOR Y ENERGÍA,GÉNÉRATEUR ET COURANT,ГЕНЕРАТОР И ЭНЕРГИЯ,发电机与电力,المولد والطاقة,発電機と電気
+Galpão do gerador,Galpão do gerador,Generator shed,Galpón del generador,Hangar du générateur,Сарай с генератором,发电机棚屋,سقيفة المولد,発電機の小屋
+"Abrir as válvulas na ordem: %s.
+Combustível: barris atrás do galpão. O tanque enche com uma lata.
+
+Fusíveis: o gerador aguenta só dois circuitos por vez.","Abrir as válvulas na ordem: %s.
+Combustível: barris atrás do galpão. O tanque enche com uma lata.
+
+Fusíveis: o gerador aguenta só dois circuitos por vez.","Open the valves in order: %s.
+Fuel: barrels behind the shed. One can fills the tank.
+
+Fuses: the generator takes only two circuits at a time.","Abrir las válvulas en orden: %s.
+Combustible: barriles detrás del galpón. El tanque se llena con una lata.
+
+Fusibles: el generador aguanta solo dos circuitos a la vez.","Ouvrir les vannes dans l'ordre: %s.
+Carburant: fûts derrière le hangar. Un bidon remplit le réservoir.
+
+Fusibles: le générateur ne tient que deux circuits à la fois.","Открывать клапаны по порядку: %s.
+Топливо: бочки за сараем. Бак заполняет одна канистра.
+
+Щиток: генератор держит только две цепи сразу.","按顺序开阀门：%s。
+燃料：棚屋后的桶。一罐加满油箱。
+
+保险丝：发电机一次只带得动两路电路。","افتح الصمامات بالترتيب: %s.
+الوقود: البراميل خلف السقيفة. علبة واحدة تملأ الخزان.
+
+القواطع: المولد يحتمل دائرتين فقط في آن.","バルブを順に開く：%s。
+燃料：小屋の裏の樽。一缶でタンクは満タン。
+
+ヒューズ：発電機は一度に二回路まで。"
+RÁDIO E CHAMADOS,RÁDIO E CHAMADOS,RADIO AND CALLS,RADIO Y LLAMADAS,RADIO ET APPELS,РАДИО И ВЫЗОВЫ,无线电与呼叫,الراديو والنداءات,無線と呼び出し
+Mesa do rádio,Mesa do rádio,Radio desk,Mesa de la radio,Table radio,Стол с радио,无线电桌,طاولة الراديو,無線机
+"Com o rádio ligado, chega uma chamada. Gire a sintonia até o sinal ficar claro, ouça a carga e compare com o registro. Igual: autorize. Diferente: recuse.
+
+Sem luz no farol, o navio encalha.","Com o rádio ligado, chega uma chamada. Gire a sintonia até o sinal ficar claro, ouça a carga e compare com o registro. Igual: autorize. Diferente: recuse.
+
+Sem luz no farol, o navio encalha.","With the radio on, a call comes in. Turn the dial until the signal is clear, hear the cargo and compare it with the log. Match: authorize. Mismatch: refuse.
+
+No light in the lighthouse, the ship runs aground.","Con la radio encendida, llega una llamada. Gira el dial hasta que la señal sea clara, escucha la carga y compárala con el registro. Igual: autoriza. Distinta: rechaza.
+
+Sin luz en el faro, el barco encalla.","Radio allumée, un appel arrive. Tournez le réglage jusqu'à un signal clair, écoutez la cargaison et comparez au registre. Identique: autorisez. Différente: refusez.
+
+Sans lumière au phare, le navire s'échoue.","Когда радио включено, приходит вызов. Крутите настройку до чистого сигнала, выслушайте груз и сверьте с записью. Совпало — разрешите. Нет — откажите.
+
+Без света маяка судно сядет на мель.","无线电通电后会有呼叫。转动调频直到信号清晰，听货物，对照登记。相同：批准。不同：拒绝。
+
+灯塔没光，船就会搁浅。","حين يعمل الراديو، يأتي نداء. أدر الموالفة حتى تصفو الإشارة، استمع للحمولة وقارنها بالقيد. مطابق: اسمح. مختلف: ارفض.
+
+بلا ضوء في المنارة، تجنح السفينة.","無線が入っていれば呼び出しが来る。信号が澄むまで同調を回し、積荷を聞いて記録と比べよ。一致：許可。不一致：拒否。
+
+灯台に灯がなければ、船は座礁する。"
+REGISTRO DE CARGAS,REGISTRO DE CARGAS,CARGO LOG,REGISTRO DE CARGAS,REGISTRE DES CARGAISONS,РЕЕСТР ГРУЗОВ,货物登记,سجل الحمولات,積荷記録
+Navios 1 a 3,Navios 1 a 3,Ships 1 to 3,Barcos 1 a 3,Navires 1 à 3,Суда 1–3,船只1至3,السفن 1 إلى 3,船 1〜3
+Navios 4 a 6,Navios 4 a 6,Ships 4 to 6,Barcos 4 a 6,Navires 4 à 6,Суда 4–6,船只4至6,السفن 4 إلى 6,船 4〜6
+Carga diferente da registrada: não autorize.,Carga diferente da registrada: não autorize.,Cargo differs from the log: don't authorize.,Carga distinta de la registrada: no autorices.,Cargaison différente du registre: n'autorisez pas.,Груз не совпадает с записью: не разрешайте.,货物与登记不符：不要批准。,حمولة تخالف القيد: لا تسمح.,記録と違う積荷：許可するな。
+ANOTAÇÕES,ANOTAÇÕES,NOTES,ANOTACIONES,NOTES,ЗАМЕТКИ,笔记,ملاحظات,メモ
+Noite %d · até as %s,Noite %d · até as %s,Night %d · until %s,Noche %d · hasta las %s,Nuit %d · jusqu'à %s,Ночь %d · до %s,第%d夜 · 至%s,الليلة %d · حتى %s,第%d夜 · %sまで
+O BONEQUINHO,O BONEQUINHO,THE LITTLE FIGURE,EL MUÑEQUITO,LA FIGURINE,ФИГУРКА,铁皮小人,الدمية,ブリキの人形
+"Achei no fundo do armário do rádio um bonequinho de lata, um farol com chapéu azul, polegar levantado. Não sei de quem era. Anselmo? Algum filho de vigia? Tem ferrugem só nas juntas, como se alguém o tivesse segurado por décadas. Pus na mesa, junto ao rádio. Não pedi companhia, mas o polegar parece saber de algo que eu não sei.","Achei no fundo do armário do rádio um bonequinho de lata, um farol com chapéu azul, polegar levantado. Não sei de quem era. Anselmo? Algum filho de vigia? Tem ferrugem só nas juntas, como se alguém o tivesse segurado por décadas. Pus na mesa, junto ao rádio. Não pedi companhia, mas o polegar parece saber de algo que eu não sei.","At the back of the radio cabinet I found a little tin figure, a lighthouse in a blue hat, thumb raised. I don't know whose it was. Anselmo's? Some keeper's child? It's rusted only at the joints, as if someone had held it for decades. I set it on the desk, by the radio. I didn't ask for company, but the thumb seems to know something I don't.","Encontré al fondo del armario de la radio un muñequito de lata, un faro con sombrero azul, pulgar arriba. No sé de quién era. ¿Anselmo? ¿Algún hijo de vigía? Solo tiene óxido en las juntas, como si alguien lo hubiera sostenido por décadas. Lo puse en la mesa, junto a la radio. No pedí compañía, pero el pulgar parece saber algo que yo no.","Au fond de l'armoire radio, une figurine en fer-blanc: un phare au chapeau bleu, pouce levé. À qui était-elle? Anselmo? Un enfant de gardien? Rouillée seulement aux articulations, comme si on l'avait tenue des décennies. Je l'ai posée sur la table, près de la radio. Je n'ai pas demandé de compagnie, mais le pouce semble savoir quelque chose que j'ignore.","В глубине шкафа с радио нашёл жестяную фигурку: маяк в синей шляпе, большой палец поднят. Не знаю, чья она. Anselmo? Чей-то сын смотрителя? Ржавчина только на суставах, будто её держали в руках десятилетиями. Поставил на стол, у радио. Компании я не просил, но палец будто знает то, чего не знаю я.",我在无线电柜底找到一个铁皮小人，戴蓝帽子的灯塔，竖着大拇指。不知道是谁的。Anselmo的？哪个守塔人的孩子？只有关节生锈，像是被人握了几十年。我把它放在桌上，无线电旁。我没想要人陪，但那根拇指好像知道些我不知道的事。,وجدت في قاع خزانة الراديو دمية صفيح، منارة بقبعة زرقاء، إبهام مرفوع. لا أعرف لمن كانت. Anselmo؟ ابن أحد الحراس؟ الصدأ في المفاصل فقط، كأن أحدا أمسكها عقودا. وضعتها على الطاولة بجانب الراديو. لم أطلب رفقة، لكن الإبهام يبدو أنه يعرف شيئا لا أعرفه.,無線の戸棚の奥でブリキの人形を見つけた。青い帽子の灯台で、親指を立てている。誰のものかは分からない。Anselmo？守り手の子供？錆は関節にだけある。誰かが何十年も握っていたように。無線のそばの机に置いた。連れを頼んだ覚えはないが、親指は私の知らない何かを知っているようだ。
+AMANHECER,AMANHECER,DAWN,AMANECER,AUBE,РАССВЕТ,黎明,الفجر,夜明け
+Tentar de novo,Tentar de novo,Try again,Intentar de nuevo,Réessayer,Ещё раз,再试一次,حاول مجددا,もう一度
+SEM CAUSA,SEM CAUSA,NO CAUSE,SIN CAUSA,SANS CAUSE,БЕЗ ПРИЧИНЫ,死因不明,بلا سبب,原因不明
+Navios salvos: %d. Perdidos: %d.,Navios salvos: %d. Perdidos: %d.,Ships saved: %d. Lost: %d.,Barcos salvados: %d. Perdidos: %d.,Navires sauvés: %d. Perdus: %d.,Спасено судов: %d. Потеряно: %d.,获救船只：%d。损失：%d。,السفن الناجية: %d. المفقودة: %d.,救った船：%d。失った船：%d。
+Vigia %d,Vigia %d,Keeper %d,Vigía %d,Gardien %d,Смотритель %d,第%d任守塔人,الحارس %d,守り手%d
+"Livro de registros, %s:
+«%s»","Livro de registros, %s:
+«%s»","Logbook, %s:
+«%s»","Libro de registros, %s:
+«%s»","Journal de bord, %s:
+«%s»","Журнал, %s:
+«%s»","日志，%s：
+「%s」","السجل، %s:
+«%s»","記録簿、%s：
+«%s»"
+06:00. O FAROL FALHOU,06:00. O FAROL FALHOU,06:00. THE LIGHTHOUSE FAILED,06:00. EL FARO FALLÓ,06:00. LE PHARE A ÉCHOUÉ,06:00. МАЯК НЕ СПРАВИЛСЯ,06:00。灯塔失守,06:00. فشلت المنارة,06:00。灯台は失敗した
+O farol resistiu.,O farol resistiu.,The lighthouse held.,El faro resistió.,Le phare a tenu.,Маяк выстоял.,灯塔撑住了。,صمدت المنارة.,灯台は持ちこたえた。
+Muitos não voltaram.,Muitos não voltaram.,Many didn't come back.,Muchos no volvieron.,Beaucoup ne sont pas revenus.,Многие не вернулись.,很多人没能回来。,كثيرون لم يعودوا.,多くが戻らなかった。
+"06:00. AMANHECEU (noite %d)
+
+Navios salvos: %d
+Navios perdidos: %d
+%s
+%s","06:00. AMANHECEU (noite %d)
+
+Navios salvos: %d
+Navios perdidos: %d
+%s
+%s","06:00. DAWN (night %d)
+
+Ships saved: %d
+Ships lost: %d
+%s
+%s","06:00. AMANECIÓ (noche %d)
+
+Barcos salvados: %d
+Barcos perdidos: %d
+%s
+%s","06:00. L'AUBE (nuit %d)
+
+Navires sauvés: %d
+Navires perdus: %d
+%s
+%s","06:00. РАССВЕТ (ночь %d)
+
+Спасено судов: %d
+Потеряно судов: %d
+%s
+%s","06:00。天亮了（第%d夜）
+
+获救船只：%d
+损失船只：%d
+%s
+%s","06:00. طلع الفجر (الليلة %d)
+
+السفن الناجية: %d
+السفن المفقودة: %d
+%s
+%s","06:00。夜が明けた (第%d夜)
+
+救った船：%d
+失った船：%d
+%s
+%s"
+[1-%d] ações  [A/D] foco  [E/Espaço] usar  [Q/Esc] fechar,[1-%d] ações  [A/D] foco  [E/Espaço] usar  [Q/Esc] fechar,[1-%d] actions  [A/D] focus  [E/Space] use  [Q/Esc] close,[1-%d] acciones  [A/D] foco  [E/Espacio] usar  [Q/Esc] cerrar,[1-%d] actions  [A/D] focus  [E/Espace] utiliser  [Q/Esc] fermer,[1-%d] действия  [A/D] фокус  [E/Пробел] выбрать  [Q/Esc] закрыть,[1-%d] 操作 [A/D] 切换 [E/空格] 使用 [Q/Esc] 关闭,[1-%d] أوامر  [A/D] تركيز  [E/Space] استخدام  [Q/Esc] إغلاق,[1-%d] 操作 [A/D] 選択 [E/Space] 使う [Q/Esc] 閉じる
+ATENDER,ATENDER,ANSWER,ATENDER,RÉPONDRE,ОТВЕТИТЬ,接听,رد,応答
+AUTORIZAR,AUTORIZAR,AUTHORIZE,AUTORIZAR,AUTORISER,РАЗРЕШИТЬ,批准,اسمح,許可
+RECUSAR,RECUSAR,REFUSE,RECHAZAR,REFUSER,ОТКАЗАТЬ,拒绝,ارفض,拒否
+REPETIR,REPETIR,REPEAT,REPETIR,RÉPÉTER,ПОВТОРИТЬ,重复,أعد,再送
+PORTÁTIL,PORTÁTIL,PORTABLE,PORTÁTIL,PORTATIVE,РАЦИЯ,便携电台,محمول,携帯無線
+[1-4] ações  [A/D] foco  [E/Espaço] usar  [R/Q/Esc] fechar,[1-4] ações  [A/D] foco  [E/Espaço] usar  [R/Q/Esc] fechar,[1-4] actions  [A/D] focus  [E/Space] use  [R/Q/Esc] close,[1-4] acciones  [A/D] foco  [E/Espacio] usar  [R/Q/Esc] cerrar,[1-4] actions  [A/D] focus  [E/Espace] utiliser  [R/Q/Esc] fermer,[1-4] действия  [A/D] фокус  [E/Пробел] выбрать  [R/Q/Esc] закрыть,[1-4] 操作 [A/D] 切换 [E/空格] 使用 [R/Q/Esc] 关闭,[1-4] أوامر  [A/D] تركيز  [E/Space] استخدام  [R/Q/Esc] إغلاق,[1-4] 操作 [A/D] 選択 [E/Space] 使う [R/Q/Esc] 閉じる
+"O portátil está sem bateria. Recarregue na base, na casa.","O portátil está sem bateria. Recarregue na base, na casa.","The portable's battery is dead. Recharge it on the base, in the house.","La portátil no tiene batería. Recárgala en la base, en la casa.","La portative n'a plus de batterie. Rechargez-la sur la base, à la maison.",Рация разряжена. Зарядите на базе в доме.,便携电台没电了。去小屋的底座充电。,المحمول بلا بطارية. اشحنه في القاعدة بالبيت.,携帯無線機の電池切れ。家の台で充電しろ。
+Longe demais da casa: o portátil não alcança.,Longe demais da casa: o portátil não alcança.,Too far from the house: the portable is out of range.,Demasiado lejos de la casa: la portátil no alcanza.,Trop loin de la maison: la portative ne capte pas.,Слишком далеко от дома: рация не берёт.,离小屋太远：便携电台收不到。,بعيد جدا عن البيت: المحمول لا يصل.,家から遠すぎる：携帯無線機が届かない。
+O portátil apagou: sem bateria.,O portátil apagou: sem bateria.,The portable died: no battery.,La portátil se apagó: sin batería.,La portative s'est éteinte: batterie vide.,Рация отключилась: батарея села.,便携电台关机了：没电。,انطفأ المحمول: نفدت البطارية.,携帯無線機が切れた：電池切れ。
+SEM PORTADORA,SEM PORTADORA,NO CARRIER,SIN PORTADORA,PAS DE PORTEUSE,НЕТ НЕСУЩЕЙ,无载波,لا موجة حاملة,搬送波なし
+SEM CHAMADAS. AGUARDANDO.,SEM CHAMADAS. AGUARDANDO.,NO CALLS. STANDING BY.,SIN LLAMADAS. EN ESPERA.,AUCUN APPEL. EN ATTENTE.,ВЫЗОВОВ НЕТ. ОЖИДАНИЕ.,无呼叫。等待中。,لا نداءات. في الانتظار.,呼び出しなし。待機中。
+CHAMADA ENTRANDO · ESPERA %d s,CHAMADA ENTRANDO · ESPERA %d s,INCOMING CALL · WAITS %d s,LLAMADA ENTRANTE · ESPERA %d s,APPEL ENTRANT · ATTENTE %d s,ВХОДЯЩИЙ ВЫЗОВ · ЖДЁТ %d с,来电中 · 等待%d秒,نداء وارد · انتظار %d ث,着信中 · 待機 %d s
+... REPETINDO (%d s),... REPETINDO (%d s),... REPEATING (%d s),... REPITIENDO (%d s),... RÉPÉTITION (%d s),... ПОВТОР (%d с),……重复中（%d秒）,... إعادة (%d ث),... 再送中 (%d s)
+CHAMADA TOCANDO · %s,CHAMADA TOCANDO · %s,CALL RINGING · %s,LLAMADA SONANDO · %s,ÇA SONNE · %s,ВЫЗОВ ИДЁТ · %s,呼叫响铃 · %s,نداء يرن · %s,呼び出し中 · %s
+NOME  ????,NOME  ????,NAME  ????,NOMBRE ????,NOM  ????,ИМЯ  ????,船名  ????,الاسم  ????,船名  ????
+RUMO  %s,RUMO  %s,BEARING  %s,RUMBO  %s,CAP  %s,КУРС  %s,方位  %s,الاتجاه  %s,方位  %s
+CARGA ????,CARGA ????,CARGO ????,CARGA  ????,CARGAISON ????,ГРУЗ ????,货物 ????,الحمولة ????,積荷 ????
+ESPERA %d s · ATENDA PARA OUVIR,ESPERA %d s · ATENDA PARA OUVIR,WAITS %d s · ANSWER TO LISTEN,ESPERA %d s · ATIENDE PARA OÍR,ATTENTE %d s · RÉPONDEZ POUR ÉCOUTER,"ЖДЁТ %d с · ОТВЕТЬТЕ, ЧТОБЫ УСЛЫШАТЬ",等待%d秒 · 接听以收听,انتظار %d ث · رد لتسمع,待機 %d s · 応答して聞け
+CHAMADA EM CONTATO · %s,CHAMADA EM CONTATO · %s,CALL CONNECTED · %s,LLAMADA EN CONTACTO · %s,CONTACT ÉTABLI · %s,НА СВЯЗИ · %s,通话中 · %s,نداء متصل · %s,交信中 · %s
+"""AQUI É O %s. PEDIMOS ATRACAÇÃO.""","""AQUI É O %s. PEDIMOS ATRACAÇÃO.""","""THIS IS THE %s. REQUESTING DOCKING.""","""AQUÍ EL %s. PEDIMOS ATRAQUE.""","""ICI LE %s. NOUS DEMANDONS À ACCOSTER.""",«ГОВОРИТ %s. ПРОСИМ ШВАРТОВКУ.»,“这里是%s。请求靠港。”,«هنا %s. نطلب الرسو.»,「こちら%s。着岸を求む。」
+CARGA %s,CARGA %s,CARGO %s,CARGA %s,CARGAISON %s,ГРУЗ %s,货物 %s,الحمولة %s,積荷 %s
+ESPERA %d s · COMPARE COM O LIVRO,ESPERA %d s · COMPARE COM O LIVRO,WAITS %d s · CHECK THE BOOK,ESPERA %d s · COMPARA CON EL LIBRO,ATTENTE %d s · COMPAREZ AU JOURNAL,ЖДЁТ %d с · СВЕРЬТЕ С ЖУРНАЛОМ,等待%d秒 · 对照日志,انتظار %d ث · قارن بالسجل,待機 %d s · 記録簿と照合
+AUTORIZE OU RECUSE,AUTORIZE OU RECUSE,AUTHORIZE OR REFUSE,AUTORIZA O RECHAZA,AUTORISEZ OU REFUSEZ,РАЗРЕШИТЕ ИЛИ ОТКАЖИТЕ,批准或拒绝,اسمح أو ارفض,許可か拒否か
+Sim,Sim,Yes,Sí,Oui,Да,是,نعم,はい
+Não,Não,No,No,Non,Нет,否,لا,いいえ
+%d · VAZIO,%d · VAZIO,%d · EMPTY,%d · VACÍO,%d · VIDE,%d · ПУСТО,%d · 空,%d · فارغ,%d · 空き
+NOITE ENCERRADA,NOITE ENCERRADA,NIGHT OVER,NOCHE TERMINADA,NUIT TERMINÉE,НОЧЬ ОКОНЧЕНА,夜晚结束,انتهت الليلة,夜は終わった
+%s · lâmpada %s,%s · lâmpada %s,%s · lamp %s,%s · lámpara %s,%s · lampe %s,%s · лампа %s,%s · 灯%s,%s · المصباح %s,%s · ランプ %s
+NOVO JOGO,NOVO JOGO,NEW GAME,NUEVA PARTIDA,NOUVELLE PARTIE,НОВАЯ ИГРА,新游戏,لعبة جديدة,ニューゲーム
+CONTINUAR,CONTINUAR,CONTINUE,CONTINUAR,CONTINUER,ПРОДОЛЖИТЬ,继续,متابعة,つづきから
+Apagar,Apagar,Delete,Borrar,Effacer,Удалить,删除,حذف,削除
+Nenhum jogo salvo.,Nenhum jogo salvo.,No saved game.,Ninguna partida guardada.,Aucune partie sauvegardée.,Нет сохранений.,没有存档。,لا لعبة محفوظة.,セーブデータなし。
+Voltar,Voltar,Back,Volver,Retour,Назад,返回,رجوع,戻る
+Sobrescrever o slot %d?,Sobrescrever o slot %d?,Overwrite slot %d?,¿Sobrescribir la ranura %d?,Écraser l'emplacement %d?,Перезаписать слот %d?,覆盖存档%d？,استبدال الخانة %d؟,スロット%dに上書きする？
+Apagar o slot %d? Não dá para desfazer.,Apagar o slot %d? Não dá para desfazer.,Delete slot %d? This can't be undone.,¿Borrar la ranura %d? No se puede deshacer.,Effacer l'emplacement %d? Action irréversible.,Удалить слот %d? Это необратимо.,删除存档%d？无法撤销。,حذف الخانة %d؟ لا يمكن التراجع.,スロット%dを削除する？元に戻せない。
+Volume geral,Volume geral,Master volume,Volumen general,Volume général,Общая громкость,总音量,الصوت العام,全体音量
+Música,Música,Music,Música,Musique,Музыка,音乐,الموسيقى,音楽
+Efeitos,Efeitos,Effects,Efectos,Effets,Эффекты,音效,المؤثرات,効果音
+Brilho,Brilho,Brightness,Brillo,Luminosité,Яркость,亮度,السطوع,明るさ
+Mouse,Mouse,Mouse,Mouse,Souris,Мышь,鼠标灵敏度,الفأرة,マウス
+Analógico,Analógico,Stick,Analógico,Stick,Стик,摇杆灵敏度,العصا,スティック
+Toque (olhar),Toque (olhar),Touch (look),Táctil (mirar),Tactile (regard),Сенсор (обзор),触屏视角,اللمس (النظر),タッチ (視点)
+Campo de visão,Campo de visão,Field of view,Campo de visión,Champ de vision,Поле зрения,视野,مجال الرؤية,視野角
+Filtro CRT,Filtro CRT,CRT filter,Filtro CRT,Filtre CRT,Фильтр CRT,CRT滤镜,فلتر CRT,CRTフィルター
+Granulado,Granulado,Film grain,Granulado,Grain,Зерно,噪点,حبيبات,粒子ノイズ
+Tela cheia,Tela cheia,Fullscreen,Pantalla completa,Plein écran,Полный экран,全屏,ملء الشاشة,フルスクリーン
+Tremor de vértices (PS1),Tremor de vértices (PS1),Vertex jitter (PS1),Temblor de vértices (PS1),Sommets tremblants (PS1),Дрожь вершин (PS1),顶点抖动（PS1）,اهتزاز الرؤوس (PS1),頂点の揺れ (PS1)
+Mostrar mãos,Mostrar mãos,Show hands,Mostrar manos,Afficher les mains,Показывать руки,显示双手,إظهار اليدين,手を表示
+Efeitos de impacto,Efeitos de impacto,Impact effects,Efectos de impacto,Effets d'impact,Эффекты удара,打击特效,مؤثرات الصدمة,衝撃エフェクト
+Auto,Auto,Auto,Auto,Auto,Авто,自动,تلقائي,自動
+Ligados,Ligados,On,Activados,Activés,Вкл.,开启,مفعلة,オン
+Desligados,Desligados,Off,Desactivados,Désactivés,Выкл.,关闭,معطلة,オフ
+OPÇÕES,OPÇÕES,OPTIONS,OPCIONES,OPTIONS,НАСТРОЙКИ,选项,الخيارات,設定
+Idioma: %s,Idioma: %s,Language: %s,Idioma: %s,Langue: %s,Язык: %s,语言：%s,اللغة: %s,言語：%s
+Quadros: %d fps,Quadros: %d fps,Frame rate: %d fps,Cuadros: %d fps,Images: %d fps,Кадры: %d fps,帧率：%d fps,الإطارات: %d fps,フレーム：%d fps
+Proporção: %s,Proporção: %s,Aspect: %s,Proporción: %s,Format: %s,Пропорции: %s,画面比例：%s,النسبة: %s,画面比：%s
+Janela: %s,Janela: %s,Window: %s,Ventana: %s,Fenêtre: %s,Окно: %s,窗口：%s,النافذة: %s,ウィンドウ：%s
+Controles de toque: %s,Controles de toque: %s,Touch controls: %s,Controles táctiles: %s,Contrôles tactiles: %s,Сенсорное упр.: %s,触屏操作：%s,تحكم اللمس: %s,タッチ操作：%s
+"— A lâmpada não acende com fé. Primeiro, óleo.","— A lâmpada não acende com fé. Primeiro, óleo.",— Faith won't light the lamp. Oil first.,"— La lámpara no enciende con fe. Primero, aceite.","— La lampe ne s'allume pas avec la foi. D'abord, l'huile.",— Лампа не зажжётся от веры. Сначала масло.,——灯不是靠信念点亮的。先加油。,— المصباح لا يشتعل بالإيمان. أولا، الزيت.,— ランプは信心では灯らない。まず、油だ。
+"— Depois, AQUECER e BOMBEAR até temperatura e pressão ficarem no verde.","— Depois, AQUECER e BOMBEAR até temperatura e pressão ficarem no verde.",— Then HEAT and PUMP until temperature and pressure are in the green.,"— Después, CALENTAR y BOMBEAR hasta que temperatura y presión queden en verde.","— Ensuite, CHAUFFER et POMPER jusqu'à température et pression au vert.","— Потом ГРЕТЬ и КАЧАТЬ, пока температура и давление не будут в зелёном.",——然后预热、打气，直到温度和压力都在绿区。,— بعدها، تسخين وضخ حتى تصير الحرارة والضغط في الأخضر.,— 次に、温度と圧力が緑になるまで加熱とポンプ。
+"— Só no verde se abre a VÁLVULA. Aberta fria, ela afoga.","— Só no verde se abre a VÁLVULA. Aberta fria, ela afoga.","— Only on green do you open the VALVE. Opened cold, it floods.","— Solo en verde se abre la VÁLVULA. Abierta en frío, se ahoga.","— La VANNE ne s'ouvre qu'au vert. Ouverte à froid, elle se noie.",— КЛАПАН открывают только на зелёном. Откроешь холодным — зальёт.,——到了绿区才开阀门。冷时打开，它会淹熄。,— في الأخضر فقط يفتح الصمام. مفتوحا باردا، يغمر.,— バルブを開くのは緑になってからだ。冷えたまま開けば油をかぶる。
+"— Acesa, é só dar CORDA. Quando o pulso da catraca bater.","— Acesa, é só dar CORDA. Quando o pulso da catraca bater.","— Once lit, just WIND it. When the ratchet's beat ticks.","— Encendida, solo hay que dar CUERDA. Cuando golpee el pulso del trinquete.","— Allumée, il suffit de REMONTER. Au rythme du cliquet.",— Горит — давай ЗАВОД. Когда храповик отобьёт ритм.,——点亮后，只需上发条。在棘轮响起的那一下。,— مضاء، يكفي أن تلف. حين يدق نبض السقاطة.,— 点いたら、巻くだけだ。歯止めが拍を打ったら。
+"— Senão, ela morre. E o mar escuta.","— Senão, ela morre. E o mar escuta.",— Otherwise it dies. And the sea listens.,"— Si no, se muere. Y el mar escucha.","— Sinon, elle meurt. Et la mer écoute.",— Иначе она умрёт. А море слушает.,——不然它会熄灭。而大海听得见。,— وإلا، يموت. والبحر يسمع.,— でなければ、火は死ぬ。そして海が聞いている。
+"— O gerador. Combustível no tanque, depois as válvulas, A até D.","— O gerador. Combustível no tanque, depois as válvulas, A até D.","— The generator. Fuel in the tank, then the valves, A to D.","— El generador. Combustible al tanque, luego las válvulas, de la A a la D.","— Le générateur. Carburant dans le réservoir, puis les vannes, de A à D.","— Генератор. Топливо в бак, потом клапаны, от A до D.",——发电机。先往油箱加燃料，再开阀门，A到D。,— المولد. الوقود في الخزان، ثم الصمامات، من A إلى D.,— 発電機だ。タンクに燃料、次にバルブをAからDへ。
+— A ordem está no giz da parede. Quem veio antes deixou escrito.,— A ordem está no giz da parede. Quem veio antes deixou escrito.,— The order is chalked on the wall. Whoever came before wrote it down.,— El orden está en la tiza de la pared. Quien vino antes lo dejó escrito.,— L'ordre est à la craie au mur. Celui d'avant l'a laissé écrit.,"— Порядок мелом на стене. Кто был до вас, оставил запись.",——顺序在墙上的粉笔字里。前人留下的。,— الترتيب في طباشير الجدار. من جاء قبلك تركه مكتوبا.,— 順番は壁のチョークだ。前任者が書き残した。
+"— Ligado, vá ao quadro de força. Rádio, luz, motor da lanterna.","— Ligado, vá ao quadro de força. Rádio, luz, motor da lanterna.","— Once running, go to the fuse box. Radio, light, lantern motor.","— Encendido, vaya al tablero eléctrico. Radio, luz, motor de la linterna.","— Une fois lancé, allez au tableau électrique. Radio, lumière, moteur de la lanterne.","— Запустили — к щитку. Радио, свет, мотор фонаря.",——启动后，去配电箱。无线电、照明、转灯马达。,— بعد التشغيل، اذهب إلى لوحة الكهرباء. الراديو، الضوء، محرك الفانوس.,— 動いたら配電盤へ。無線、灯り、灯器モーター。
+— Ele aguenta dois circuitos. Dois.,— Ele aguenta dois circuitos. Dois.,— It takes two circuits. Two.,— Aguanta dos circuitos. Dos.,— Il tient deux circuits. Deux.,— Он держит две цепи. Две.,——它带得动两路。两路。,— يحتمل دائرتين. اثنتين.,— 持つのは二回路。二つだ。
+— O terceiro ele cobra de você.,— O terceiro ele cobra de você.,"— The third, it takes out of you.",— El tercero se lo cobra a usted.,"— Le troisième, c'est vous qui le payez.",— За третью он спросит с вас.,——第三路，它会找你讨。,— الثالثة يأخذ ثمنها منك.,— 三つ目の代償は、あなたが払う。
+"— A fábrica de óleo. Madeira, gordura ou algas.","— A fábrica de óleo. Madeira, gordura ou algas.","— The oil factory. Wood, fat or seaweed.","— La fábrica de aceite. Madera, grasa o algas.","— L'usine d'huile. Bois, graisse ou algues.","— Фабрика масла. Дерево, жир или водоросли.",——灯油厂。木材、油脂或海藻。,— مصنع الزيت. خشب أو شحم أو طحالب.,— 油工場だ。木材、脂、海藻。
+— Três insumos para cada lata.,— Três insumos para cada lata.,— Three inputs for each can.,— Tres insumos por cada lata.,— Trois matières par bidon.,— Три единицы сырья на банку.,——每罐三份原料。,— ثلاث مواد لكل علبة.,— 一缶に材料三つ。
+— Ela demora. Vá cuidar do que é seu.,— Ela demora. Vá cuidar do que é seu.,— It's slow. Go tend to your own.,— Tarda. Vaya a ocuparse de lo suyo.,— Elle est lente. Occupez-vous de vos affaires.,— Она не спешит. Займитесь своим.,——它很慢。去忙你自己的事。,— يتأخر. اذهب واعتن بما يخصك.,— 時間がかかる。自分の務めに戻れ。
+— Volte ao console e recolha as latas prontas.,— Volte ao console e recolha as latas prontas.,— Come back to the console and collect the finished cans.,— Vuelva a la consola y recoja las latas listas.,— Revenez à la console récupérer les bidons prêts.,— Вернитесь к пульту и заберите готовые банки.,——回到控制台，收取做好的油罐。,— عد إلى اللوحة واجمع العلب الجاهزة.,— 操作盤に戻り、できた缶を回収しろ。
+"— A do combustível. Madeira, carvão ou restos.","— A do combustível. Madeira, carvão ou restos.","— The fuel one. Wood, coal or scrap.","— La de combustible. Madera, carbón o restos.","— Celle du carburant. Bois, charbon ou débris.","— Топливная. Дерево, уголь или обломки.",——燃料厂。木材、煤或残骸。,— مصنع الوقود. خشب أو فحم أو خردة.,— 燃料工場だ。木材、石炭、残骸。
+"— Três insumos, uma lata. Sempre três.","— Três insumos, uma lata. Sempre três.","— Three inputs, one can. Always three.","— Tres insumos, una lata. Siempre tres.","— Trois matières, un bidon. Toujours trois.",— Три единицы — одна канистра. Всегда три.,——三份原料，一罐。总是三份。,— ثلاث مواد، علبة واحدة. دائما ثلاث.,— 材料三つで一缶。必ず三つ。
+— É mais lenta que a de óleo. O gerador não espera por ela.,— É mais lenta que a de óleo. O gerador não espera por ela.,— Slower than the oil one. The generator won't wait for it.,— Es más lenta que la de aceite. El generador no la espera.,— Plus lente que celle d'huile. Le générateur ne l'attend pas.,— Медленнее масляной. Генератор её ждать не будет.,——比灯油厂慢。发电机不会等它。,— أبطأ من مصنع الزيت. المولد لا ينتظره.,— 油工場より遅い。発電機は待ってくれない。
+— Recolha no console quando acabar.,— Recolha no console quando acabar.,— Collect at the console when it's done.,— Recoja en la consola cuando termine.,— Récupérez à la console quand c'est fini.,"— Заберите у пульта, когда закончит.",——做好了去控制台收取。,— اجمع من اللوحة حين ينتهي.,— できたら操作盤で回収しろ。
+— A armadilha de pesca. Segure até o peixe subir.,— A armadilha de pesca. Segure até o peixe subir.,— The fish trap. Hold until the fish comes up.,— La trampa de pesca. Mantenga hasta que suba el pez.,— La nasse. Tenez jusqu'à ce que le poisson monte.,"— Рыболовная ловушка. Держите, пока рыба не всплывёт.",——渔笼。按住直到鱼上来。,— فخ الصيد. أمسك حتى يصعد السمك.,— 漁の仕掛けだ。魚が上がるまで押し続けろ。
+— Duas vezes por noite. O mar não é generoso.,— Duas vezes por noite. O mar não é generoso.,— Twice a night. The sea isn't generous.,— Dos veces por noche. El mar no es generoso.,— Deux fois par nuit. La mer n'est pas généreuse.,— Дважды за ночь. Море не щедро.,——每晚两次。大海并不慷慨。,— مرتين كل ليلة. البحر ليس كريما.,— 一晩に二回。海は気前がよくない。
+— Não olhe a água por muito tempo.,— Não olhe a água por muito tempo.,— Don't look at the water too long.,— No mire el agua mucho tiempo.,— Ne regardez pas l'eau trop longtemps.,— Не смотрите на воду слишком долго.,——别盯着水看太久。,— لا تنظر إلى الماء طويلا.,— 水を長く見るな。
+— Às vezes ela olha de volta.,— Às vezes ela olha de volta.,— Sometimes it looks back.,— A veces ella devuelve la mirada.,— Parfois elle vous regarde aussi.,— Иногда она смотрит в ответ.,——有时它会回望你。,— أحيانا ينظر إليك بدوره.,— 時に、見返してくる。
+— A oficina. Sucata e carvão viram munição.,— A oficina. Sucata e carvão viram munição.,— The workshop. Scrap and coal become ammo.,— El taller. Chatarra y carbón se vuelven munición.,— L'atelier. Ferraille et charbon font des munitions.,— Мастерская. Хлам и уголь становятся патронами.,——工坊。废料和煤能做成弹药。,— الورشة. الخردة والفحم يصيران ذخيرة.,— 作業場だ。くず鉄と石炭が弾になる。
+— Também pilha. E limpador de lente.,— Também pilha. E limpador de lente.,— Batteries too. And lens cleaner.,— También pilas. Y limpiador de lente.,— Des piles aussi. Et du nettoyant optique.,— И батареями. И очистителем линзы.,——也能做电池。还有镜片清洁剂。,— وأيضا بطاريات. ومنظف عدسة.,— 電池も。レンズクリーナーも。
+— Cada bala custa o que você ainda não achou.,— Cada bala custa o que você ainda não achou.,— Each bullet costs what you haven't found yet.,— Cada bala cuesta lo que usted aún no encontró.,— Chaque balle coûte ce que vous n'avez pas encore trouvé.,"— Каждая пуля стоит того, что вы ещё не нашли.",——每颗子弹的代价，是你还没找到的东西。,— كل رصاصة تكلف ما لم تجده بعد.,— 弾一発の代償は、まだ見つけていない何かだ。
+— Gaste com juízo. A noite é longa.,— Gaste com juízo. A noite é longa.,— Spend wisely. The night is long.,— Gaste con juicio. La noche es larga.,— Dépensez avec jugeote. La nuit est longue.,— Тратьте с умом. Ночь длинная.,——省着用。长夜漫漫。,— أنفق بحكمة. الليل طويل.,— 慎重に使え。夜は長い。
+— A horta. Uma colheita por noite.,— A horta. Uma colheita por noite.,— The garden. One harvest a night.,— El huerto. Una cosecha por noche.,— Le potager. Une récolte par nuit.,— Огород. Один урожай за ночь.,——菜园。每晚收一次。,— البستان. حصاد واحد كل ليلة.,— 菜園だ。収穫は一晩に一度。
+"— Colheu, acabou. Terra não tem pressa.","— Colheu, acabou. Terra não tem pressa.","— Harvested, that's it. Soil is in no hurry.","— Cosechó, se acabó. La tierra no tiene prisa.","— Récolté, c'est fini. La terre n'est pas pressée.",— Собрали — всё. Земля не спешит.,——收了就没了。土地不着急。,— حصدت، انتهى. الأرض لا تستعجل.,— 採ったら終わり。土は急がない。
+— Come-se o que dá. Mas olhe antes de morder.,— Come-se o que dá. Mas olhe antes de morder.,— You eat what grows. But look before you bite.,— Se come lo que hay. Pero mire antes de morder.,— On mange ce qui pousse. Mais regardez avant de mordre.,"— Едят, что есть. Но смотрите, прежде чем кусать.",——有什么吃什么。但咬之前先看看。,— يؤكل ما يتاح. لكن انظر قبل أن تعض.,— 食えるものを食え。だが、かじる前に見ろ。
+— A torre. O binóculo mostra o navio e o rumo.,— A torre. O binóculo mostra o navio e o rumo.,— The tower. The binoculars show the ship and its bearing.,— La torre. Los binoculares muestran el barco y el rumbo.,— La tour. Les jumelles montrent le navire et son cap.,— Вышка. Бинокль показывает судно и курс.,——瞭望塔。望远镜能看到船和方位。,— البرج. المنظار يريك السفينة واتجاهها.,— 見張り塔だ。双眼鏡で船と方位が分かる。
+"— Mas só com o rádio ligado. Sem energia, só neblina.","— Mas só com o rádio ligado. Sem energia, só neblina.","— But only with the radio on. No power, just fog.","— Pero solo con la radio encendida. Sin energía, solo niebla.","— Mais seulement radio allumée. Sans courant, rien que du brouillard.",— Но только при включённом радио. Без энергии — один туман.,——但要无线电通电。没电，只有雾。,— لكن فقط والراديو موصول. بلا طاقة، ضباب فقط.,— ただし無線が入っている時だけ。電気がなければ、霧だけだ。
+— Ver cedo ajuda a decidir.,— Ver cedo ajuda a decidir.,— Seeing early helps you decide.,— Ver temprano ayuda a decidir.,— Voir tôt aide à décider.,— Увидеть заранее — проще решить.,——早点看到，好做决定。,— الرؤية المبكرة تساعد على القرار.,— 早く見れば決めやすい。
+— Nem tudo que acena vem com boa intenção.,— Nem tudo que acena vem com boa intenção.,— Not everything that waves means well.,— No todo lo que saluda viene con buena intención.,— Tout ce qui fait signe ne vient pas en ami.,"— Не всё, что машет, приходит с добром.",——挥手的未必怀着好意。,— ليس كل من يلوح يأتي بنية حسنة.,— 手を振るものが善意とは限らない。
+— A cerca gasta madeira. Reduz a invasão e a atrasa.,— A cerca gasta madeira. Reduz a invasão e a atrasa.,— The fence costs wood. It thins the invasion and delays it.,— La cerca gasta madera. Reduce la invasión y la retrasa.,— La clôture coûte du bois. Elle réduit l'invasion et la retarde.,— Забор требует дерева. Ослабляет вторжение и задерживает.,——围栏要耗木材。能削弱入侵，也能拖慢它。,— السياج يستهلك الخشب. يقلل الغزو ويؤخره.,— 柵には木材が要る。襲撃を減らし、遅らせる。
+— Dois níveis. O primeiro é a porta da casa.,— Dois níveis. O primeiro é a porta da casa.,— Two levels. The first is the house door.,— Dos niveles. El primero es la puerta de la casa.,— Deux niveaux. Le premier est la porte de la maison.,— Два уровня. Первый — дверь дома.,——分两级。第一级是小屋的门。,— مستويان. الأول باب البيت.,— 二段階。最初は家の扉だ。
+— Atrasa. Não impede.,— Atrasa. Não impede.,— It delays. It doesn't stop.,— Retrasa. No impide.,— Elle retarde. Elle n'empêche pas.,— Задержит. Не остановит.,——拖得住。挡不住。,— يؤخر. لا يمنع.,— 遅らせるだけ。止めはしない。
+— O que vem da água sabe esperar.,— O que vem da água sabe esperar.,— What comes from the water knows how to wait.,— Lo que viene del agua sabe esperar.,— Ce qui vient de l'eau sait attendre.,"— То, что приходит из воды, умеет ждать.",——从水里来的东西懂得等待。,— ما يأتي من الماء يعرف كيف ينتظر.,— 水から来るものは、待つことを知っている。
+"— A gruta. Tem carvão, se o senhor aguentar o escuro.","— A gruta. Tem carvão, se o senhor aguentar o escuro.","— The cave. There's coal, if you can stand the dark.","— La gruta. Hay carbón, si usted aguanta la oscuridad.","— La grotte. Il y a du charbon, si vous supportez le noir.","— Грот. Там уголь, если вы вынесете темноту.",——洞穴。里面有煤，要是您受得了黑。,— المغارة. فيها فحم، إن احتملت الظلام.,— 洞窟だ。闇に耐えられるなら、石炭がある。
+— Leve a lanterna. E pilha de sobra.,— Leve a lanterna. E pilha de sobra.,— Take the flashlight. And spare batteries.,— Lleve la linterna. Y pilas de sobra.,— Prenez la torche. Et des piles en plus.,— Возьмите фонарь. И запасные батареи.,——带上手电筒。多带电池。,— خذ الكشاف. وبطاريات إضافية.,— ライトを持っていけ。予備の電池も。
+— Algo vive lá dentro.,— Algo vive lá dentro.,— Something lives in there.,— Algo vive ahí dentro.,— Quelque chose vit là-dedans.,— Там внутри что-то живёт.,——里面住着什么东西。,— شيء يعيش في الداخل.,— 中に何かが棲んでいる。
+— Eu ouvi respirar. Não de pulmão.,— Eu ouvi respirar. Não de pulmão.,— I heard it breathe. Not with lungs.,— Lo oí respirar. No con pulmones.,— Je l'ai entendu respirer. Pas avec des poumons.,— Я слышал дыхание. Не лёгкими.,——我听见它在呼吸。不是用肺。,— سمعته يتنفس. لا برئة.,— 息をする音を聞いた。肺の音じゃない。
+"Rádio: Sete, aqui o barqueiro. Ouviu?","Rádio: Sete, aqui o barqueiro. Ouviu?","Radio: Seven, boatman here. Copy?","Radio: Siete, aquí el barquero. ¿Me oye?","Radio: Sept, ici le passeur. Vous m'entendez?","Радио: Седьмой, это лодочник. Слышите?",无线电：七号，我是船夫。听到吗？,الراديو: سبعة، هنا المراكبي. هل تسمع؟,無線：7番、こちら渡し守。聞こえるか？
+Ligue o gerador e o rádio chama. Gire a sintonia até o sinal ficar claro.,Ligue o gerador e o rádio chama. Gire a sintonia até o sinal ficar claro.,Start the generator and the radio calls. Turn the dial until the signal is clear.,Encienda el generador y la radio llama. Gire el dial hasta que la señal sea clara.,Démarrez le générateur et la radio appelle. Tournez le réglage jusqu'à un signal clair.,"Запустите генератор, и радио позовёт. Крутите настройку до чистого сигнала.",启动发电机，无线电就会响。转动调频直到信号清晰。,شغل المولد ويناديك الراديو. أدر الموالفة حتى تصفو الإشارة.,発電機を動かせば無線が鳴る。信号が澄むまで同調を回せ。
+Ouça a carga e compare com o livro de registros.,Ouça a carga e compare com o livro de registros.,Hear the cargo and compare it with the logbook.,Escuche la carga y compárela con el libro de registros.,Écoutez la cargaison et comparez au journal de bord.,Выслушайте груз и сверьте с журналом.,听货物，对照日志。,استمع للحمولة وقارنها بالسجل.,積荷を聞き、記録簿と比べろ。
+"Igual, autorize. Diferente, recuse. É a regra.","Igual, autorize. Diferente, recuse. É a regra.","Match, authorize. Mismatch, refuse. That's the rule.","Igual, autorice. Distinta, rechace. Es la regla.","Identique, autorisez. Différente, refusez. C'est la règle.",Совпало — разрешайте. Нет — отказывайте. Таково правило.,相同，批准。不同，拒绝。这是规矩。,مطابق، اسمح. مختلف، ارفض. هذه القاعدة.,一致なら許可。違えば拒否。それが規則だ。
+O livro fica na mesa. Aperte J para ler.,O livro fica na mesa. Aperte J para ler.,The book is on the desk. Press J to read.,El libro está en la mesa. Pulse J para leer.,Le journal est sur la table. Appuyez sur J pour lire.,"Журнал на столе. Нажмите J, чтобы читать.",日志在桌上。按J阅读。,السجل على الطاولة. اضغط J لتقرأ.,記録簿は机の上だ。J で読める。
+"Tudo que o senhor achar, ele anota.","Tudo que o senhor achar, ele anota.","Whatever you find, it writes down.","Todo lo que usted encuentre, él lo anota.","Tout ce que vous trouvez, il le note.","Всё, что найдёте, он запишет.",您发现的一切，它都会记下。,كل ما تجده، يدونه.,見つけたものは、すべてそこに記される。
+"Lá longe, o cargueiro piscou as luzes.","Lá longe, o cargueiro piscou as luzes.","Far off, the freighter flashed its lights.","A lo lejos, el carguero hizo parpadear sus luces.","Au loin, le cargo a fait clignoter ses feux.",Вдали грузовое судно мигнуло огнями.,远处，货船闪了闪灯。,بعيدا، أومضت سفينة الشحن بأضوائها.,遠くで、貨物船が灯を点滅させた。
+— Alguém viu.,— Alguém viu.,— Someone saw.,— Alguien vio.,— Quelqu'un a vu.,— Кто-то увидел.,——有人看见了。,— أحدهم رأى.,— 誰かが見た。
+"— Lá no horizonte, na neblina. Um farol. Outro.","— Lá no horizonte, na neblina. Um farol. Outro.","— Out on the horizon, in the fog. A lighthouse. Another one.","— Allá en el horizonte, en la niebla. Un faro. Otro.","— Là, à l'horizon, dans le brouillard. Un phare. Un autre.","— Там, на горизонте, в тумане. Маяк. Другой.",——海平线上，雾里。一座灯塔。另一座。,— هناك في الأفق، في الضباب. منارة. أخرى.,— 水平線の霧の中に。灯台が。もう一つ。
+— Maior que o meu. Não devia estar ali.,— Maior que o meu. Não devia estar ali.,— Bigger than mine. It shouldn't be there.,— Más grande que el mío. No debería estar ahí.,— Plus grand que le mien. Il ne devrait pas être là.,— Больше моего. Его там быть не должно.,——比我的还大。它不该在那里。,— أكبر من منارتي. لا ينبغي أن تكون هناك.,— 私のより大きい。あそこにあるはずがない。
+"— Está acenando. Devagar, como quem conhece a casa.","— Está acenando. Devagar, como quem conhece a casa.","— It's waving. Slowly, like it knows the place.","— Está saludando. Despacio, como quien conoce la casa.","— Il fait signe. Lentement, comme qui connaît la maison.","— Он машет. Медленно, как тот, кто знает дом.",——它在挥手。慢慢的，像是熟门熟路。,— إنها تلوح. ببطء، كمن يعرف البيت.,— 手を振っている。ゆっくりと、家を知る者のように。
+— O feixe passa por ele. E ele gosta.,— O feixe passa por ele. E ele gosta.,— The beam sweeps over it. And it likes it.,— El haz pasa por él. Y le gusta.,— Le faisceau le traverse. Et il aime ça.,— Луч проходит по нему. И ему нравится.,——光束扫过它。它很喜欢。,— الشعاع يمر عليها. وهي تحب ذلك.,— 光線がそれをなでる。それは喜んでいる。
+"— Nenhum nono, nenhum afogado. Só um sorriso.","— Nenhum nono, nenhum afogado. Só um sorriso.","— No ninth, no Drowned. Just a smile.","— Ningún noveno, ningún ahogado. Solo una sonrisa.","— Pas de neuvième, pas de noyé. Juste un sourire.","— Ни девятого, ни утопленника. Только улыбка.",——没有第九任，没有溺尸。只有一个微笑。,— لا تاسع، لا غرقى. مجرد ابتسامة.,— 九人目でも溺死者でもない。ただの笑顔だ。
+— Isso é o que me assusta.,— Isso é o que me assusta.,— That's what scares me.,— Eso es lo que me asusta.,— C'est ça qui me fait peur.,— Это меня и пугает.,——这才是让我害怕的。,— هذا ما يخيفني.,— それが恐ろしい。
+"O gigante ergue um polegar para a ilha. Ficou assim, parado.","O gigante ergue um polegar para a ilha. Ficou assim, parado.","The giant raises a thumb to the island. It stays like that, still.","El gigante alza un pulgar hacia la isla. Se quedó así, quieto.","Le géant lève un pouce vers l'île. Et reste ainsi, immobile.",Гигант поднял к острову большой палец. И так и застыл.,巨塔朝小岛竖起大拇指。就那样，一动不动。,يرفع العملاق إبهاما نحو الجزيرة. وبقي هكذا، ساكنا.,巨人が島へ親指を立てた。そのまま動かない。
+— Quarenta metros de aprovação.,— Quarenta metros de aprovação.,— Forty meters of approval.,— Cuarenta metros de aprobación.,— Quarante mètres d'approbation.,— Сорок метров одобрения.,——四十米高的认可。,— أربعون مترا من الاستحسان.,— 四十メートルの賛同。
+"No píer, uma caixa que não estava. Seca, sem maré.","No píer, uma caixa que não estava. Seca, sem maré.","On the pier, a box that wasn't there. Dry, no tide.","En el muelle, una caja que no estaba. Seca, sin marea.","Sur le ponton, une caisse qui n'y était pas. Sèche, sans marée.","На причале ящик, которого не было. Сухой, без прилива.",码头上多了一个原本没有的箱子。干的，没沾潮水。,على الرصيف، صندوق لم يكن هناك. جاف، بلا مد.,桟橋に、なかったはずの箱。乾いていて、潮の跡もない。
+— Presente. Do mar não costuma vir.,— Presente. Do mar não costuma vir.,— A gift. The sea doesn't usually give.,— Un regalo. Del mar no suelen venir.,— Un cadeau. La mer n'en fait pas d'habitude.,— Подарок. С моря такие обычно не приходят.,——礼物。大海一般不送这个。,— هدية. البحر لا يهدي عادة.,— 贈り物か。海からは普通来ない。
+"Um sino toca no píer. Uma vez, duas, três.","Um sino toca no píer. Uma vez, duas, três.","A bell rings on the pier. Once, twice, three times.","Una campana suena en el muelle. Una vez, dos, tres.","Une cloche sonne sur le ponton. Une fois, deux, trois.","На причале звонит колокол. Раз, два, три.",码头上钟声响起。一下，两下，三下。,جرس يدق على الرصيف. مرة، مرتين، ثلاثا.,桟橋で鐘が鳴る。一度、二度、三度。
+Ninguém por lá.,Ninguém por lá.,No one there.,Nadie allí.,Personne là-bas.,Там никого.,那里没有人。,لا أحد هناك.,誰もいない。
+"Alguém de pé na praia, de costas para a ilha.","Alguém de pé na praia, de costas para a ilha.","Someone standing on the beach, back to the island.","Alguien de pie en la playa, de espaldas a la isla.","Quelqu'un debout sur la plage, dos à l'île.","Кто-то стоит на пляже, спиной к острову.",有人站在海滩上，背对着小岛。,أحدهم واقف على الشاطئ، ظهره للجزيرة.,浜に誰かが立っている。島に背を向けて。
+Vindo do mar.,Vindo do mar.,Come from the sea.,Viniendo del mar.,Venu de la mer.,Пришёл с моря.,从海里来的。,قادما من البحر.,海から来た。
+O Aurora chega ao píer. Escuro.,O Aurora chega ao píer. Escuro.,The Aurora reaches the pier. Dark.,El Aurora llega al muelle. A oscuras.,L'Aurora arrive au ponton. Éteint.,«Aurora» подходит к причалу. Без огней.,Aurora号驶到码头。一片漆黑。,يصل Aurora إلى الرصيف. مظلما.,Auroraが桟橋に着く。真っ暗だ。
+"As luzes se apagam, uma a uma.","As luzes se apagam, uma a uma.","The lights go out, one by one.","Las luces se apagan, una a una.","Les lumières s'éteignent, une à une.",Огни гаснут один за другим.,灯一盏接一盏熄灭。,تنطفئ الأضواء، واحدا تلو الآخر.,灯が一つずつ消えていく。
+"No convés, a Capitã. Ela olha para você.","No convés, a Capitã. Ela olha para você.","On deck, the Captain. She looks at you.","En la cubierta, la Capitana. Te mira.","Sur le pont, la Capitaine. Elle vous regarde.",На палубе — Капитан. Она смотрит на вас.,甲板上，女船长。她看着你。,على السطح، القبطانة. تنظر إليك.,甲板に女船長。あなたを見ている。
+"VOCÊ NÃO DEVERIA TER AUTORIZADO...
+O Aurora nunca foi o Aurora.","VOCÊ NÃO DEVERIA TER AUTORIZADO...
+O Aurora nunca foi o Aurora.","YOU SHOULDN'T HAVE AUTHORIZED IT...
+The Aurora was never the Aurora.","NO DEBISTE AUTORIZARLO...
+El Aurora nunca fue el Aurora.","VOUS N'AURIEZ PAS DÛ AUTORISER...
+L'Aurora n'a jamais été l'Aurora.","НЕ НАДО БЫЛО РАЗРЕШАТЬ...
+«Aurora» никогда не был «Aurora».","你不该批准的……
+Aurora号从来不是Aurora号。","ما كان يجب أن تسمح...
+لم يكن Aurora يوما Aurora.","許可すべきではなかった...
+Auroraは初めからAuroraではなかった。"
+O sol sobe. Um barco pequeno corta a neblina até o píer.,O sol sobe. Um barco pequeno corta a neblina até o píer.,The sun rises. A small boat cuts through the fog to the pier.,Sale el sol. Un bote pequeño corta la niebla hasta el muelle.,Le soleil se lève. Un petit bateau fend le brouillard jusqu'au ponton.,Солнце встаёт. Лодка режет туман к причалу.,太阳升起。一条小船穿过雾，驶向码头。,تشرق الشمس. قارب صغير يشق الضباب نحو الرصيف.,日が昇る。小舟が霧を裂いて桟橋へ来る。
+"O barqueiro, de pé, acena.","O barqueiro, de pé, acena.","The boatman, standing, waves.","El barquero, de pie, saluda.","Le passeur, debout, fait signe.",Лодочник стоит и машет.,船夫站着，挥手。,المراكبي، واقفا، يلوح.,渡し守が立って手を振る。
+"Barqueiro: Sete! Passou a noite em pé, hein?","Barqueiro: Sete! Passou a noite em pé, hein?","Boatman: Seven! Up all night, huh?","Barquero: ¡Siete! Pasó la noche en vela, ¿eh?","Passeur: Sept! Vous avez tenu toute la nuit, hein?","Лодочник: Седьмой! Всю ночь на ногах, а?",船夫：七号！熬了一整夜，嗯？,المراكبي: سبعة! قضيت الليل ساهرا، ها؟,渡し守：7番！一晩起きてたのか？
+Barqueiro: Sobe. Hoje o senhor dorme.,Barqueiro: Sobe. Hoje o senhor dorme.,Boatman: Get in. Today you sleep.,Barquero: Suba. Hoy usted duerme.,Passeur: Montez. Aujourd'hui vous dormez.,Лодочник: Садитесь. Сегодня вы спите.,船夫：上来。今天您好好睡。,المراكبي: اصعد. اليوم تنام.,渡し守：乗りな。今日はゆっくり寝ろ。
+— O farol aguenta até a noite.,— O farol aguenta até a noite.,— The lighthouse will hold till nightfall.,— El faro aguanta hasta la noche.,— Le phare tiendra jusqu'à ce soir.,— Маяк продержится до ночи.,——灯塔能撑到天黑。,— المنارة تصمد حتى الليل.,— 灯台は夜まで持つ。
+"No convés do Casco, alguém de uniforme.","No convés do Casco, alguém de uniforme.","On the deck of the Hull, someone in uniform.","En la cubierta del Casco, alguien de uniforme.","Sur le pont du Casco, quelqu'un en uniforme.",На палубе «Casco» кто-то в форме.,Casco号甲板上，有个穿制服的人。,على سطح Casco، أحدهم بزي رسمي.,難破船の甲板に、制服姿の誰か。
+Olhando para o farol.,Olhando para o farol.,Looking at the lighthouse.,Mirando hacia el faro.,Il regarde le phare.,Смотрит на маяк.,望着灯塔。,ينظر إلى المنارة.,灯台を見ている。
+Segure o toque para pular,Segure o toque para pular,Hold touch to skip,Mantén el toque para omitir,Maintenez l'écran pour passer,"Удерживайте касание, чтобы пропустить",长按屏幕跳过,اضغط باستمرار للتخطي,長押しでスキップ
+Segure E / Quadrado para pular,Segure E / Quadrado para pular,Hold E / Square to skip,Mantén E / Cuadrado para omitir,Maintenez E / Carré pour passer,"Держите E / Квадрат, чтобы пропустить",按住E / 方块跳过,اضغط E / المربع باستمرار للتخطي,E / □ 長押しでスキップ
+OFICINA,OFICINA,WORKSHOP,TALLER,ATELIER,МАСТЕРСКАЯ,工坊,الورشة,作業場
+Você fabrica %d %s.,Você fabrica %d %s.,You craft %d %s.,Fabricas %d %s.,Vous fabriquez %d %s.,Изготовлено %d: %s.,你制作了%d个%s。,تصنع %d %s.,%d個の%sを作った。
+Faltam materiais: %s.,Faltam materiais: %s.,Missing materials: %s.,Faltan materiales: %s.,Matériaux manquants: %s.,Не хватает: %s.,材料不足：%s。,تنقص المواد: %s.,材料不足：%s。
+RESTOS x%d  CARVÃO x%d,RESTOS x%d  CARVÃO x%d,SCRAP x%d  COAL x%d,RESTOS x%d  CARBÓN x%d,DÉBRIS x%d  CHARBON x%d,ОБЛОМКИ x%d  УГОЛЬ x%d,残骸 x%d  煤 x%d,خردة x%d  فحم x%d,残骸 x%d  石炭 x%d
+Custo: %s,Custo: %s,Cost: %s,Costo: %s,Coût: %s,Цена: %s,消耗：%s,التكلفة: %s,費用：%s
+Mãos vazias. Selecione uma arma na barra de atalhos (1-8 / roda do mouse).,Mãos vazias. Selecione uma arma na barra de atalhos (1-8 / roda do mouse).,Empty hands. Select a weapon on the hotbar (1-8 / mouse wheel).,Manos vacías. Elige un arma en la barra rápida (1-8 / rueda del mouse).,Mains vides. Choisissez une arme dans la barre rapide (1-8 / molette).,Руки пусты. Выберите оружие на панели (1-8 / колесо мыши).,空手。在快捷栏选择武器（1-8 / 鼠标滚轮）。,يدان فارغتان. اختر سلاحا من شريط الاختصارات (1-8 / عجلة الفأرة).,素手だ。ショートカットバーで武器を選べ (1-8 / マウスホイール)。
+Pente vazio. [T] recarrega.,Pente vazio. [T] recarrega.,Mag empty. [T] reloads.,Cargador vacío. [T] recarga.,Chargeur vide. [T] recharge.,Магазин пуст. [T] перезарядка.,弹匣空了。[T] 装弹。,المخزن فارغ. [T] لإعادة التعبئة.,弾倉が空だ。[T] で装填。
+Pente vazio e sem munição.,Pente vazio e sem munição.,Mag empty and no ammo.,Cargador vacío y sin munición.,Chargeur vide et plus de munitions.,"Магазин пуст, патронов нет.",弹匣空了，也没有弹药。,المخزن فارغ ولا ذخيرة.,弾倉は空、弾もない。
+O pente já está cheio.,O pente já está cheio.,The mag is already full.,El cargador ya está lleno.,Le chargeur est déjà plein.,Магазин уже полон.,弹匣已满。,المخزن ممتلئ بالفعل.,弾倉はもう満杯だ。
+Sem munição para recarregar.,Sem munição para recarregar.,No ammo to reload.,Sin munición para recargar.,Pas de munitions pour recharger.,Нет патронов для перезарядки.,没有弹药可装。,لا ذخيرة لإعادة التعبئة.,装填する弾がない。

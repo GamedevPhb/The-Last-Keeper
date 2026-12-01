@@ -2,6 +2,7 @@
 
 > **The Last Keeper** · Plano de sprints de 12/11/2026 a 10/01/2027 · Lançamento: **quinta 07/01/2027**
 > Contexto, histórico e premissas de capacidade: [`PLANO.md`](PLANO.md). Cada tarefa vira uma issue no GitHub (milestone = sprint). Revisão de 12/11: o lançamento foi antecipado em uma semana e o Android entrou no escopo (ver "Mudanças vs. versão anterior" no fim).
+> **Estado conferido em 01/12:** veja a tabela "Estado das sprints em 01/12" e o Kanban (K1–K37) em [`PLANO.md`](PLANO.md).
 
 **Estimativas:** "d" = dias de trabalho de agente, incluindo o teste headless. Cada tarefa precisa de uma revisão humana curta (15–45 min). No máximo 6 revisões por semana (2 h no total nas semanas de Natal e Ano-Novo).
 
@@ -400,6 +401,6 @@ Triagem do relato de um jogador que testou em dois navegadores. Nada foi corrigi
 **Plano aprovado (um PR por fase para `develop`):**
 
 - **Fase 1, bugs:** som no Web (testador anterior, item 1), WASD no menu, caminhos sem z-fighting, lanterna fora do spawn, rampa sem travar + atalho de descida.
-- **Fase 2, legibilidade e feedback:** fonte e contraste do texto, contagem e nível do óleo, válvulas resolvidas desabilitadas, cadeado mais claro, mãos vazias sem lanterna + hotbar (primeira fileira do inventário; 1–9/roda, direcional ←/→).
+- **Fase 2, legibilidade e feedback:** fonte e contraste do texto, contagem e nível do óleo, válvulas resolvidas desabilitadas, cadeado mais claro, mãos vazias sem lanterna + hotbar (primeira fileira do inventário, 8 slots; 1–8/roda, direcional ←/→).
 - **Fase 3, clima e design:** contraste em vez de escuridão (brilho padrão, lua, luzes quentes, neblina próxima), dicas junto de cada puzzle, stamina na corrida, conferir jitter de vértices.
 - **Fase 4, validação:** testes headless, export Web testado em Chrome e Firefox, nova rodada com os dois testadores.

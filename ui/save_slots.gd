@@ -53,13 +53,14 @@ func open(new_mode: String) -> void:
 ## Slot label: night time, real save date, lamp state, or VAZIO.
 static func describe(slot: int) -> String:
 	if not SAVE.exists(slot):
-		return "%d · VAZIO" % slot
+		return TranslationServer.translate("%d · VAZIO") % slot
 	var meta: Dictionary = SAVE.meta(slot)
 	var saved: String = meta.get("saved_at", "")
 	var when := saved
 	if saved.length() >= 16:
 		when = "%s/%s %s" % [saved.substr(8, 2), saved.substr(5, 2), saved.substr(11, 5)]
-	var night: String = "NOITE ENCERRADA" if meta.get("finished", false) else "%s · lâmpada %s" % [meta.get("clock", "--:--"), str(meta.get("lamp", "?")).to_lower()]
+	var night: String = TranslationServer.translate("NOITE ENCERRADA") if meta.get("finished", false) \
+		else TranslationServer.translate("%s · lâmpada %s") % [meta.get("clock", "--:--"), TranslationServer.translate(str(meta.get("lamp", "?"))).to_lower()]
 	return "%d · %s · %s" % [slot, night, when]
 
 
@@ -103,7 +104,7 @@ func _on_pick(slot: int) -> void:
 	if mode == "load":
 		chosen.emit(slot, SAVE.read(slot))
 	elif SAVE.exists(slot):
-		_ask("Sobrescrever o slot %d?" % slot, _start_new.bind(slot))
+		_ask(tr("Sobrescrever o slot %d?") % slot, _start_new.bind(slot))
 	else:
 		_start_new(slot)
 
@@ -114,7 +115,7 @@ func _start_new(slot: int) -> void:
 
 
 func _on_delete(slot: int) -> void:
-	_ask("Apagar o slot %d? Não dá para desfazer." % slot, _delete_now.bind(slot))
+	_ask(tr("Apagar o slot %d? Não dá para desfazer.") % slot, _delete_now.bind(slot))
 
 
 func _delete_now(slot: int) -> void:

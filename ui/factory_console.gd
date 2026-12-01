@@ -69,7 +69,7 @@ func _on_press(index: int, still_held: Callable) -> void:
 	var ids: PackedStringArray = factory.input_items
 	if index >= ids.size():
 		var amount: int = factory.collect()
-		GameState.say("Você recolhe %d %s." % [amount, FACTORY_ITEMS.item_name(factory.output_item)] if amount > 0 else "Nada pronto ainda.")
+		GameState.say(tr("Você recolhe %d %s.") % [amount, FACTORY_ITEMS.item_name(factory.output_item)] if amount > 0 else "Nada pronto ainda.")
 		return
 	_deposit(ids[index])
 	_hold_left = HOLD_STEP
@@ -88,7 +88,7 @@ func _hold_tick(delta: float) -> void:
 
 func _deposit(id: String) -> void:
 	if GameState.inventory.count(id) <= 0:
-		GameState.say("Você não tem %s." % FACTORY_ITEMS.item_name(id).to_lower())
+		GameState.say(tr("Você não tem %s.") % FACTORY_ITEMS.item_name(id).to_lower())
 	elif factory.stock_room() <= 0:
 		GameState.say("A máquina está cheia.")
 	elif factory.deposit(id, 1) > 0:
@@ -97,17 +97,17 @@ func _deposit(id: String) -> void:
 
 func _refresh() -> void:
 	var ids: PackedStringArray = factory.input_items
-	_title.text = factory.title.to_upper()
+	_title.text = tr(factory.title).to_upper()
 	for i in ids.size():
 		_captions[i].text = "%s x%d" % [FACTORY_ITEMS.item_name(ids[i]), GameState.inventory.count(ids[i])]
-	_captions[ids.size()].text = "COLETAR x%d" % factory.ready_units
+	_captions[ids.size()].text = tr("COLETAR x%d") % factory.ready_units
 	_header.text = "FUNCIONANDO" if factory.running() else ("PRONTO" if factory.ready_units > 0 else "PARADA")
 	_bar.value = factory.progress_ratio()
 	_bar.queue_redraw()
-	_status.text = "Carga %d/%d · %d %s prontas · %d insumos por unidade" % [
+	_status.text = tr("Carga %d/%d · %d %s prontas · %d insumos por unidade") % [
 		factory.stock, factory.stock + factory.stock_room(), factory.ready_units,
 		FACTORY_ITEMS.item_name(factory.output_item).to_lower(), factory.inputs_per_unit]
-	_hint.text = "[%d] %s" % [_focus + 1, "coletar" if _focus >= ids.size() else "depositar " + FACTORY_ITEMS.item_name(ids[_focus]).to_lower()]
+	_hint.text = "[%d] %s" % [_focus + 1, tr("coletar") if _focus >= ids.size() else tr("depositar %s") % FACTORY_ITEMS.item_name(ids[_focus]).to_lower()]
 
 
 ## Progress of the unit being made.

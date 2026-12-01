@@ -438,7 +438,7 @@ func _sync_hand(quiet := false) -> void:
 		return
 	equipped = want
 	if want != "" and not quiet:
-		say("%s na mão." % INVENTORY.item_name(want))
+		say(tr("%s na mão.") % INVENTORY.item_name(want))
 	weapon_changed.emit()
 
 
@@ -485,7 +485,7 @@ func give(id: String, amount: int, at := Vector3.INF) -> int:
 	var rest: int = inventory.add(id, amount)
 	if rest > 0:
 		drop_item(id, rest, at)
-		say("Inventário cheio: %s ficou no chão." % INVENTORY.item_name(id))
+		say(tr("Inventário cheio: %s ficou no chão.") % INVENTORY.item_name(id))
 	if amount - rest > 0:
 		item_given.emit(id)
 	return amount - rest
@@ -607,7 +607,7 @@ func portinho_sweep(lamp_ok: bool, reaches: bool) -> bool:
 		portinho_solved = true
 		play_scene("portinho_friend")
 	else:
-		say("O gigante responde ao feixe (%d/%d)." % [portinho_sweeps, PORTINHO_SWEEPS])
+		say(tr("O gigante responde ao feixe (%d/%d).") % [portinho_sweeps, PORTINHO_SWEEPS])
 	return true
 
 
@@ -667,7 +667,7 @@ func use_battery() -> bool:
 		return false
 	flashlight_battery = minf(flashlight_battery + BATTERY_CHARGE, 100.0)
 	play("switch")
-	say("Pilha nova na lanterna: %d%%." % roundi(flashlight_battery))
+	say(tr("Pilha nova na lanterna: %d%%.") % roundi(flashlight_battery))
 	changed.emit()
 	return true
 
@@ -855,8 +855,8 @@ func keeper_number() -> int:
 func previous_keeper_line() -> String:
 	if keepers_lost <= 0:
 		return ""
-	var book: String = fate(last_death.get("cause", ""))["book"]
-	return "VIGIA %d\n\nO vigia %d morreu às %s. A última linha dele ainda estava fresca:\n«%s»" % [
+	var book: String = tr(fate(last_death.get("cause", ""))["book"])
+	return tr("VIGIA %d\n\nO vigia %d morreu às %s. A última linha dele ainda estava fresca:\n«%s»") % [
 		keeper_number(), keeper_number() - 1, last_death.get("clock", "??:??"), book]
 
 
@@ -1027,8 +1027,32 @@ func set_panel_open(panel: Object, open: bool) -> void:
 		panel_changed.emit(now)
 
 
+## Shows `text` on the HUD, translated (the Portuguese text is the key in locale/translations.csv).
+## Formatted lines translate before formatting: `say(tr("Onda %d vencida. Recarregue.") % n)`; translating twice is harmless.
 func say(text: String) -> void:
-	toast.emit(text)
+	toast.emit(tr(text))
+
+
+## Lines kept for later (notes, call log) stay in Portuguese, the translation key, and are translated
+## when shown, so they follow the language picked in Options. `packed()` keeps a key with its format
+## arguments (string arguments are translated too, e.g. cargo names); `unpacked()` gives the shown text.
+const PACK := "\u001f"
+
+
+static func packed(key: String, args: Array) -> String:
+	return PACK + JSON.stringify([key, args])
+
+
+static func unpacked(text: String) -> String:
+	if not text.begins_with(PACK):
+		return TranslationServer.translate(text)
+	var data: Variant = JSON.parse_string(text.substr(PACK.length()))
+	if not (data is Array and data.size() == 2 and data[1] is Array):
+		return text
+	var args: Array = []
+	for arg: Variant in data[1]:
+		args.append(TranslationServer.translate(arg) if arg is String else arg)
+	return TranslationServer.translate(str(data[0])) % args
 
 
 func play(sound_name: String, position := Vector3.INF) -> void:
@@ -1134,6 +1158,7 @@ func tension() -> float:
 	return clampf(value, 0.0, 1.0)
 
 
+## `text` is a key or a `packed()` line; the radio panel shows it with `unpacked()`.
 func log_call(text: String) -> void:
 	call_log.push_front(text)
 	if call_log.size() > 6:
@@ -1170,10 +1195,10 @@ func breakers_on() -> int:
 func invasion_summary() -> String:
 	if not invasion_done and not invasion_active:
 		return ""
-	var line := "A maré: %d afogados abatidos" % invasion_kills
 	if invasion_spent > 0:
-		line += ", %d tiros gastos" % invasion_spent
-	return line + (". A maré recuou." if invasion_done else ". Ela não recuou.")
+		var spent := "A maré: %d afogados abatidos, %d tiros gastos. A maré recuou." if invasion_done else "A maré: %d afogados abatidos, %d tiros gastos. Ela não recuou."
+		return tr(spent) % [invasion_kills, invasion_spent]
+	return tr("A maré: %d afogados abatidos. A maré recuou." if invasion_done else "A maré: %d afogados abatidos. Ela não recuou.") % invasion_kills
 
 
 ## Firearm rounds the keeper holds (magazines plus spare ammo), for counting what was spent.
@@ -1195,36 +1220,36 @@ func add_note(text: String) -> void:
 		changed.emit()
 
 
-## What the keeper should do next, derived from what has already happened.
+## What the keeper should do next, derived from what has already happened (translated).
 func objective() -> String:
 	var text := _base_objective()
 	if portinho_active() and lamp_lit_once:
-		text += "\nUm farol gigante acena no horizonte a nordeste: varra-o com o feixe da lâmpada (%d/%d)." % [portinho_sweeps, PORTINHO_SWEEPS]
+		text += "\n" + tr("Um farol gigante acena no horizonte a nordeste: varra-o com o feixe da lâmpada (%d/%d).") % [portinho_sweeps, PORTINHO_SWEEPS]
 	return text
 
 
 func _base_objective() -> String:
 	if not chest_opened:
-		return "Abra o baú aqui no píer e pegue os suprimentos."
+		return tr("Abra o baú aqui no píer e pegue os suprimentos.")
 	if not book_read:
-		return "Siga a trilha até a casa do vigia, a leste. Na mesa do rádio, leia o livro de registros (E)."
+		return tr("Siga a trilha até a casa do vigia, a leste. Na mesa do rádio, leia o livro de registros (E).")
 	if not generator_started:
-		return "Ligue o gerador no galpão, a oeste. A partida está escrita a giz na parede."
+		return tr("Ligue o gerador no galpão, a oeste. A partida está escrita a giz na parede.")
 	if not breakers.values().has(true):
-		return "Ligue os disjuntores no quadro de força da casa. Leia a plaqueta embaixo dele."
+		return tr("Ligue os disjuntores no quadro de força da casa. Leia a plaqueta embaixo dele.")
 	if not lamp_lit_once:
 		if oil_cans == 0:
-			return "Sem óleo! O tambor fica no ilhéu a leste. A régua na praia mostra a maré."
-		return "Suba o farol, ao norte, e acenda a lâmpada. A placa ao lado do console ensina."
+			return tr("Sem óleo! O tambor fica no ilhéu a leste. A régua na praia mostra a maré.")
+		return tr("Suba o farol, ao norte, e acenda a lâmpada. A placa ao lado do console ensina.")
 	if tutorial() and ships_saved + ships_lost == 0:
-		return "Lâmpada acesa! Atenda o rádio na casa. O cartão na parede da mesa ensina."
-	var line := "Mantenha a luz acesa e atenda o rádio até as 06:00."
+		return tr("Lâmpada acesa! Atenda o rádio na casa. O cartão na parede da mesa ensina.")
+	var line := tr("Mantenha a luz acesa e atenda o rádio até as 06:00.")
 	if oil_cans == 0:
-		line += "\nSem óleo na mochila: o tambor fica no ilhéu a leste, na maré baixa."
+		line += "\n" + tr("Sem óleo na mochila: o tambor fica no ilhéu a leste, na maré baixa.")
 	elif fuel_cans == 0 and not generator_on:
-		line += "\nGerador parado: há combustível nos barris atrás do galpão."
+		line += "\n" + tr("Gerador parado: há combustível nos barris atrás do galpão.")
 	if tutorial() and generator_started and unlocked("oil_factory"):
-		line += "\nDica: as fábricas, perto do galpão, viram lenha, gordura e algas em óleo, e lenha, carvão e restos em combustível."
+		line += "\n" + tr("Dica: as fábricas, perto do galpão, viram lenha, gordura e algas em óleo, e lenha, carvão e restos em combustível.")
 	return line
 
 

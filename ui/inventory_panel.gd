@@ -439,10 +439,10 @@ func _refresh() -> void:
 		_desc.text = "Vazio." if _active_slot() >= 0 else ""
 	else:
 		var item: Dictionary = GameState.INVENTORY.ITEMS.get(slot.id, {})
-		_name.text = "%s  x%d" % [item.get("name", slot.id), slot.count]
+		_name.text = "%s  x%d" % [tr(item.get("name", slot.id)), slot.count]
 		var index := clampi(_active_slot(), 0, 31)
 		if index < GameState.INVENTORY.HOTBAR:
-			_name.text += "  · barra %d%s" % [index + 1, ", na mão" if index == GameState.inventory.selected else ""]
+			_name.text += "  · " + tr("barra %d, na mão" if index == GameState.inventory.selected else "barra %d") % (index + 1)
 		_desc.text = item.get("desc", "")
 	_bar.value = 0.0 if _using.is_empty() else 1.0 - _using.left / _using.total
 	_status.values = {"thirst": GameState.thirst, "hunger": GameState.hunger, "health": GameState.health}
