@@ -8,6 +8,17 @@ class_name UiKit
 ## into "l", counters close). tests/ui_fit_test.gd fails on any visible text below it.
 const FONT_SIZE := 9
 const HEADING_SIZE := 14
+## DejaVu has no CJK or Arabic: the theme font falls back to Noto Naskh Arabic and Droid Sans
+## Fallback (ui/fonts/, see LICENSE-ASSETS.md), also without antialiasing. CJK at 9 px loses strokes,
+## so its glyphs are drawn CJK_SCALE larger (9 px text -> ~12 px ideograms) with the advance and line
+## height grown to match: zh_CN / ja get bigger text from one place. A fallback's taller metrics
+## would also raise every Label (Font.get_height takes the tallest fallback), so at runtime the theme
+## font keeps only the fallback its language needs (`use_locale()`, called by Settings); the 9 px
+## layouts of the other languages stay as they are (tests/ui_fit_test.gd).
+const FONT_PATH := "res://ui/fonts/DejaVuSerifCondensed-Bold.ttf"
+const ARABIC_FONT_PATH := "res://ui/fonts/NotoNaskhArabic-Bold.ttf"
+const CJK_FONT_PATH := "res://ui/fonts/DroidSansFallbackFull.ttf"
+const CJK_SCALE := 4.0 / 3.0
 
 const BONE := Color(0.88, 0.84, 0.7)
 const SEA := Color(0.62, 0.78, 0.68)
@@ -26,9 +37,8 @@ static var _cache := {}
 static func build_theme() -> Theme:
 	if _cache.has("theme"):
 		return _cache["theme"]
-	var font: Font = load("res://ui/fonts/DejaVuSerifCondensed-Bold.ttf")
 	var t := Theme.new()
-	t.default_font = font
+	t.default_font = _build_font(_fallbacks("")) # every fallback; Settings trims them per language
 	t.default_font_size = FONT_SIZE
 
 	t.set_stylebox("panel", "PanelContainer", slab())
@@ -78,6 +88,73 @@ static func build_theme() -> Theme:
 	t.set_constant("separation", "HSeparator", 5)
 	_cache["theme"] = t
 	return t
+
+
+## The UI font, shared by every Control (the project theme's default font, so changing its fallbacks
+## reaches the whole UI) and by the Label3D signs.
+static func font() -> Font:
+	var theme := ThemeDB.get_project_theme()
+	if theme and theme.default_font is FontVariation:
+		return theme.default_font
+	if not _cache.has("font"):
+		_cache["font"] = _build_font(_fallbacks(""))
+	return _cache["font"]
+
+
+## DejaVu with every fallback, for text in any script whatever the language (the language picker).
+static func font_all() -> Font:
+	if not _cache.has("font_all"):
+		_cache["font_all"] = _build_font(_fallbacks(""))
+	return _cache["font_all"]
+
+
+## Keeps on the theme font only the fallback `locale` needs ("" = all of them).
+static func use_locale(locale: String) -> void:
+	var main := font() as FontVariation
+	if main:
+		main.fallbacks = _fallbacks(locale)
+
+
+static func _fallbacks(locale: String) -> Array[Font]:
+	var language := locale.get_slice("_", 0)
+	var list: Array[Font] = []
+	if language == "" or language == "ar":
+		list.append(_arabic_font())
+	if language == "" or language in ["zh", "ja"]:
+		if not _cache.has("cjk"):
+			var cjk := FontVariation.new()
+			cjk.base_font = load(CJK_FONT_PATH)
+			cjk.variation_transform = Transform2D.IDENTITY.scaled(Vector2(CJK_SCALE, CJK_SCALE))
+			# the transform scales the outlines only: widen each glyph and raise the line by the same amount
+			cjk.spacing_glyph = roundi(FONT_SIZE * (CJK_SCALE - 1.0))
+			cjk.spacing_top = roundi(FONT_SIZE * (CJK_SCALE - 1.0))
+			_cache["cjk"] = cjk
+		list.append(_cache["cjk"])
+	return list
+
+
+## Noto Naskh Arabic with DejaVu's line metrics. Naskh reserves room for stacked marks (at 9 px:
+## 10 px up, 6 down, against DejaVu's 9 + 3), so every Arabic line cost a third more height and
+## the 320x240 panels overflowed. Only the line box changes (ascent/descent of each size cache, read
+## by Font.get_height and by shaped text alike; a FontVariation's spacing would not reach
+## get_height through the fallback): glyphs keep their size and the deepest marks may touch the
+## 1 px line gap. The FontFile is shared, so this reaches the baked theme too.
+static func _arabic_font() -> Font:
+	var arabic: FontFile = load(ARABIC_FONT_PATH)
+	if not _cache.has("arabic_metrics"):
+		var main: FontFile = load(FONT_PATH)
+		for size in range(1, 129):
+			arabic.set_cache_ascent(0, size, main.get_ascent(size))
+			arabic.set_cache_descent(0, size, main.get_descent(size))
+		_cache["arabic_metrics"] = true
+	return arabic
+
+
+static func _build_font(fallbacks: Array[Font]) -> FontVariation:
+	var main := FontVariation.new()
+	main.base_font = load(FONT_PATH)
+	main.fallbacks = fallbacks
+	return main
 
 
 ## Big bevelled frame with rivets in the corners, used for every panel.
